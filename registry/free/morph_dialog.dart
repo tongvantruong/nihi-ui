@@ -195,7 +195,7 @@ class _MorphRoute<T> extends PopupRoute<T> {
       animate ? controller!.value : target,
       target,
       animate ? controller!.velocity : 0,
-      tolerance: const Tolerance(distance: 0.001, velocity: 0.01),
+      tolerance: const Tolerance(velocity: 0.01),
     );
   }
 

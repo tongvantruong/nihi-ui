@@ -440,6 +440,13 @@ Bug reports and widget ideas are welcome in the [issues](../../issues). This
 repository is published from the main NiHi UI source, so fixes land in the next
 release rather than through a merge here.
 
+To check the code yourself:
+
+```sh
+flutter pub get
+flutter analyze
+```
+
 ## License
 
 [MIT](./LICENSE) © 2026 NiHi Code

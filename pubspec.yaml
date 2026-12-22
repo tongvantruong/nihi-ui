@@ -1,0 +1,16 @@
+# Lets `flutter analyze` check the widgets in this repository. NiHi UI is not
+# a package: your coding agent copies the files you need into your project.
+name: nihi_ui
+description: Spring-animated Flutter widgets, installed as source by your coding agent.
+publish_to: none
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.32.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0

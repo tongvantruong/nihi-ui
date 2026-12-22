@@ -9,6 +9,7 @@
 // motion: The ring follows the pull, snaps when it is far enough and springs away when loading ends.
 // ---
 
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
@@ -100,7 +101,7 @@ class _PullToRefreshState extends State<PullToRefresh>
     _armed = false;
     setState(() => _busy = true);
     _springTo(widget.triggerDistance * 0.75);
-    if (!MediaQuery.disableAnimationsOf(context)) _spin.repeat();
+    if (!MediaQuery.disableAnimationsOf(context)) unawaited(_spin.repeat());
     try {
       await widget.onRefresh();
     } finally {

@@ -5,10 +5,10 @@
 // tags: theme, tokens, colors, radius, spring, dark mode
 // ---
 
+import 'package:flutter/material.dart' show Brightness, Theme, ThemeExtension;
 import 'package:flutter/physics.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
-import 'package:flutter/material.dart' show Brightness, Theme, ThemeExtension;
 
 /// Design tokens shared by every NiHi UI widget.
 ///
@@ -292,7 +292,7 @@ extension NiHiSpring on AnimationController {
         value,
         target,
         velocity ?? this.velocity,
-        tolerance: const Tolerance(distance: 0.001, velocity: 0.01),
+        tolerance: const Tolerance(velocity: 0.01),
       ),
     );
   }

@@ -111,7 +111,7 @@ class _OnboardingPagerState extends State<OnboardingPager> {
           controller: _pages,
           itemCount: widget.pages.length,
           onPageChanged: (index) => setState(() => _index = index),
-          itemBuilder: (context, i) => _page(context, i),
+          itemBuilder: _page,
         ),
       ),
       PageDots(controller: _pages, count: widget.pages.length),

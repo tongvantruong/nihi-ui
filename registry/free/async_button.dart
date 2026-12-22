@@ -74,11 +74,15 @@ class _AsyncButtonState extends State<AsyncButton> {
     try {
       await widget.onPressed!();
       if (!mounted) return;
-      if (NiHiTheme.of(context).haptics) HapticFeedback.mediumImpact();
+      if (NiHiTheme.of(context).haptics) {
+        unawaited(HapticFeedback.mediumImpact());
+      }
       setState(() => _phase = _Phase.done);
     } catch (error) {
       if (!mounted) return;
-      if (NiHiTheme.of(context).haptics) HapticFeedback.heavyImpact();
+      if (NiHiTheme.of(context).haptics) {
+        unawaited(HapticFeedback.heavyImpact());
+      }
       setState(() {
         _phase = _Phase.failed;
         _shakes++;

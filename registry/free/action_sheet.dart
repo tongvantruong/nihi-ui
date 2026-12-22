@@ -109,7 +109,7 @@ class _SheetRoute<T> extends PopupRoute<T> {
           controller!.value,
           forward ? 1 : 0,
           controller!.velocity,
-          tolerance: const Tolerance(distance: 0.001, velocity: 0.01),
+          tolerance: const Tolerance(velocity: 0.01),
         );
 
   @override
