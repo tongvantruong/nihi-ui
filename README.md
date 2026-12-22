@@ -63,22 +63,14 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 </td>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/kanban_board-dark.webp">
-<img alt="Kanban Board: Cards tilt as you carry them, columns open a gap, and everything else springs out of the way." src="./.github/assets/showcase/kanban_board-light.webp" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/voice_orb-dark.webp">
+<img alt="Voice Orb: A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode." src="./.github/assets/showcase/voice_orb-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/kanban_board"><b>Kanban Board</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
-<sub>Cards tilt as you carry them, columns open a gap, and everything else springs out of the way.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/voice_orb"><b>Voice Orb</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode.</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_carousel-dark.webp">
-<img alt="Spring Carousel: Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them." src="./.github/assets/showcase/spring_carousel-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/spring_carousel"><b>Spring Carousel</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
-<sub>Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them.</sub>
-</td>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/wallet_stack-dark.webp">
@@ -87,8 +79,60 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <br><a href="https://ui.nihicode.com/flutter/components/wallet_stack"><b>Wallet Stack</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
 <sub>Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away.</sub>
 </td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/swipe_deck-dark.webp">
+<img alt="Swipe Deck: A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo." src="./.github/assets/showcase/swipe_deck-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/swipe_deck"><b>Swipe Deck</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo.</sub>
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/activity_rings"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/activity_rings-dark.webp">
+<img alt="Activity Rings: Up to three nested rings that race to their goals and keep going past 100%." src="./.github/assets/showcase/activity_rings-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/activity_rings"><b>Activity Rings</b></a><br>
+<sub>Up to three nested rings that race to their goals and keep going past 100%.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/fireworks"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/fireworks-dark.webp">
+<img alt="Fireworks: Rockets that climb, burst into sparks and fall away under gravity, fired on demand or on their own." src="./.github/assets/showcase/fireworks-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/fireworks"><b>Fireworks</b></a><br>
+<sub>Rockets that climb, burst into sparks and fall away under gravity, fired on demand or on their own.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spin_wheel-dark.webp">
+<img alt="Spin Wheel: A wheel that is thrown with the finger, clicks past its pointer and lands where you decided." src="./.github/assets/showcase/spin_wheel-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/spin_wheel"><b>Spin Wheel</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>A wheel that is thrown with the finger, clicks past its pointer and lands where you decided.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/flip_card"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/flip_card-dark.webp">
+<img alt="Flip Card: A card with two sides that turns over with real depth and follows a sideways drag." src="./.github/assets/showcase/flip_card-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/flip_card"><b>Flip Card</b></a><br>
+<sub>A card with two sides that turns over with real depth and follows a sideways drag.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/glow_border"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/glow_border-dark.webp">
+<img alt="Glow Border: A rainbow border that flows around its child while an AI is thinking, and calms to a thin line when it is done." src="./.github/assets/showcase/glow_border-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/glow_border"><b>Glow Border</b></a><br>
+<sub>A rainbow border that flows around its child while an AI is thinking, and calms to a thin line when it is done.</sub>
+</td>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/paywall-dark.webp">
@@ -96,50 +140,6 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 </picture></a>
 <br><a href="https://ui.nihicode.com/flutter/components/paywall"><b>Paywall</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
 <sub>A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/candlestick_chart-dark.webp">
-<img alt="Candlestick Chart: Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press." src="./.github/assets/showcase/candlestick_chart-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/candlestick_chart"><b>Candlestick Chart</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
-<sub>Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/spring_line_chart"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_line_chart-dark.webp">
-<img alt="Spring Line Chart: A line chart you scrub. The crosshair glides between points, and the lines bend into their new shape when the data changes." src="./.github/assets/showcase/spring_line_chart-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/spring_line_chart"><b>Spring Line Chart</b></a><br>
-<sub>A line chart you scrub. The crosshair glides between points, and the lines bend into their new shape when the data changes.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/donut_chart"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/donut_chart-dark.webp">
-<img alt="Donut Chart: A ring of shares that opens clockwise, with a legend that highlights its part when tapped." src="./.github/assets/showcase/donut_chart-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/donut_chart"><b>Donut Chart</b></a><br>
-<sub>A ring of shares that opens clockwise, with a legend that highlights its part when tapped.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/day_schedule-dark.webp">
-<img alt="Day Schedule: A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour." src="./.github/assets/showcase/day_schedule-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/day_schedule"><b>Day Schedule</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
-<sub>A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/radar_chart-dark.webp">
-<img alt="Radar Chart: Two overlapping shapes across several qualities, which bulge out from the center and morph between data." src="./.github/assets/showcase/radar_chart-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/radar_chart"><b>Radar Chart</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
-<sub>Two overlapping shapes across several qualities, which bulge out from the center and morph between data.</sub>
 </td>
 </tr>
 </table>
