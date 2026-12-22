@@ -112,14 +112,19 @@ class ToastStackState extends State<ToastStack> with TickerProviderStateMixin {
   /// Newest first.
   final List<_Entry> _entries = [];
 
-  /// 0 when piled up, 1 when fanned out.
-  late final AnimationController _fan = AnimationController.unbounded(
-    vsync: this,
-  );
+  /// 0 when piled up, 1 when fanned out. Made up front, because dispose
+  /// can't make it once the widget has left the tree.
+  late final AnimationController _fan;
   bool _fanned = false;
   Timer? _hoverExit;
 
   bool get _animate => !MediaQuery.disableAnimationsOf(context);
+
+  @override
+  void initState() {
+    super.initState();
+    _fan = AnimationController.unbounded(vsync: this);
+  }
 
   /// Adds [toast] to the front of the pile.
   void show(Toast toast) {
