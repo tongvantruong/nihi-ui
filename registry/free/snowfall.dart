@@ -70,7 +70,7 @@ class _Flake {
 
 class _SnowfallState extends State<Snowfall>
     with SingleTickerProviderStateMixin {
-  late final Ticker _ticker = createTicker(_tick);
+  late final Ticker _ticker;
   final ValueNotifier<double> _seconds = ValueNotifier(0);
   List<_Flake> _flakes = const [];
   double? _stoppedAt;
@@ -78,7 +78,10 @@ class _SnowfallState extends State<Snowfall>
   @override
   void initState() {
     super.initState();
+    _ticker = createTicker(_tick);
     _flakes = _make(widget.flakes);
+    // Starting without snow shows none, and needs no ticker.
+    if (!widget.falling) _stoppedAt = double.negativeInfinity;
   }
 
   List<_Flake> _make(int count) {
@@ -108,7 +111,8 @@ class _SnowfallState extends State<Snowfall>
       _offset = _seconds.value;
       _ticker.stop();
     }
-    if (!still && !_ticker.isActive) _ticker.start();
+    final resting = _stoppedAt == double.negativeInfinity;
+    if (!still && !resting && !_ticker.isActive) _ticker.start();
   }
 
   double _offset = 0;
@@ -169,7 +173,7 @@ class _SnowPainter extends CustomPainter {
 
   @override
   void paint(Canvas canvas, Size size) {
-    if (size.isEmpty) return;
+    if (size.isEmpty || stoppedAt == double.negativeInfinity) return;
     canvas.clipRect(Offset.zero & size);
     final t = seconds.value;
     final paint = Paint();

@@ -812,6 +812,41 @@
       ]
     },
     {
+      "name": "device_frame",
+      "title": "Device Frame",
+      "description": "A phone with a metal rim, glass glare and a dynamic island, wrapped around any screen for showcases and onboarding.",
+      "category": "display",
+      "tags": [
+        "mockup",
+        "phone",
+        "device",
+        "frame",
+        "bezel",
+        "showcase",
+        "onboarding",
+        "marketing",
+        "preview",
+        "iphone"
+      ],
+      "use": [
+        "App previews in onboarding, a landing screen or a \"what's new\" sheet."
+      ],
+      "avoid": [
+        "The screen is the app itself. A frame inside a phone looks odd."
+      ],
+      "keys": [],
+      "a11y": [
+        "The frame is decoration. Only the screen inside is read."
+      ],
+      "motion": [
+        "None. It is still, and the screen inside moves as it likes."
+      ],
+      "tier": "free",
+      "file": "free/device_frame.dart",
+      "installPath": "lib/components/nihi_ui/free/device_frame.dart",
+      "dependencies": []
+    },
+    {
       "name": "dial_knob",
       "title": "Dial Knob",
       "description": "A round knob that turns with the finger and lights up the marks it passes.",
@@ -1162,6 +1197,79 @@
       "dependencies": [
         "nihi_theme",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "glow_border",
+      "title": "Glow Border",
+      "description": "A rainbow border that flows around its child while an AI is thinking, and calms to a thin line when it is done.",
+      "category": "effects",
+      "tags": [
+        "ai",
+        "glow",
+        "border",
+        "gradient",
+        "thinking",
+        "loading",
+        "prompt",
+        "gemini",
+        "siri",
+        "chat"
+      ],
+      "use": [
+        "A prompt field, answer card or screen edge while an AI works."
+      ],
+      "avoid": [
+        "Nothing is happening. A moving border that never stops tires the eye."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. Announce the work in text, such as \"Thinking\". It holds still with reduced motion."
+      ],
+      "motion": [
+        "Colors circle the edge, with a soft glow that breathes in and out."
+      ],
+      "tier": "free",
+      "file": "free/glow_border.dart",
+      "installPath": "lib/components/nihi_ui/free/glow_border.dart",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "heart_burst",
+      "title": "Heart Burst",
+      "description": "Double-tap anywhere on a post to like it, and a heart pops up under your finger, tilts and floats away.",
+      "category": "effects",
+      "tags": [
+        "like",
+        "double tap",
+        "heart",
+        "social",
+        "video",
+        "feed",
+        "reaction",
+        "tiktok",
+        "instagram"
+      ],
+      "use": [
+        "Photo and video feeds where liking should not need aiming at a button."
+      ],
+      "avoid": [
+        "Double-tapping already means something on the content, such as zooming a photo."
+      ],
+      "keys": [],
+      "a11y": [
+        "Pair it with a visible like button. Screen readers use that button, since double-tap is theirs."
+      ],
+      "motion": [
+        "Each heart springs up past full size, settles with a tilt, then rises and fades."
+      ],
+      "tier": "free",
+      "file": "free/heart_burst.dart",
+      "installPath": "lib/components/nihi_ui/free/heart_burst.dart",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {
@@ -3824,6 +3932,42 @@
       ]
     },
     {
+      "name": "ticket_stub",
+      "title": "Ticket Stub",
+      "description": "A cinema ticket with punched notches and a perforated stub that tears off with a drag, like at the door.",
+      "category": "display",
+      "tags": [
+        "ticket",
+        "movie",
+        "cinema",
+        "event",
+        "boarding pass",
+        "stub",
+        "tear",
+        "booking",
+        "letterboxd"
+      ],
+      "use": [
+        "A booked movie, concert or event ticket, and checking it in."
+      ],
+      "avoid": [
+        "The ticket needs a scannable code first. Show the code plainly."
+      ],
+      "keys": [],
+      "a11y": [
+        "The stub is a button that says what tearing does. The ticket is read as one block."
+      ],
+      "motion": [
+        "The stub follows the finger along the perforation, then falls away with a spin, or snaps back."
+      ],
+      "tier": "free",
+      "file": "free/ticket_stub.dart",
+      "installPath": "lib/components/nihi_ui/free/ticket_stub.dart",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
       "name": "tilt_card",
       "title": "Tilt Card",
       "description": "A card that leans toward the finger or cursor, with a glare that moves across it.",
@@ -4108,6 +4252,13 @@
       "tier": "pro"
     },
     {
+      "name": "chapter_scrubber",
+      "title": "Chapter Scrubber",
+      "description": "A podcast seek bar split into chapters that grows when grabbed, shows the chapter under your finger, and snaps to chapter starts.",
+      "category": "media",
+      "tier": "pro"
+    },
+    {
       "name": "coach_marks",
       "title": "Coach Marks",
       "description": "A guided tour that darkens the screen and moves a spotlight from one real widget to the next.",
@@ -4192,6 +4343,13 @@
       "tier": "pro"
     },
     {
+      "name": "magic_plus",
+      "title": "Magic Plus",
+      "description": "A floating plus button you can tap, or drag into a list, where rows part to make room for a new item at that spot.",
+      "category": "lists",
+      "tier": "pro"
+    },
+    {
       "name": "paywall",
       "title": "Paywall",
       "description": "A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.",
@@ -4231,6 +4389,20 @@
       "title": "Seat Map",
       "description": "A cinema or plane plan with free, taken and picked seats, where picked seats pop and a limit is enforced.",
       "category": "selection",
+      "tier": "pro"
+    },
+    {
+      "name": "shutter_button",
+      "title": "Shutter Button",
+      "description": "A camera shutter that sinks under the thumb, snaps a photo on tap and records video while held, with a ring filling up.",
+      "category": "media",
+      "tier": "pro"
+    },
+    {
+      "name": "sleep_stages",
+      "title": "Sleep Stages",
+      "description": "A night of sleep as a glowing stepped line through awake, REM, light and deep, scrubbed with a finger to see each moment.",
+      "category": "charts",
       "tier": "pro"
     },
     {
@@ -4287,6 +4459,20 @@
       "title": "Swipe Deck",
       "description": "A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo.",
       "category": "cards",
+      "tier": "pro"
+    },
+    {
+      "name": "voice_orb",
+      "title": "Voice Orb",
+      "description": "A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode.",
+      "category": "media",
+      "tier": "pro"
+    },
+    {
+      "name": "voice_recorder_button",
+      "title": "Voice Recorder Button",
+      "description": "Hold the mic to record a voice note, slide left to throw it away, or slide up to lock and keep talking hands-free.",
+      "category": "inputs",
       "tier": "pro"
     },
     {

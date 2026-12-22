@@ -74,6 +74,8 @@ class LikeButton extends StatelessWidget {
           padding: const EdgeInsets.symmetric(horizontal: 10),
           child: Row(
             mainAxisSize: MainAxisSize.min,
+            // Without a count the heart is narrower than the 48 px target.
+            mainAxisAlignment: MainAxisAlignment.center,
             spacing: 8,
             children: [
               SpringBuilder(
