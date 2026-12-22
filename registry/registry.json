@@ -1058,6 +1058,39 @@
       ]
     },
     {
+      "name": "fireworks",
+      "title": "Fireworks",
+      "description": "Rockets that climb, burst into sparks and fall away under gravity, fired on demand or on their own.",
+      "category": "effects",
+      "tags": [
+        "fireworks",
+        "new year",
+        "tet",
+        "celebrate",
+        "countdown",
+        "party",
+        "particles",
+        "holiday"
+      ],
+      "use": [
+        "A New Year countdown, a Tết greeting or a big win."
+      ],
+      "avoid": [
+        "The moment happens every day."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. It is hidden from screen readers and skipped with reduced motion."
+      ],
+      "motion": [
+        "Sparks slow down in the air, fall, twinkle and fade, all drawn in one pass."
+      ],
+      "tier": "free",
+      "file": "free/fireworks.dart",
+      "installPath": "lib/components/nihi_ui/free/fireworks.dart",
+      "dependencies": []
+    },
+    {
       "name": "flip_card",
       "title": "Flip Card",
       "description": "A card with two sides that turns over with real depth and follows a sideways drag.",
@@ -2613,6 +2646,39 @@
       ]
     },
     {
+      "name": "snowfall",
+      "title": "Snowfall",
+      "description": "Snow that drifts down over any screen, with near flakes larger and faster than far ones.",
+      "category": "effects",
+      "tags": [
+        "snow",
+        "christmas",
+        "noel",
+        "winter",
+        "holiday",
+        "seasonal",
+        "particles",
+        "background"
+      ],
+      "use": [
+        "A holiday theme, a winter sale or a greeting screen."
+      ],
+      "avoid": [
+        "The screen is for reading or work. Moving flakes pull the eye."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. It is hidden from screen readers and stands still with reduced motion."
+      ],
+      "motion": [
+        "Each flake falls at its own speed and sways in the wind, in three layers of depth."
+      ],
+      "tier": "free",
+      "file": "free/snowfall.dart",
+      "installPath": "lib/components/nihi_ui/free/snowfall.dart",
+      "dependencies": []
+    },
+    {
       "name": "sortable_table",
       "title": "Sortable Table",
       "description": "A table whose rows glide to their new places when a column header is tapped.",
@@ -4028,6 +4094,13 @@
       ]
     },
     {
+      "name": "advent_calendar",
+      "title": "Advent Calendar",
+      "description": "A grid of little doors that swing open on their hinges, one a day, and shake when it is too early.",
+      "category": "display",
+      "tier": "pro"
+    },
+    {
       "name": "candlestick_chart",
       "title": "Candlestick Chart",
       "description": "Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press.",
@@ -4070,6 +4143,13 @@
       "tier": "pro"
     },
     {
+      "name": "flip_clock",
+      "title": "Flip Clock",
+      "description": "A split-flap countdown whose digits fall over in 3D, with a shadow sweeping across each flap as it turns.",
+      "category": "display",
+      "tier": "pro"
+    },
+    {
       "name": "flow_canvas",
       "title": "Flow Canvas",
       "description": "An endless canvas of connected nodes. Drag one and its wires swing after it, pinch to zoom, pull from a port to connect.",
@@ -4077,10 +4157,38 @@
       "tier": "pro"
     },
     {
+      "name": "gift_box",
+      "title": "Gift Box",
+      "description": "A wrapped box that wobbles when touched, then pops its lid off in a burst of light as the gift rises out.",
+      "category": "effects",
+      "tier": "pro"
+    },
+    {
+      "name": "greeting_card",
+      "title": "Greeting Card",
+      "description": "A folded card that opens like a book in 3D, with light falling across the pages as the cover turns.",
+      "category": "effects",
+      "tier": "pro"
+    },
+    {
       "name": "kanban_board",
       "title": "Kanban Board",
       "description": "Cards tilt as you carry them, columns open a gap, and everything else springs out of the way.",
       "category": "planning",
+      "tier": "pro"
+    },
+    {
+      "name": "lucky_envelope",
+      "title": "Lucky Envelope",
+      "description": "A red envelope whose flap swings open with a tap, letting a gift card slide up with a sparkle.",
+      "category": "effects",
+      "tier": "pro"
+    },
+    {
+      "name": "lunar_calendar_page",
+      "title": "Lunar Calendar Page",
+      "description": "A tear-off calendar page with the lunar date and its can-chi names, torn away with a flick to reach the next day.",
+      "category": "display",
       "tier": "pro"
     },
     {
@@ -4165,6 +4273,13 @@
       "title": "Story Viewer",
       "description": "Full-screen stories with progress segments, tap to skip, hold to pause and automatic advance.",
       "category": "media",
+      "tier": "pro"
+    },
+    {
+      "name": "string_lights",
+      "title": "String Lights",
+      "description": "A sagging wire of glowing bulbs that twinkle in patterns and swing when you pluck them.",
+      "category": "effects",
       "tier": "pro"
     },
     {
