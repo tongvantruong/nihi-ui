@@ -144,6 +144,8 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 </tr>
 </table>
 
+<sub>Photos in the demos from <a href="https://unsplash.com/license">Unsplash</a>. Globe colors from NASA's public domain Blue Marble.</sub>
+
 ## Install
 
 **1. Connect your agent** to the MCP server, then ask for a widget by name:
