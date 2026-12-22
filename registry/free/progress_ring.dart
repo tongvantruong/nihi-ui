@@ -2,7 +2,7 @@
 // title: Progress Ring
 // description: A ring that fills with a spring around a number, icon or avatar.
 // category: display
-// tags: progress, ring, circular, goal, percent, fitness, storage
+// tags: progress, ring, circle, circular, goal, percent, fitness, storage
 // use: One goal or quota, such as steps today or storage used.
 // avoid: You compare several values. Use Activity Rings or Bar Chart.
 // a11y: Read as the label with its percentage.

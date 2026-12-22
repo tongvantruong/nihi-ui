@@ -1954,6 +1954,7 @@
       "tags": [
         "progress",
         "ring",
+        "circle",
         "circular",
         "goal",
         "percent",
@@ -2391,6 +2392,7 @@
       "category": "inputs",
       "tags": [
         "search",
+        "search bar",
         "input",
         "filter",
         "cancel",

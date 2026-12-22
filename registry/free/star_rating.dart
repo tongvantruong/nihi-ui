@@ -46,6 +46,7 @@ class StarRating extends StatefulWidget {
   final int count;
 
   /// Size of each star. Keep it at 40 or more when people can change it.
+  /// Stars shrink when there isn't room for [count] of them.
   final double size;
 
   /// Color of filled stars. Defaults to [NiHiTheme.accent].
@@ -61,6 +62,9 @@ class StarRating extends StatefulWidget {
 class _StarRatingState extends State<StarRating> {
   bool _focused = false;
 
+  /// The star size used in the last layout: [StarRating.size], or less to fit.
+  double _star = 0;
+
   void _set(num value) {
     final next = value.clamp(1, widget.count).toDouble();
     if (next == widget.value) return;
@@ -69,9 +73,9 @@ class _StarRatingState extends State<StarRating> {
   }
 
   void _at(double dx) {
-    final width = widget.size * widget.count;
+    final width = _star * widget.count;
     final rtl = Directionality.of(context) == TextDirection.rtl;
-    _set(((rtl ? width - dx : dx) / widget.size).ceil());
+    _set(((rtl ? width - dx : dx) / _star).ceil());
   }
 
   String _text(double value) {
@@ -82,7 +86,15 @@ class _StarRatingState extends State<StarRating> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, box) {
+      final room = box.maxWidth / widget.count;
+      _star = room.isFinite ? room.clamp(0.0, widget.size) : widget.size;
+      return _rating(context);
+    },
+  );
+
+  Widget _rating(BuildContext context) {
     final theme = NiHiTheme.of(context);
     final color = widget.color ?? theme.accent;
     final stars = Row(
@@ -99,7 +111,7 @@ class _StarRatingState extends State<StarRating> {
                 children: [
                   Icon(
                     Icons.star_rounded,
-                    size: widget.size,
+                    size: _star,
                     color: theme.onSurface.withValues(alpha: 0.18),
                   ),
                   ClipRect(
@@ -107,11 +119,7 @@ class _StarRatingState extends State<StarRating> {
                       t.clamp(0.0, 1.0),
                       Directionality.of(context) == TextDirection.rtl,
                     ),
-                    child: Icon(
-                      Icons.star_rounded,
-                      size: widget.size,
-                      color: color,
-                    ),
+                    child: Icon(Icons.star_rounded, size: _star, color: color),
                   ),
                 ],
               ),

@@ -2,7 +2,7 @@
 // title: Search Field
 // description: A search pill that shrinks to make room for a cancel button on focus and clears with one tap.
 // category: inputs
-// tags: search, input, filter, cancel, clear, find
+// tags: search, search bar, input, filter, cancel, clear, find
 // use: Searching or filtering a list at the top of a screen.
 // avoid: You want to jump to screens and commands. Use Command Palette.
 // keys: Escape = Clears the text and leaves the field | Enter = Submits the search
