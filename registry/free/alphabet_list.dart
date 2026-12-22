@@ -51,6 +51,26 @@ class _AlphabetListState extends State<AlphabetList> {
   void initState() {
     super.initState();
     _group();
+    _scroll.addListener(_follow);
+  }
+
+  /// Marks the letter whose section is at the top while the list scrolls.
+  void _follow() {
+    if (_finger != null || !_scroll.hasClients) return;
+    final row = _rowHeight(context);
+    final header = _headerHeight(context);
+    final top = _scroll.offset + 1;
+    final atEnd = _scroll.offset >= _scroll.position.maxScrollExtent - 1;
+    var start = 0.0;
+    var current = 0;
+    for (final (i, names) in _sections.values.indexed) {
+      if (start > top) break;
+      current = i;
+      start += header + names.length * row;
+    }
+    // At the very end the last sections can't reach the top, so the last one wins.
+    if (atEnd) current = _sections.length - 1;
+    if (current != _letter) setState(() => _letter = current);
   }
 
   @override
