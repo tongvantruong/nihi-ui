@@ -1,28 +1,167 @@
-# NiHi UI
+<p align="center">
+  <a href="https://ui.nihicode.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.webp">
+      <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.webp">
+      <img alt="NiHi UI: Flutter widgets that move like physical things. Free and open source, installed by your coding agent." src="./.github/assets/banner-light.webp" width="100%">
+    </picture>
+  </a>
+</p>
 
-Flutter widgets that move like physical things. Ask your coding agent for one
-and it writes the source into your project: you own the file, and there is
-nothing to add to `pubspec.yaml`.
+<p align="center">
+  <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16181d?style=flat-square"></a>
+  <a href="https://ui.nihicode.com/docs/installation"><img alt="MCP server" src="https://img.shields.io/badge/MCP-ui.nihicode.com%2Fmcp-16181d?style=flat-square"></a>
+  <img alt="101 free widgets" src="https://img.shields.io/badge/free%20widgets-101-e8593b?style=flat-square">
+  <img alt="22 Pro widgets" src="https://img.shields.io/badge/Pro%20widgets-22-c2371a?style=flat-square">
+  <img alt="Flutter 3" src="https://img.shields.io/badge/Flutter-3-02569b?style=flat-square">
+  <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-Flutter%20SDK%20only-2e7d32?style=flat-square">
+</p>
 
-**[Browse the live demos](https://ui.nihicode.com/flutter/components/)** · [Docs](https://ui.nihicode.com/docs/) · [Pro](https://ui.nihicode.com/pricing)
+<p align="center">
+  <a href="https://ui.nihicode.com/docs/"><b>Docs</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ui.nihicode.com/flutter/components/"><b>Components</b></a>
+  &nbsp;·&nbsp;
+  <a href="#install"><b>Install</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ui.nihicode.com/docs/ai"><b>AI and MCP</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://ui.nihicode.com/pricing"><b>Pro</b></a>
+</p>
 
-- **101 free widgets** and the theme they share, MIT licensed
-- Every widget depends only on the Flutter SDK
-- Springs, haptics, light and dark, keyboard and screen reader support built in
+<p align="center">
+  Last updated December 22, 2026 · 101 free widgets · 22 more in Pro
+</p>
+
+NiHi UI is a library of Flutter widgets with spring motion built in. Ask your
+coding agent for one and it writes the source into your project: you own the
+file, and there is nothing to add to `pubspec.yaml`.
+
+- **101 free widgets**, from buttons and form fields to charts, sheets and media
+- **One theme.** Every widget reads the same `NiHiTheme` for color, radius, springs and haptics, in light and dark
+- **Motion with a reason.** Springs you can interrupt mid-flight, and a reduced motion path for every animation
+- **Accessible.** Semantics, keyboard support and text scaling throughout
+- **No packages.** Each widget depends only on the Flutter SDK
+- **Made for AI tools.** An MCP server, `llms.txt` and Markdown docs for every widget
+
+Every widget has a live demo at [ui.nihicode.com](https://ui.nihicode.com/flutter/components/).
+
+## Showcase
+
+Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup>Pro</sup> are part of
+[NiHi UI Pro](#nihi-ui-pro) and are not in this repository. Everything else is free.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/dot_globe-dark.webp">
+<img alt="Dot Globe: A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it." src="./.github/assets/showcase/dot_globe-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/dot_globe"><b>Dot Globe</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/kanban_board-dark.webp">
+<img alt="Kanban Board: Cards tilt as you carry them, columns open a gap, and everything else springs out of the way." src="./.github/assets/showcase/kanban_board-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/kanban_board"><b>Kanban Board</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>Cards tilt as you carry them, columns open a gap, and everything else springs out of the way.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_carousel-dark.webp">
+<img alt="Spring Carousel: Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them." src="./.github/assets/showcase/spring_carousel-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/spring_carousel"><b>Spring Carousel</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/wallet_stack-dark.webp">
+<img alt="Wallet Stack: Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away." src="./.github/assets/showcase/wallet_stack-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/wallet_stack"><b>Wallet Stack</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/slide_to_confirm"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/slide_to_confirm-dark.webp">
+<img alt="Slide to Confirm: A handle that must be dragged across its track, for actions that should never happen by accident." src="./.github/assets/showcase/slide_to_confirm-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/slide_to_confirm"><b>Slide to Confirm</b></a><br>
+<sub>A handle that must be dragged across its track, for actions that should never happen by accident.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/image_compare"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/image_compare-dark.webp">
+<img alt="Image Compare: Two pictures on top of each other with a handle that wipes between before and after." src="./.github/assets/showcase/image_compare-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/image_compare"><b>Image Compare</b></a><br>
+<sub>Two pictures on top of each other with a handle that wipes between before and after.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/spring_nav_bar"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_nav_bar-dark.webp">
+<img alt="Spring Nav Bar: A bottom navigation bar whose highlight stretches to the new tab and unfolds its label." src="./.github/assets/showcase/spring_nav_bar-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/spring_nav_bar"><b>Spring Nav Bar</b></a><br>
+<sub>A bottom navigation bar whose highlight stretches to the new tab and unfolds its label.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/elastic_slider"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/elastic_slider-dark.webp">
+<img alt="Elastic Slider: A slider that thickens under the finger and stretches like rubber when dragged past either end." src="./.github/assets/showcase/elastic_slider-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/elastic_slider"><b>Elastic Slider</b></a><br>
+<sub>A slider that thickens under the finger and stretches like rubber when dragged past either end.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/flip_card"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/flip_card-dark.webp">
+<img alt="Flip Card: A card with two sides that turns over with real depth and follows a sideways drag." src="./.github/assets/showcase/flip_card-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/flip_card"><b>Flip Card</b></a><br>
+<sub>A card with two sides that turns over with real depth and follows a sideways drag.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/flutter/components/tactile_switch"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/tactile_switch-dark.webp">
+<img alt="Tactile Switch: An on/off switch whose thumb stretches under the finger, carries fling velocity and squashes against the end of its track." src="./.github/assets/showcase/tactile_switch-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/tactile_switch"><b>Tactile Switch</b></a><br>
+<sub>An on/off switch whose thumb stretches under the finger, carries fling velocity and squashes against the end of its track.</sub>
+</td>
+</tr>
+</table>
 
 ## Install
 
-Connect the MCP server to your coding agent, then ask for a widget by name.
+**1. Connect your agent** to the MCP server, then ask for a widget by name:
 
 ```sh
 claude mcp add --transport http nihi-ui https://ui.nihicode.com/mcp
 ```
 
+> [!TIP]
+> Try: *"Add the NiHi UI slide_to_confirm to the checkout screen."* The agent writes
+> the widget and the theme into `lib/components/nihi_ui/`.
+
 Cursor, Windsurf and VS Code: see [Installation](https://ui.nihicode.com/docs/installation).
 
-Or copy a file by hand: put `registry/theme/nihi_theme.dart` and the widget
-from `registry/free/` under `lib/components/nihi_ui/`, keeping the
-folders, and add the theme to your `MaterialApp`:
+**2. Or copy the files by hand.** Put `registry/theme/nihi_theme.dart` and the
+widget from `registry/free/` under `lib/components/nihi_ui/`, keeping the folders.
+
+**3. Add the theme** to your `MaterialApp`:
 
 ```dart
 MaterialApp(
@@ -31,9 +170,13 @@ MaterialApp(
 )
 ```
 
+Change the accent, radius or springs in one place with `NiHiTheme.light.copyWith(...)`.
+See [Theming](https://ui.nihicode.com/docs/theming).
+
 ## Widgets
 
-### Foundation
+<details>
+<summary><b>Foundation</b> · 4</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -42,7 +185,10 @@ MaterialApp(
 | [Pressable](https://ui.nihicode.com/flutter/components/pressable) | Makes anything tappable with a spring press, a focus ring, keyboard activation, haptics and correct button semantics. |
 | [Spring Builder](https://ui.nihicode.com/flutter/components/spring_builder) | Rebuilds its child with a value that springs to every new target, keeping its speed when the target changes halfway. |
 
-### Overlays
+</details>
+
+<details>
+<summary><b>Overlays</b> · 5</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -52,7 +198,10 @@ MaterialApp(
 | [Spring Alert](https://ui.nihicode.com/flutter/components/spring_alert) | A centered alert that asks one question and pops in with a bounce, with an icon and clear buttons. |
 | [Spring Tooltip](https://ui.nihicode.com/flutter/components/spring_tooltip) | A small label with an arrow that pops up on tap, hover or focus and points at its target. |
 
-### Charts
+</details>
+
+<details>
+<summary><b>Charts</b> · 8</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -65,7 +214,10 @@ MaterialApp(
 | [Split Bar](https://ui.nihicode.com/flutter/components/split_bar) | One bar divided into colored parts with a legend, whose borders slide when the amounts change. |
 | [Spring Line Chart](https://ui.nihicode.com/flutter/components/spring_line_chart) | A line chart you scrub. The crosshair glides between points, and the lines bend into their new shape when the data changes. |
 
-### Navigation
+</details>
+
+<details>
+<summary><b>Navigation</b> · 10</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -80,7 +232,10 @@ MaterialApp(
 | [Spring Tabs](https://ui.nihicode.com/flutter/components/spring_tabs) | A segmented tab bar whose indicator stretches toward the new tab, then snaps its tail in behind it. |
 | [Step Indicator](https://ui.nihicode.com/flutter/components/step_indicator) | Named steps joined by a line that fills as each one is finished and ticked off. |
 
-### Buttons
+</details>
+
+<details open>
+<summary><b>Buttons</b> · 11</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -96,7 +251,10 @@ MaterialApp(
 | [Icon Button](https://ui.nihicode.com/flutter/components/spring_icon_button) | A round icon button that can switch between two icons with a small spring turn. |
 | [Theme Toggle](https://ui.nihicode.com/flutter/components/theme_toggle) | A sun that slides behind a shadow and becomes a moon, for switching between light and dark. |
 
-### Effects
+</details>
+
+<details>
+<summary><b>Effects</b> · 7</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -108,7 +266,10 @@ MaterialApp(
 | [Text Reveal](https://ui.nihicode.com/flutter/components/text_reveal) | A headline whose words rise into place one after another. |
 | [Typing Text](https://ui.nihicode.com/flutter/components/typing_text) | Streams text in as if it were being typed, following live updates from an assistant. |
 
-### Inputs
+</details>
+
+<details>
+<summary><b>Inputs</b> · 17</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -130,7 +291,10 @@ MaterialApp(
 | [Tag Input](https://ui.nihicode.com/flutter/components/tag_input) | Turns typed words into chips that pop in, and removes them with a tap or backspace. |
 | [Wheel Picker](https://ui.nihicode.com/flutter/components/wheel_picker) | One or more rolling columns that click from item to item, for times, dates and units. |
 
-### Display
+</details>
+
+<details>
+<summary><b>Display</b> · 14</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -149,7 +313,10 @@ MaterialApp(
 | [Stat Card](https://ui.nihicode.com/flutter/components/stat_card) | One key figure that counts up, with its change against the last period and a small trend line. |
 | [Status Pill](https://ui.nihicode.com/flutter/components/status_pill) | A short status with a colored dot whose width springs when the word changes. |
 
-### Lists
+</details>
+
+<details>
+<summary><b>Lists</b> · 8</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -162,7 +329,10 @@ MaterialApp(
 | [Timeline](https://ui.nihicode.com/flutter/components/timeline) | Events along a line that draws itself down to the current one, which gives off a soft pulse. |
 | [Tree View](https://ui.nihicode.com/flutter/components/tree_view) | Nested folders that open with a spring, with guide lines that show what belongs where. |
 
-### Selection
+</details>
+
+<details>
+<summary><b>Selection</b> · 10</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -177,7 +347,10 @@ MaterialApp(
 | [Tactile Switch](https://ui.nihicode.com/flutter/components/tactile_switch) | An on/off switch whose thumb stretches under the finger, carries fling velocity and squashes against the end of its track. |
 | [Todo Item](https://ui.nihicode.com/flutter/components/todo_item) | A task row whose text is struck through by a line that draws itself when the task is done. |
 
-### Cards
+</details>
+
+<details>
+<summary><b>Cards</b> · 3</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -185,13 +358,19 @@ MaterialApp(
 | [Flip Card](https://ui.nihicode.com/flutter/components/flip_card) | A card with two sides that turns over with real depth and follows a sideways drag. |
 | [Tilt Card](https://ui.nihicode.com/flutter/components/tilt_card) | A card that leans toward the finger or cursor, with a glare that moves across it. |
 
-### Media
+</details>
+
+<details>
+<summary><b>Media</b> · 1</summary>
 
 | Widget | What it does |
 | --- | --- |
 | [Image Compare](https://ui.nihicode.com/flutter/components/image_compare) | Two pictures on top of each other with a handle that wipes between before and after. |
 
-### Feedback
+</details>
+
+<details>
+<summary><b>Feedback</b> · 3</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -199,48 +378,64 @@ MaterialApp(
 | [Success Check](https://ui.nihicode.com/flutter/components/success_check) | A circle that bounces in and draws its check mark, for the moment something is done. |
 | [Toast Stack](https://ui.nihicode.com/flutter/components/toast_stack) | Short messages that pile up at the bottom edge, fan out on hover or tap, and can be flung away. |
 
-### Planning
+</details>
+
+<details>
+<summary><b>Planning</b> · 1</summary>
 
 | Widget | What it does |
 | --- | --- |
 | [Range Calendar](https://ui.nihicode.com/flutter/components/range_calendar) | Drag across days to pick a range. The highlight stretches after your finger and flows from week to week. |
 
+</details>
+
 ## NiHi UI Pro
 
-[NiHi UI Pro](https://ui.nihicode.com/pricing) adds 22 more complex widgets. They
-follow the same rules and install the same way, through the MCP server with your
-license key. Monthly, yearly, or one payment for good.
+[NiHi UI Pro](https://ui.nihicode.com/pricing) adds **22 more complex widgets**: boards,
+calendars, players, wallets, maps and charts. They follow the same rules and install
+the same way, through the MCP server with your license key.
 
-- [Candlestick Chart](https://ui.nihicode.com/flutter/components/candlestick_chart): Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press.
-- [Coach Marks](https://ui.nihicode.com/flutter/components/coach_marks): A guided tour that darkens the screen and moves a spotlight from one real widget to the next.
-- [Context Menu](https://ui.nihicode.com/flutter/components/context_menu): A long press lifts the item out of the page, blurs everything behind it and attaches a menu.
-- [Credit Card Form](https://ui.nihicode.com/flutter/components/credit_card_form): A drawn card that fills in as people type and turns over for the security code, with real number checks.
-- [Day Schedule](https://ui.nihicode.com/flutter/components/day_schedule): A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour.
-- [Dot Globe](https://ui.nihicode.com/flutter/components/dot_globe): A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it.
-- [Flow Canvas](https://ui.nihicode.com/flutter/components/flow_canvas): An endless canvas of connected nodes. Drag one and its wires swing after it, pinch to zoom, pull from a port to connect.
-- [Kanban Board](https://ui.nihicode.com/flutter/components/kanban_board): Cards tilt as you carry them, columns open a gap, and everything else springs out of the way.
-- [Photo Viewer](https://ui.nihicode.com/flutter/components/photo_viewer): A thumbnail grid that opens photos from where they sit, with paging, pinch and double tap zoom, and a drag to dismiss.
-- [Player Sheet](https://ui.nihicode.com/flutter/components/player_sheet): A mini player that grows into a full screen as it is pulled up, moving the cover and title along the way.
-- [Radar Chart](https://ui.nihicode.com/flutter/components/radar_chart): Two overlapping shapes across several qualities, which bulge out from the center and morph between data.
-- [Scratch Card](https://ui.nihicode.com/flutter/components/scratch_card): A foil that is rubbed off with the finger and dissolves once enough of it is gone.
-- [Seat Map](https://ui.nihicode.com/flutter/components/seat_map): A cinema or plane plan with free, taken and picked seats, where picked seats pop and a limit is enforced.
-- [Speed Dial](https://ui.nihicode.com/flutter/components/speed_dial): A floating button that opens into labelled actions, each springing out a beat after the last.
-- [Spin Wheel](https://ui.nihicode.com/flutter/components/spin_wheel): A wheel that is thrown with the finger, clicks past its pointer and lands where you decided.
-- [Spring Bottom Sheet](https://ui.nihicode.com/flutter/components/spring_bottom_sheet): A modal sheet with snap points that follows the finger, hands scrolling over to its content and settles with the release velocity.
-- [Spring Carousel](https://ui.nihicode.com/flutter/components/spring_carousel): Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them.
-- [Spring Reorder List](https://ui.nihicode.com/flutter/components/spring_reorder_list): A short list whose rows lift, tilt with your speed and spring out of the way as you drag one past them.
-- [Story Viewer](https://ui.nihicode.com/flutter/components/story_viewer): Full-screen stories with progress segments, tap to skip, hold to pause and automatic advance.
-- [Swipe Deck](https://ui.nihicode.com/flutter/components/swipe_deck): A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo.
-- [Wallet Stack](https://ui.nihicode.com/flutter/components/wallet_stack): Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away.
-- [Waveform Player](https://ui.nihicode.com/flutter/components/waveform_player): A voice message with a waveform that can be scrubbed, whose bars swell around the playhead.
+- The source of every Pro widget, written into your project by your agent
+- Every new Pro release while your plan runs, or for good with the one-time plan
+- Monthly, yearly or once. See [pricing](https://ui.nihicode.com/pricing)
+
+<details>
+<summary><b>All 22 Pro widgets</b></summary>
+
+| Widget | What it does |
+| --- | --- |
+| [Candlestick Chart](https://ui.nihicode.com/flutter/components/candlestick_chart) | Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press. |
+| [Coach Marks](https://ui.nihicode.com/flutter/components/coach_marks) | A guided tour that darkens the screen and moves a spotlight from one real widget to the next. |
+| [Context Menu](https://ui.nihicode.com/flutter/components/context_menu) | A long press lifts the item out of the page, blurs everything behind it and attaches a menu. |
+| [Credit Card Form](https://ui.nihicode.com/flutter/components/credit_card_form) | A drawn card that fills in as people type and turns over for the security code, with real number checks. |
+| [Day Schedule](https://ui.nihicode.com/flutter/components/day_schedule) | A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour. |
+| [Dot Globe](https://ui.nihicode.com/flutter/components/dot_globe) | A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it. |
+| [Flow Canvas](https://ui.nihicode.com/flutter/components/flow_canvas) | An endless canvas of connected nodes. Drag one and its wires swing after it, pinch to zoom, pull from a port to connect. |
+| [Kanban Board](https://ui.nihicode.com/flutter/components/kanban_board) | Cards tilt as you carry them, columns open a gap, and everything else springs out of the way. |
+| [Photo Viewer](https://ui.nihicode.com/flutter/components/photo_viewer) | A thumbnail grid that opens photos from where they sit, with paging, pinch and double tap zoom, and a drag to dismiss. |
+| [Player Sheet](https://ui.nihicode.com/flutter/components/player_sheet) | A mini player that grows into a full screen as it is pulled up, moving the cover and title along the way. |
+| [Radar Chart](https://ui.nihicode.com/flutter/components/radar_chart) | Two overlapping shapes across several qualities, which bulge out from the center and morph between data. |
+| [Scratch Card](https://ui.nihicode.com/flutter/components/scratch_card) | A foil that is rubbed off with the finger and dissolves once enough of it is gone. |
+| [Seat Map](https://ui.nihicode.com/flutter/components/seat_map) | A cinema or plane plan with free, taken and picked seats, where picked seats pop and a limit is enforced. |
+| [Speed Dial](https://ui.nihicode.com/flutter/components/speed_dial) | A floating button that opens into labelled actions, each springing out a beat after the last. |
+| [Spin Wheel](https://ui.nihicode.com/flutter/components/spin_wheel) | A wheel that is thrown with the finger, clicks past its pointer and lands where you decided. |
+| [Spring Bottom Sheet](https://ui.nihicode.com/flutter/components/spring_bottom_sheet) | A modal sheet with snap points that follows the finger, hands scrolling over to its content and settles with the release velocity. |
+| [Spring Carousel](https://ui.nihicode.com/flutter/components/spring_carousel) | Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them. |
+| [Spring Reorder List](https://ui.nihicode.com/flutter/components/spring_reorder_list) | A short list whose rows lift, tilt with your speed and spring out of the way as you drag one past them. |
+| [Story Viewer](https://ui.nihicode.com/flutter/components/story_viewer) | Full-screen stories with progress segments, tap to skip, hold to pause and automatic advance. |
+| [Swipe Deck](https://ui.nihicode.com/flutter/components/swipe_deck) | A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo. |
+| [Wallet Stack](https://ui.nihicode.com/flutter/components/wallet_stack) | Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away. |
+| [Waveform Player](https://ui.nihicode.com/flutter/components/waveform_player) | A voice message with a waveform that can be scrubbed, whose bars swell around the playhead. |
+
+</details>
 
 Pro source is not in this repository. Everything here stays free and MIT licensed.
 
 ## Contributing
 
-Bug reports and widget ideas are welcome in the issues. This repository is
-published from the main NiHi UI source, so fixes land in the next release
-rather than through a merge here.
+Bug reports and widget ideas are welcome in the [issues](../../issues). This
+repository is published from the main NiHi UI source, so fixes land in the next
+release rather than through a merge here.
 
 ## License
 
