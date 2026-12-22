@@ -12,7 +12,7 @@
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16181d?style=flat-square"></a>
   <a href="https://ui.nihicode.com/docs/installation"><img alt="MCP server" src="https://img.shields.io/badge/MCP-ui.nihicode.com%2Fmcp-16181d?style=flat-square"></a>
   <img alt="101 free widgets" src="https://img.shields.io/badge/free%20widgets-101-e8593b?style=flat-square">
-  <img alt="22 Pro widgets" src="https://img.shields.io/badge/Pro%20widgets-22-c2371a?style=flat-square">
+  <img alt="23 Pro widgets" src="https://img.shields.io/badge/Pro%20widgets-23-c2371a?style=flat-square">
   <img alt="Flutter 3" src="https://img.shields.io/badge/Flutter-3-02569b?style=flat-square">
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-Flutter%20SDK%20only-2e7d32?style=flat-square">
 </p>
@@ -30,7 +30,7 @@
 </p>
 
 <p align="center">
-  Last updated December 22, 2026 · 101 free widgets · 22 more in Pro
+  Last updated December 22, 2026 · 101 free widgets · 23 more in Pro
 </p>
 
 NiHi UI is a library of Flutter widgets with spring motion built in. Ask your
@@ -90,56 +90,56 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/slide_to_confirm"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/slide_to_confirm-dark.webp">
-<img alt="Slide to Confirm: A handle that must be dragged across its track, for actions that should never happen by accident." src="./.github/assets/showcase/slide_to_confirm-light.webp" width="100%">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/paywall-dark.webp">
+<img alt="Paywall: A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for." src="./.github/assets/showcase/paywall-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/slide_to_confirm"><b>Slide to Confirm</b></a><br>
-<sub>A handle that must be dragged across its track, for actions that should never happen by accident.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/paywall"><b>Paywall</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/image_compare"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/image_compare-dark.webp">
-<img alt="Image Compare: Two pictures on top of each other with a handle that wipes between before and after." src="./.github/assets/showcase/image_compare-light.webp" width="100%">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/candlestick_chart-dark.webp">
+<img alt="Candlestick Chart: Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press." src="./.github/assets/showcase/candlestick_chart-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/image_compare"><b>Image Compare</b></a><br>
-<sub>Two pictures on top of each other with a handle that wipes between before and after.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/spring_nav_bar"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_nav_bar-dark.webp">
-<img alt="Spring Nav Bar: A bottom navigation bar whose highlight stretches to the new tab and unfolds its label." src="./.github/assets/showcase/spring_nav_bar-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/spring_nav_bar"><b>Spring Nav Bar</b></a><br>
-<sub>A bottom navigation bar whose highlight stretches to the new tab and unfolds its label.</sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/elastic_slider"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/elastic_slider-dark.webp">
-<img alt="Elastic Slider: A slider that thickens under the finger and stretches like rubber when dragged past either end." src="./.github/assets/showcase/elastic_slider-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/elastic_slider"><b>Elastic Slider</b></a><br>
-<sub>A slider that thickens under the finger and stretches like rubber when dragged past either end.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/candlestick_chart"><b>Candlestick Chart</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/flip_card"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/flip_card-dark.webp">
-<img alt="Flip Card: A card with two sides that turns over with real depth and follows a sideways drag." src="./.github/assets/showcase/flip_card-light.webp" width="100%">
+<a href="https://ui.nihicode.com/flutter/components/spring_line_chart"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_line_chart-dark.webp">
+<img alt="Spring Line Chart: A line chart you scrub. The crosshair glides between points, and the lines bend into their new shape when the data changes." src="./.github/assets/showcase/spring_line_chart-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/flip_card"><b>Flip Card</b></a><br>
-<sub>A card with two sides that turns over with real depth and follows a sideways drag.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/spring_line_chart"><b>Spring Line Chart</b></a><br>
+<sub>A line chart you scrub. The crosshair glides between points, and the lines bend into their new shape when the data changes.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/tactile_switch"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/tactile_switch-dark.webp">
-<img alt="Tactile Switch: An on/off switch whose thumb stretches under the finger, carries fling velocity and squashes against the end of its track." src="./.github/assets/showcase/tactile_switch-light.webp" width="100%">
+<a href="https://ui.nihicode.com/flutter/components/donut_chart"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/donut_chart-dark.webp">
+<img alt="Donut Chart: A ring of shares that opens clockwise, with a legend that highlights its part when tapped." src="./.github/assets/showcase/donut_chart-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/tactile_switch"><b>Tactile Switch</b></a><br>
-<sub>An on/off switch whose thumb stretches under the finger, carries fling velocity and squashes against the end of its track.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/donut_chart"><b>Donut Chart</b></a><br>
+<sub>A ring of shares that opens clockwise, with a legend that highlights its part when tapped.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/day_schedule-dark.webp">
+<img alt="Day Schedule: A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour." src="./.github/assets/showcase/day_schedule-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/day_schedule"><b>Day Schedule</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/radar_chart-dark.webp">
+<img alt="Radar Chart: Two overlapping shapes across several qualities, which bulge out from the center and morph between data." src="./.github/assets/showcase/radar_chart-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/radar_chart"><b>Radar Chart</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<sub>Two overlapping shapes across several qualities, which bulge out from the center and morph between data.</sub>
 </td>
 </tr>
 </table>
@@ -393,7 +393,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 
 ## NiHi UI Pro
 
-[NiHi UI Pro](https://ui.nihicode.com/pricing) adds **22 more complex widgets**: boards,
+[NiHi UI Pro](https://ui.nihicode.com/pricing) adds **23 more complex widgets**: boards,
 calendars, players, wallets, maps and charts. They follow the same rules and install
 the same way, through the MCP server with your license key.
 
@@ -402,7 +402,7 @@ the same way, through the MCP server with your license key.
 - Monthly, yearly or once. See [pricing](https://ui.nihicode.com/pricing)
 
 <details>
-<summary><b>All 22 Pro widgets</b></summary>
+<summary><b>All 23 Pro widgets</b></summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -414,6 +414,7 @@ the same way, through the MCP server with your license key.
 | [Dot Globe](https://ui.nihicode.com/flutter/components/dot_globe) | A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it. |
 | [Flow Canvas](https://ui.nihicode.com/flutter/components/flow_canvas) | An endless canvas of connected nodes. Drag one and its wires swing after it, pinch to zoom, pull from a port to connect. |
 | [Kanban Board](https://ui.nihicode.com/flutter/components/kanban_board) | Cards tilt as you carry them, columns open a gap, and everything else springs out of the way. |
+| [Paywall](https://ui.nihicode.com/flutter/components/paywall) | A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for. |
 | [Photo Viewer](https://ui.nihicode.com/flutter/components/photo_viewer) | A thumbnail grid that opens photos from where they sit, with paging, pinch and double tap zoom, and a drag to dismiss. |
 | [Player Sheet](https://ui.nihicode.com/flutter/components/player_sheet) | A mini player that grows into a full screen as it is pulled up, moving the cover and title along the way. |
 | [Radar Chart](https://ui.nihicode.com/flutter/components/radar_chart) | Two overlapping shapes across several qualities, which bulge out from the center and morph between data. |

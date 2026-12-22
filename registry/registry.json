@@ -4082,6 +4082,13 @@
       "tier": "pro"
     },
     {
+      "name": "paywall",
+      "title": "Paywall",
+      "description": "A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.",
+      "category": "overlays",
+      "tier": "pro"
+    },
+    {
       "name": "photo_viewer",
       "title": "Photo Viewer",
       "description": "A thumbnail grid that opens photos from where they sit, with paging, pinch and double tap zoom, and a drag to dismiss.",
