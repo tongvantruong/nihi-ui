@@ -48,8 +48,8 @@ Every widget has a live demo at [ui.nihicode.com](https://ui.nihicode.com/flutte
 
 ## Showcase
 
-Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup>Pro</sup> are part of
-[NiHi UI Pro](#nihi-ui-pro) and are not in this repository. Everything else is free.
+Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are part of
+[NiHi UI Pro](#nihi-ui-pro) and are not in this repository.
 
 <table>
 <tr>
@@ -58,7 +58,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/dot_globe-dark.webp">
 <img alt="Dot Globe: A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it." src="./.github/assets/showcase/dot_globe-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/dot_globe"><b>Dot Globe</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<br><a href="https://ui.nihicode.com/flutter/components/dot_globe"><b>Dot Globe</b></a><br>
 <sub>A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it.</sub>
 </td>
 <td width="50%" valign="top">
@@ -66,7 +66,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/voice_orb-dark.webp">
 <img alt="Voice Orb: A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode." src="./.github/assets/showcase/voice_orb-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/voice_orb"><b>Voice Orb</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<br><a href="https://ui.nihicode.com/flutter/components/voice_orb"><b>Voice Orb</b></a><br>
 <sub>A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode.</sub>
 </td>
 </tr>
@@ -76,7 +76,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/wallet_stack-dark.webp">
 <img alt="Wallet Stack: Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away." src="./.github/assets/showcase/wallet_stack-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/wallet_stack"><b>Wallet Stack</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<br><a href="https://ui.nihicode.com/flutter/components/wallet_stack"><b>Wallet Stack</b></a><br>
 <sub>Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away.</sub>
 </td>
 <td width="50%" valign="top">
@@ -84,7 +84,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/swipe_deck-dark.webp">
 <img alt="Swipe Deck: A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo." src="./.github/assets/showcase/swipe_deck-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/swipe_deck"><b>Swipe Deck</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<br><a href="https://ui.nihicode.com/flutter/components/swipe_deck"><b>Swipe Deck</b></a><br>
 <sub>A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo.</sub>
 </td>
 </tr>
@@ -112,7 +112,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spin_wheel-dark.webp">
 <img alt="Spin Wheel: A wheel that is thrown with the finger, clicks past its pointer and lands where you decided." src="./.github/assets/showcase/spin_wheel-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/spin_wheel"><b>Spin Wheel</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<br><a href="https://ui.nihicode.com/flutter/components/spin_wheel"><b>Spin Wheel</b></a><br>
 <sub>A wheel that is thrown with the finger, clicks past its pointer and lands where you decided.</sub>
 </td>
 <td width="50%" valign="top">
@@ -138,7 +138,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Items marked <sup
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/paywall-dark.webp">
 <img alt="Paywall: A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for." src="./.github/assets/showcase/paywall-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/paywall"><b>Paywall</b></a> <sup><a href="https://ui.nihicode.com/pricing">Pro</a></sup><br>
+<br><a href="https://ui.nihicode.com/flutter/components/paywall"><b>Paywall</b></a><br>
 <sub>A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.</sub>
 </td>
 </tr>
