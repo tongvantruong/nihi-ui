@@ -4,7 +4,7 @@
       "label": "Flutter",
       "installRoot": "lib/components/nihi_ui",
       "peerDependencies": [],
-      "count": 144
+      "count": 156
     },
     "react-native": {
       "label": "React Native",
@@ -16,7 +16,7 @@
         "expo-clipboard",
         "expo-haptics"
       ],
-      "count": 144
+      "count": 156
     }
   },
   "components": [
@@ -278,6 +278,43 @@
         "nihi_theme",
         "pressable",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "audio_visualizer",
+      "title": "Audio Visualizer",
+      "description": "Equalizer bars, in a row or a ring, that jump with the audio level and fall back slowly.",
+      "category": "media",
+      "tags": [
+        "audio",
+        "equalizer",
+        "visualizer",
+        "bars",
+        "music",
+        "podcast",
+        "playing",
+        "level",
+        "spectrum"
+      ],
+      "use": [
+        "Showing that audio is playing, next to a track, a podcast or a voice note."
+      ],
+      "avoid": [
+        "There is no audio level to show. A still icon is clearer than bars that pretend."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration. Pair it with a visible play or pause button that says what is playing. It rests flat with reduced motion."
+      ],
+      "motion": [
+        "Each bar rises fast and falls slowly, like a VU meter, with its own rhythm when only one level is given."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/audio_visualizer.dart",
+      "installPath": "lib/components/nihi_ui/free/audio_visualizer.dart",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {
@@ -1137,6 +1174,97 @@
         "nihi_theme",
         "pressable",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "expanding_search",
+      "title": "Expanding Search",
+      "description": "A search icon that springs open into a full search field with focus and keyboard, then folds back when you are done.",
+      "category": "inputs",
+      "tags": [
+        "search",
+        "field",
+        "expand",
+        "morph",
+        "header",
+        "toolbar",
+        "filter",
+        "query"
+      ],
+      "use": [
+        "A header or toolbar with little room, where search is one of several actions."
+      ],
+      "avoid": [
+        "Search is the main task of the screen. Show the field open from the start."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Clears and closes the field"
+        ],
+        [
+          "Enter",
+          "Submits the query"
+        ]
+      ],
+      "a11y": [
+        "The icon is a \"Search\" button. Once open, the field is a text field and the trailing button reads \"Clear search\" or \"Close search\"."
+      ],
+      "motion": [
+        "Width and corner radius spring together, overshooting a little as the field opens. Reduced motion opens and closes at once."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/expanding_search.dart",
+      "installPath": "lib/components/nihi_ui/free/expanding_search.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "fab_toolbar",
+      "title": "FAB Toolbar",
+      "description": "A floating action button that stretches sideways into a toolbar of actions, and folds back into a button.",
+      "category": "buttons",
+      "tags": [
+        "fab",
+        "floating action button",
+        "toolbar",
+        "actions",
+        "expand",
+        "morph",
+        "speed dial"
+      ],
+      "use": [
+        "Three to five related actions on a photo, map or document that should stay out of the way until needed."
+      ],
+      "avoid": [
+        "One action is enough. Use a plain floating button."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Opens or closes"
+        ],
+        [
+          "Escape",
+          "Closes"
+        ]
+      ],
+      "a11y": [
+        "The button reads \"Open actions\" or \"Close actions\" with its expanded state. Every action is a button with its label."
+      ],
+      "motion": [
+        "The width springs out with a little overshoot while the plus turns into a cross and the actions pop in one after another. Reduced motion switches at once."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/fab_toolbar.dart",
+      "installPath": "lib/components/nihi_ui/free/fab_toolbar.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
       ]
     },
     {
@@ -2442,6 +2570,49 @@
       "installPath": "lib/components/nihi_ui/free/range_slider_field.dart",
       "dependencies": [
         "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "reaction_picker",
+      "title": "Reaction Picker",
+      "description": "Long-press a message and a bar of emoji springs out above it. Slide across to choose, let go to pick.",
+      "category": "feedback",
+      "tags": [
+        "reaction",
+        "emoji",
+        "long press",
+        "chat",
+        "message",
+        "picker",
+        "slide",
+        "badge"
+      ],
+      "use": [
+        "Quick reactions on chat messages, comments or posts."
+      ],
+      "avoid": [
+        "The reaction changes something important. Use a clear button instead."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Closes the bar"
+        ]
+      ],
+      "a11y": [
+        "The message has a \"React\" action, and tapToOpen opens the bar with a tap. Every emoji is a button with its name."
+      ],
+      "motion": [
+        "The bar springs up from the message, the emoji under the finger grows with its name, and the chosen badge pops in. Reduced motion shows and hides them at once."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/reaction_picker.dart",
+      "installPath": "lib/components/nihi_ui/free/reaction_picker.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
         "spring_builder"
       ]
     },
@@ -3786,6 +3957,43 @@
       ]
     },
     {
+      "name": "streak_flame",
+      "title": "Streak Flame",
+      "description": "A habit streak counter with a flame that grows and flickers as the count rises, and cools to a grey ember at zero.",
+      "category": "display",
+      "tags": [
+        "streak",
+        "habit",
+        "flame",
+        "fire",
+        "counter",
+        "gamification",
+        "days",
+        "motivation"
+      ],
+      "use": [
+        "Showing how many days in a row someone kept a habit."
+      ],
+      "avoid": [
+        "Missing a day has a real cost. A flame going out can feel like a punishment."
+      ],
+      "keys": [],
+      "a11y": [
+        "Reads as one element, such as \"Streak, 12 days\". The flame itself is decoration."
+      ],
+      "motion": [
+        "The flame springs taller with the count and flickers faster, sparks fly when it goes up, and the number rolls. Reduced motion keeps the flame still and the number plain."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/streak_flame.dart",
+      "installPath": "lib/components/nihi_ui/free/streak_flame.dart",
+      "dependencies": [
+        "nihi_theme",
+        "rolling_number"
+      ]
+    },
+    {
       "name": "success_check",
       "title": "Success Check",
       "description": "A circle that bounces in and draws its check mark, for the moment something is done.",
@@ -4320,6 +4528,49 @@
       ]
     },
     {
+      "name": "week_strip",
+      "title": "Week Strip",
+      "description": "A swipeable row of days, a week at a time, with a pill that springs to the picked day and dots on busy days.",
+      "category": "selection",
+      "tags": [
+        "date",
+        "day",
+        "week",
+        "calendar",
+        "picker",
+        "schedule",
+        "strip",
+        "booking"
+      ],
+      "use": [
+        "Picking a day close to today, such as a booking, a workout or a departure."
+      ],
+      "avoid": [
+        "The date can be months away. A full calendar gets there faster."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between days, Enter or Space"
+        ]
+      ],
+      "a11y": [
+        "Every day reads its full weekday and date, and whether it is selected or has events."
+      ],
+      "motion": [
+        "The pill slides between days with a bouncy spring, and the strip pages by week. Reduced motion moves both at once."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/week_strip.dart",
+      "installPath": "lib/components/nihi_ui/free/week_strip.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
       "name": "wheel_picker",
       "title": "Wheel Picker",
       "description": "One or more rolling columns that click from item to item, for times, dates and units.",
@@ -4414,6 +4665,13 @@
       "tier": "pro"
     },
     {
+      "name": "delivery_tracker",
+      "title": "Delivery Tracker",
+      "description": "Order or trip progress with a drawn route, a courier dot that springs along it, a live ETA and steps that check off.",
+      "category": "display",
+      "tier": "pro"
+    },
+    {
       "name": "dot_globe",
       "title": "Dot Globe",
       "description": "A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it.",
@@ -4425,6 +4683,13 @@
       "title": "Flip Clock",
       "description": "A split-flap countdown whose digits fall over in 3D, with a shadow sweeping across each flap as it turns.",
       "category": "display",
+      "tier": "pro"
+    },
+    {
+      "name": "floating_player",
+      "title": "Floating Player",
+      "description": "A picture-in-picture mini player you drag anywhere. Thrown, it flies on and springs into the nearest corner; flicked off an edge, it goes away.",
+      "category": "media",
       "tier": "pro"
     },
     {
@@ -4446,6 +4711,13 @@
       "title": "Greeting Card",
       "description": "A folded card that opens like a book in 3D, with light falling across the pages as the cover turns.",
       "category": "effects",
+      "tier": "pro"
+    },
+    {
+      "name": "jiggle_grid",
+      "title": "Jiggle Grid",
+      "description": "A home screen style grid. Long-press and the tiles start to jiggle; drag one to a new place and the others spring out of its way.",
+      "category": "lists",
       "tier": "pro"
     },
     {
@@ -4477,6 +4749,13 @@
       "tier": "pro"
     },
     {
+      "name": "notification_stack",
+      "title": "Notification Stack",
+      "description": "Lock screen style grouped notifications. They rest as a stack with cards peeking behind, fan open into a list on tap, and swipe away one by one.",
+      "category": "feedback",
+      "tier": "pro"
+    },
+    {
       "name": "paywall",
       "title": "Paywall",
       "description": "A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.",
@@ -4495,6 +4774,13 @@
       "title": "Player Sheet",
       "description": "A mini player that grows into a full screen as it is pulled up, moving the cover and title along the way.",
       "category": "media",
+      "tier": "pro"
+    },
+    {
+      "name": "price_histogram",
+      "title": "Price Histogram",
+      "description": "A two-thumb price range over a bar histogram. Bars outside the range fade, and the count updates live.",
+      "category": "inputs",
       "tier": "pro"
     },
     {
@@ -4523,6 +4809,13 @@
       "title": "Shutter Button",
       "description": "A camera shutter that sinks under the thumb, snaps a photo on tap and records video while held, with a ring filling up.",
       "category": "media",
+      "tier": "pro"
+    },
+    {
+      "name": "sleep_dial",
+      "title": "Sleep Dial",
+      "description": "A 24-hour ring with a bedtime and a wake handle. The arc between them is the sleep window, with the total in the middle.",
+      "category": "inputs",
       "tier": "pro"
     },
     {
@@ -4874,6 +5167,43 @@
         "nihi_theme",
         "pressable",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "audio_visualizer",
+      "title": "Audio Visualizer",
+      "description": "Equalizer bars, in a row or a ring, that jump with the audio level and fall back slowly.",
+      "category": "media",
+      "tags": [
+        "audio",
+        "equalizer",
+        "visualizer",
+        "bars",
+        "music",
+        "podcast",
+        "playing",
+        "level",
+        "spectrum"
+      ],
+      "use": [
+        "Showing that audio is playing, next to a track, a podcast or a voice note."
+      ],
+      "avoid": [
+        "There is no audio level to show. A still icon is clearer than bars that pretend."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration. Pair it with a visible play or pause button that says what is playing. It rests flat with reduced motion."
+      ],
+      "motion": [
+        "Each bar rises fast and falls slowly, like a VU meter, with its own rhythm when only one level is given."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/audio_visualizer.tsx",
+      "installPath": "src/components/nihi-ui/free/audio_visualizer.tsx",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {
@@ -5733,6 +6063,97 @@
         "nihi_theme",
         "pressable",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "expanding_search",
+      "title": "Expanding Search",
+      "description": "A search icon that springs open into a full search field with focus and keyboard, then folds back when you are done.",
+      "category": "inputs",
+      "tags": [
+        "search",
+        "field",
+        "expand",
+        "morph",
+        "header",
+        "toolbar",
+        "filter",
+        "query"
+      ],
+      "use": [
+        "A header or toolbar with little room, where search is one of several actions."
+      ],
+      "avoid": [
+        "Search is the main task of the screen. Show the field open from the start."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Clears and closes the field"
+        ],
+        [
+          "Enter",
+          "Submits the query"
+        ]
+      ],
+      "a11y": [
+        "The icon is a \"Search\" button. Once open, the field is a text field and the trailing button reads \"Clear search\" or \"Close search\"."
+      ],
+      "motion": [
+        "Width and corner radius spring together, overshooting a little as the field opens. Reduced motion opens and closes at once."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/expanding_search.tsx",
+      "installPath": "src/components/nihi-ui/free/expanding_search.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "fab_toolbar",
+      "title": "FAB Toolbar",
+      "description": "A floating action button that stretches sideways into a toolbar of actions, and folds back into a button.",
+      "category": "buttons",
+      "tags": [
+        "fab",
+        "floating action button",
+        "toolbar",
+        "actions",
+        "expand",
+        "morph",
+        "speed dial"
+      ],
+      "use": [
+        "Three to five related actions on a photo, map or document that should stay out of the way until needed."
+      ],
+      "avoid": [
+        "One action is enough. Use a plain floating button."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Opens or closes"
+        ],
+        [
+          "Escape",
+          "Closes"
+        ]
+      ],
+      "a11y": [
+        "The button reads \"Open actions\" or \"Close actions\" with its expanded state. Every action is a button with its label."
+      ],
+      "motion": [
+        "The width springs out with a little overshoot while the plus turns into a cross and the actions pop in one after another. Reduced motion switches at once."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/fab_toolbar.tsx",
+      "installPath": "src/components/nihi-ui/free/fab_toolbar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
       ]
     },
     {
@@ -7040,6 +7461,49 @@
       "installPath": "src/components/nihi-ui/free/range_slider_field.tsx",
       "dependencies": [
         "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "reaction_picker",
+      "title": "Reaction Picker",
+      "description": "Long-press a message and a bar of emoji springs out above it. Slide across to choose, let go to pick.",
+      "category": "feedback",
+      "tags": [
+        "reaction",
+        "emoji",
+        "long press",
+        "chat",
+        "message",
+        "picker",
+        "slide",
+        "badge"
+      ],
+      "use": [
+        "Quick reactions on chat messages, comments or posts."
+      ],
+      "avoid": [
+        "The reaction changes something important. Use a clear button instead."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Closes the bar"
+        ]
+      ],
+      "a11y": [
+        "The message has a \"React\" action, and tapToOpen opens the bar with a tap. Every emoji is a button with its name."
+      ],
+      "motion": [
+        "The bar springs up from the message, the emoji under the finger grows with its name, and the chosen badge pops in. Reduced motion shows and hides them at once."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/reaction_picker.tsx",
+      "installPath": "src/components/nihi-ui/free/reaction_picker.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
         "spring_builder"
       ]
     },
@@ -8389,6 +8853,44 @@
       ]
     },
     {
+      "name": "streak_flame",
+      "title": "Streak Flame",
+      "description": "A habit streak counter with a flame that grows and flickers as the count rises, and cools to a grey ember at zero.",
+      "category": "display",
+      "tags": [
+        "streak",
+        "habit",
+        "flame",
+        "fire",
+        "counter",
+        "gamification",
+        "days",
+        "motivation"
+      ],
+      "use": [
+        "Showing how many days in a row someone kept a habit."
+      ],
+      "avoid": [
+        "Missing a day has a real cost. A flame going out can feel like a punishment."
+      ],
+      "keys": [],
+      "a11y": [
+        "Reads as one element, such as \"Streak, 12 days\". The flame itself is decoration."
+      ],
+      "motion": [
+        "The flame springs taller with the count and flickers faster, sparks fly when it goes up, and the number rolls. Reduced motion keeps the flame still and the number plain."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/streak_flame.tsx",
+      "installPath": "src/components/nihi-ui/free/streak_flame.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "rolling_number",
+        "spring_builder"
+      ]
+    },
+    {
       "name": "success_check",
       "title": "Success Check",
       "description": "A circle that bounces in and draws its check mark, for the moment something is done.",
@@ -8919,6 +9421,49 @@
       "installPath": "src/components/nihi-ui/free/typing_text.tsx",
       "dependencies": [
         "nihi_theme"
+      ]
+    },
+    {
+      "name": "week_strip",
+      "title": "Week Strip",
+      "description": "A swipeable row of days, a week at a time, with a pill that springs to the picked day and dots on busy days.",
+      "category": "selection",
+      "tags": [
+        "date",
+        "day",
+        "week",
+        "calendar",
+        "picker",
+        "schedule",
+        "strip",
+        "booking"
+      ],
+      "use": [
+        "Picking a day close to today, such as a booking, a workout or a departure."
+      ],
+      "avoid": [
+        "The date can be months away. A full calendar gets there faster."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between days, Enter or Space"
+        ]
+      ],
+      "a11y": [
+        "Every day reads its full weekday and date, and whether it is selected or has events."
+      ],
+      "motion": [
+        "The pill slides between days with a bouncy spring, and the strip pages by week. Reduced motion moves both at once."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/week_strip.tsx",
+      "installPath": "src/components/nihi-ui/free/week_strip.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
       ]
     },
     {
