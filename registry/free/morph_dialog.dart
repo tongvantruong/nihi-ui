@@ -1,9 +1,9 @@
 // ---nihi
 // title: Morph Dialog
-// description: A dialog that grows out of the widget that opened it and collapses back into it, on one interruptible spring.
+// description: A dialog that grows out of the element that opened it and collapses back into it, on one interruptible spring.
 // category: overlays
 // tags: dialog, modal, container transform, shared element, popup, spring
-// use: A short decision or a few details that belong to the widget that was tapped.
+// use: A short decision or a few details that belong to the element that was tapped.
 // avoid: Nothing on screen leads to it. Use Spring Alert.
 // keys: Escape = Closes the dialog
 // a11y: The focus moves into the dialog and returns to its trigger.

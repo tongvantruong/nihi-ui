@@ -1,6 +1,6 @@
 // ---nihi
 // title: NiHi UI Theme
-// description: ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI widget.
+// description: ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI component.
 // category: foundation
 // tags: theme, tokens, colors, radius, spring, dark mode
 // ---
@@ -10,7 +10,7 @@ import 'package:flutter/physics.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 
-/// Design tokens shared by every NiHi UI widget.
+/// Design tokens shared by every NiHi UI component.
 ///
 /// Registering it is optional: [NiHiTheme.of] falls back to [light] or
 /// [dark] based on the ambient [Theme] brightness. Register a customized copy
@@ -131,7 +131,7 @@ class NiHiTheme extends ThemeExtension<NiHiTheme> {
   /// Visible overshoot. For small elements and released stretches.
   final SpringDescription bouncy;
 
-  /// Whether widgets trigger [HapticFeedback].
+  /// Whether components trigger [HapticFeedback].
   final bool haptics;
 
   /// Default tokens for light mode.

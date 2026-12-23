@@ -4,7 +4,7 @@
     {
       "name": "nihi_theme",
       "title": "NiHi UI Theme",
-      "description": "ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI widget.",
+      "description": "ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI component.",
       "category": "foundation",
       "tags": [
         "theme",
@@ -174,7 +174,7 @@
     {
       "name": "anchored_popup",
       "title": "Anchored Popup",
-      "description": "Opens any content next to the widget that was tapped, flips to stay on screen and grows out of its anchor.",
+      "description": "Opens any content next to the element that was tapped, flips to stay on screen and grows out of its anchor.",
       "category": "foundation",
       "tags": [
         "popover",
@@ -1676,7 +1676,7 @@
     {
       "name": "morph_dialog",
       "title": "Morph Dialog",
-      "description": "A dialog that grows out of the widget that opened it and collapses back into it, on one interruptible spring.",
+      "description": "A dialog that grows out of the element that opened it and collapses back into it, on one interruptible spring.",
       "category": "overlays",
       "tags": [
         "dialog",
@@ -1687,7 +1687,7 @@
         "spring"
       ],
       "use": [
-        "A short decision or a few details that belong to the widget that was tapped."
+        "A short decision or a few details that belong to the element that was tapped."
       ],
       "avoid": [
         "Nothing on screen leads to it. Use Spring Alert."
@@ -4261,7 +4261,7 @@
     {
       "name": "coach_marks",
       "title": "Coach Marks",
-      "description": "A guided tour that darkens the screen and moves a spotlight from one real widget to the next.",
+      "description": "A guided tour that darkens the screen and moves a spotlight from one real element to the next.",
       "category": "overlays",
       "tier": "pro"
     },

@@ -14,6 +14,7 @@
   <img alt="107 free widgets" src="https://img.shields.io/badge/free%20widgets-107-e8593b?style=flat-square">
   <img alt="36 Pro widgets" src="https://img.shields.io/badge/Pro%20widgets-36-c2371a?style=flat-square">
   <img alt="Flutter 3" src="https://img.shields.io/badge/Flutter-3-02569b?style=flat-square">
+  <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-087ea4?style=flat-square">
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-Flutter%20SDK%20only-2e7d32?style=flat-square">
 </p>
 
@@ -30,18 +31,25 @@
 </p>
 
 <p align="center">
-  Last updated December 22, 2026 · 107 free widgets · 36 more in Pro
+  Last updated December 23, 2026 · 107 free widgets · 36 more in Pro
 </p>
 
-NiHi UI is a library of Flutter widgets with spring motion built in. Ask your
+NiHi UI is a library of UI components for mobile apps with spring motion built
+in, for **Flutter** and **React Native**, with more frameworks to come. Ask your
 coding agent for one and it writes the source into your project: you own the
-file, and there is nothing to add to `pubspec.yaml`.
+file, and there is no NiHi UI package to add.
+
+This repository holds the free **Flutter** source. Every component also exists
+for **React Native**: your agent gets it from the MCP server with
+`framework: "react-native"`, and each page on
+[ui.nihicode.com](https://ui.nihicode.com/flutter/components/) has a Flutter / React Native switch
+with its code.
 
 - **107 free widgets**, from buttons and form fields to charts, sheets and media
 - **One theme.** Every widget reads the same `NiHiTheme` for color, radius, springs and haptics, in light and dark
 - **Motion with a reason.** Springs you can interrupt mid-flight, and a reduced motion path for every animation
 - **Accessible.** Semantics, keyboard support and text scaling throughout
-- **No packages.** Each widget depends only on the Flutter SDK
+- **No NiHi UI package.** Flutter widgets depend only on the Flutter SDK; React Native components on Reanimated, Gesture Handler, react-native-svg, expo-clipboard and expo-haptics
 - **Made for AI tools.** An MCP server, `llms.txt` and Markdown docs for every widget
 
 Every widget has a live demo at [ui.nihicode.com](https://ui.nihicode.com/flutter/components/).
@@ -159,6 +167,9 @@ claude mcp add --transport http nihi-ui https://ui.nihicode.com/mcp
 > the widget and the theme into `lib/components/nihi_ui/`.
 
 Cursor, Windsurf and VS Code: see [Installation](https://ui.nihicode.com/docs/installation).
+For React Native, say so in the request, e.g. *"Add the NiHi UI slide_to_confirm to
+this React Native app."* New to coding? Follow a beginner guide for
+[React Native](https://ui.nihicode.com/docs/first-app) or [Flutter](https://ui.nihicode.com/docs/first-app-flutter).
 
 **2. Or copy the files by hand.** Put `registry/theme/nihi_theme.dart` and the
 widget from `registry/free/` under `lib/components/nihi_ui/`, keeping the folders.
@@ -182,8 +193,8 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 
 | Widget | What it does |
 | --- | --- |
-| [NiHi UI Theme](https://ui.nihicode.com/flutter/components/nihi_theme) | ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI widget. |
-| [Anchored Popup](https://ui.nihicode.com/flutter/components/anchored_popup) | Opens any content next to the widget that was tapped, flips to stay on screen and grows out of its anchor. |
+| [NiHi UI Theme](https://ui.nihicode.com/flutter/components/nihi_theme) | ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI component. |
+| [Anchored Popup](https://ui.nihicode.com/flutter/components/anchored_popup) | Opens any content next to the element that was tapped, flips to stay on screen and grows out of its anchor. |
 | [Pressable](https://ui.nihicode.com/flutter/components/pressable) | Makes anything tappable with a spring press, a focus ring, keyboard activation, haptics and correct button semantics. |
 | [Spring Builder](https://ui.nihicode.com/flutter/components/spring_builder) | Rebuilds its child with a value that springs to every new target, keeping its speed when the target changes halfway. |
 
@@ -195,7 +206,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 | Widget | What it does |
 | --- | --- |
 | [Action Sheet](https://ui.nihicode.com/flutter/components/action_sheet) | A short list of actions that rises from the bottom, with a separate cancel button and swipe to dismiss. |
-| [Morph Dialog](https://ui.nihicode.com/flutter/components/morph_dialog) | A dialog that grows out of the widget that opened it and collapses back into it, on one interruptible spring. |
+| [Morph Dialog](https://ui.nihicode.com/flutter/components/morph_dialog) | A dialog that grows out of the element that opened it and collapses back into it, on one interruptible spring. |
 | [Popover Menu](https://ui.nihicode.com/flutter/components/popover_menu) | A dropdown menu of actions that springs out of its button, with icons, dividers, checks and destructive rows. |
 | [Spring Alert](https://ui.nihicode.com/flutter/components/spring_alert) | A centered alert that asks one question and pops in with a bounce, with an icon and clear buttons. |
 | [Spring Tooltip](https://ui.nihicode.com/flutter/components/spring_tooltip) | A small label with an arrow that pops up on tap, hover or focus and points at its target. |
@@ -415,7 +426,7 @@ the same way, through the MCP server with your license key.
 | [Advent Calendar](https://ui.nihicode.com/flutter/components/advent_calendar) | A grid of little doors that swing open on their hinges, one a day, and shake when it is too early. |
 | [Candlestick Chart](https://ui.nihicode.com/flutter/components/candlestick_chart) | Stock and crypto prices with pinch or button zoom, momentum panning and a crosshair on long press. |
 | [Chapter Scrubber](https://ui.nihicode.com/flutter/components/chapter_scrubber) | A podcast seek bar split into chapters that grows when grabbed, shows the chapter under your finger, and snaps to chapter starts. |
-| [Coach Marks](https://ui.nihicode.com/flutter/components/coach_marks) | A guided tour that darkens the screen and moves a spotlight from one real widget to the next. |
+| [Coach Marks](https://ui.nihicode.com/flutter/components/coach_marks) | A guided tour that darkens the screen and moves a spotlight from one real element to the next. |
 | [Context Menu](https://ui.nihicode.com/flutter/components/context_menu) | A long press lifts the item out of the page, blurs everything behind it and attaches a menu. |
 | [Credit Card Form](https://ui.nihicode.com/flutter/components/credit_card_form) | A drawn card that fills in as people type and turns over for the security code, with real number checks. |
 | [Day Schedule](https://ui.nihicode.com/flutter/components/day_schedule) | A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour. |

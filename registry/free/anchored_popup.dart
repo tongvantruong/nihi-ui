@@ -1,6 +1,6 @@
 // ---nihi
 // title: Anchored Popup
-// description: Opens any content next to the widget that was tapped, flips to stay on screen and grows out of its anchor.
+// description: Opens any content next to the element that was tapped, flips to stay on screen and grows out of its anchor.
 // category: foundation
 // tags: popover, popup, overlay, menu, dropdown, anchor, position
 // use: A small panel belongs to one control, such as a filter, a color picker or a quick form.
