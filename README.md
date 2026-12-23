@@ -71,10 +71,10 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/voice_orb-dark.webp">
-<img alt="Voice Orb: A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode." src="./.github/assets/showcase/voice_orb-light.webp" width="100%">
+<img alt="Voice Orb: A liquid orb in your accent color that breathes while idle and swells and ripples with the voice level." src="./.github/assets/showcase/voice_orb-light.webp" width="100%">
 </picture></a>
 <br><a href="https://ui.nihicode.com/flutter/components/voice_orb"><b>Voice Orb</b></a><br>
-<sub>A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode.</sub>
+<sub>A liquid orb in your accent color that breathes while idle and swells and ripples with the voice level.</sub>
 </td>
 </tr>
 <tr>
@@ -460,7 +460,7 @@ the same way, through the MCP server with your license key.
 | [Story Viewer](https://ui.nihicode.com/flutter/components/story_viewer) | Full-screen stories with progress segments, tap to skip, hold to pause and automatic advance. |
 | [String Lights](https://ui.nihicode.com/flutter/components/string_lights) | A sagging wire of glowing bulbs that twinkle in patterns and swing when you pluck them. |
 | [Swipe Deck](https://ui.nihicode.com/flutter/components/swipe_deck) | A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo. |
-| [Voice Orb](https://ui.nihicode.com/flutter/components/voice_orb) | A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode. |
+| [Voice Orb](https://ui.nihicode.com/flutter/components/voice_orb) | A liquid orb in your accent color that breathes while idle and swells and ripples with the voice level. |
 | [Voice Recorder Button](https://ui.nihicode.com/flutter/components/voice_recorder_button) | Hold the mic to record a voice note, slide left to throw it away, or slide up to lock and keep talking hands-free. |
 | [Wallet Stack](https://ui.nihicode.com/flutter/components/wallet_stack) | Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away. |
 | [Waveform Player](https://ui.nihicode.com/flutter/components/waveform_player) | A voice message with a waveform that can be scrubbed, whose bars swell around the playhead. |

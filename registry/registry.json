@@ -4591,7 +4591,7 @@
     {
       "name": "voice_orb",
       "title": "Voice Orb",
-      "description": "A glowing liquid orb that breathes while idle and swells and ripples with the voice level, like an AI voice mode.",
+      "description": "A liquid orb in your accent color that breathes while idle and swells and ripples with the voice level.",
       "category": "media",
       "tier": "pro"
     },
