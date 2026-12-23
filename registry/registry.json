@@ -1,5 +1,24 @@
 {
-  "installRoot": "lib/components/nihi_ui",
+  "frameworks": {
+    "flutter": {
+      "label": "Flutter",
+      "installRoot": "lib/components/nihi_ui",
+      "peerDependencies": [],
+      "count": 144
+    },
+    "react-native": {
+      "label": "React Native",
+      "installRoot": "src/components/nihi-ui",
+      "peerDependencies": [
+        "react-native-reanimated",
+        "react-native-gesture-handler",
+        "react-native-svg",
+        "expo-clipboard",
+        "expo-haptics"
+      ],
+      "count": 144
+    }
+  },
   "components": [
     {
       "name": "nihi_theme",
@@ -20,6 +39,7 @@
       "a11y": [],
       "motion": [],
       "tier": "theme",
+      "framework": "flutter",
       "file": "theme/nihi_theme.dart",
       "installPath": "lib/components/nihi_ui/theme/nihi_theme.dart",
       "dependencies": []
@@ -60,6 +80,7 @@
         "Springs up from below and can be flicked away."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/action_sheet.dart",
       "installPath": "lib/components/nihi_ui/free/action_sheet.dart",
       "dependencies": [
@@ -95,6 +116,7 @@
         "Squares appear diagonally from the first week to the last."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/activity_heatmap.dart",
       "installPath": "lib/components/nihi_ui/free/activity_heatmap.dart",
       "dependencies": [
@@ -131,6 +153,7 @@
         "Rings start one after another and settle with a small overshoot."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/activity_rings.dart",
       "installPath": "lib/components/nihi_ui/free/activity_rings.dart",
       "dependencies": [
@@ -165,6 +188,7 @@
         "Letters near the finger swell outward in a wave."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/alphabet_list.dart",
       "installPath": "lib/components/nihi_ui/free/alphabet_list.dart",
       "dependencies": [
@@ -206,6 +230,7 @@
         "Springs out of the edge that touches its anchor."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/anchored_popup.dart",
       "installPath": "lib/components/nihi_ui/free/anchored_popup.dart",
       "dependencies": [
@@ -246,6 +271,7 @@
         "The capsule springs into a circle while it works and back when it is done. A failure shakes it."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/async_button.dart",
       "installPath": "lib/components/nihi_ui/free/async_button.dart",
       "dependencies": [
@@ -282,6 +308,7 @@
         "Drifts in a loop of about half a minute. Reduced motion shows one still picture."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/aurora_background.dart",
       "installPath": "lib/components/nihi_ui/free/aurora_background.dart",
       "dependencies": [
@@ -329,6 +356,7 @@
         "The list unfolds with a spring and pushes the content under it down."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/autocomplete_field.dart",
       "installPath": "lib/components/nihi_ui/free/autocomplete_field.dart",
       "dependencies": [
@@ -371,6 +399,7 @@
         "Avatars slide apart with a spring and gather again on the next tap."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/avatar_stack.dart",
       "installPath": "lib/components/nihi_ui/free/avatar_stack.dart",
       "dependencies": [
@@ -412,6 +441,7 @@
         "Bars rise in a wave and spring to new values. The touched bar keeps its color while the others fade."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/bar_chart.dart",
       "installPath": "lib/components/nihi_ui/free/bar_chart.dart",
       "dependencies": [
@@ -455,6 +485,7 @@
         "The pressed segment takes 30% more room with a spring."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/button_group.dart",
       "installPath": "lib/components/nihi_ui/free/button_group.dart",
       "dependencies": [
@@ -491,6 +522,7 @@
         "New bubbles spring up from the bottom corner. Typing dots wave."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/chat_thread.dart",
       "installPath": "lib/components/nihi_ui/free/chat_thread.dart",
       "dependencies": [
@@ -534,6 +566,7 @@
         "A picked chip widens to fit its check mark."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/choice_chips.dart",
       "installPath": "lib/components/nihi_ui/free/choice_chips.dart",
       "dependencies": [
@@ -570,6 +603,7 @@
         "Driven by the scroll position, so it never moves on its own."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/collapsing_header.dart",
       "installPath": "lib/components/nihi_ui/free/collapsing_header.dart",
       "dependencies": [
@@ -613,6 +647,7 @@
         "The ring grows around the new color while the old ring closes."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/color_swatches.dart",
       "installPath": "lib/components/nihi_ui/free/color_swatches.dart",
       "dependencies": [
@@ -663,6 +698,7 @@
         "The highlight glides, and the panel springs to the height of its results."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/command_palette.dart",
       "installPath": "lib/components/nihi_ui/free/command_palette.dart",
       "dependencies": [
@@ -697,6 +733,7 @@
         "90 pieces with their own speed, spin and drag, drawn in one pass."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/confetti.dart",
       "installPath": "lib/components/nihi_ui/free/confetti.dart",
       "dependencies": [
@@ -735,6 +772,7 @@
         "The icon flips into a check mark and flips back after two seconds."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/copy_button.dart",
       "installPath": "lib/components/nihi_ui/free/copy_button.dart",
       "dependencies": [
@@ -770,6 +808,7 @@
         "Pops when the number goes up, and shrinks away at zero."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/count_badge.dart",
       "installPath": "lib/components/nihi_ui/free/count_badge.dart",
       "dependencies": [
@@ -805,6 +844,7 @@
         "A digit only moves when it changes."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/countdown.dart",
       "installPath": "lib/components/nihi_ui/free/countdown.dart",
       "dependencies": [
@@ -842,6 +882,7 @@
         "None. It is still, and the screen inside moves as it likes."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/device_frame.dart",
       "installPath": "lib/components/nihi_ui/free/device_frame.dart",
       "dependencies": []
@@ -884,6 +925,7 @@
         "The pointer follows the finger's angle and springs onto the nearest step."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/dial_knob.dart",
       "installPath": "lib/components/nihi_ui/free/dial_knob.dart",
       "dependencies": [
@@ -928,6 +970,7 @@
         "The ring opens once. A picked part grows outward."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/donut_chart.dart",
       "installPath": "lib/components/nihi_ui/free/donut_chart.dart",
       "dependencies": [
@@ -969,6 +1012,7 @@
         "The track thickens on touch and stretches past either end."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/elastic_slider.dart",
       "installPath": "lib/components/nihi_ui/free/elastic_slider.dart",
       "dependencies": [
@@ -1002,6 +1046,7 @@
         "The icon springs in and then stays still."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/empty_state.dart",
       "installPath": "lib/components/nihi_ui/free/empty_state.dart",
       "dependencies": [
@@ -1043,6 +1088,7 @@
         "The height springs open while the details fade in."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/expandable_card.dart",
       "installPath": "lib/components/nihi_ui/free/expandable_card.dart",
       "dependencies": [
@@ -1084,6 +1130,7 @@
         "The height springs open while the fade at the last line disappears."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/expandable_text.dart",
       "installPath": "lib/components/nihi_ui/free/expandable_text.dart",
       "dependencies": [
@@ -1121,6 +1168,7 @@
         "Sparks slow down in the air, fall, twinkle and fade, all drawn in one pass."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/fireworks.dart",
       "installPath": "lib/components/nihi_ui/free/fireworks.dart",
       "dependencies": []
@@ -1158,6 +1206,7 @@
         "Turns with a bouncy spring that keeps the speed of a flick."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/flip_card.dart",
       "installPath": "lib/components/nihi_ui/free/flip_card.dart",
       "dependencies": [
@@ -1192,6 +1241,7 @@
         "The needle swings with a light, bouncy spring."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/gauge.dart",
       "installPath": "lib/components/nihi_ui/free/gauge.dart",
       "dependencies": [
@@ -1230,6 +1280,7 @@
         "Colors circle the edge, with a soft glow that breathes in and out."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/glow_border.dart",
       "installPath": "lib/components/nihi_ui/free/glow_border.dart",
       "dependencies": [
@@ -1266,6 +1317,7 @@
         "Each heart springs up past full size, settles with a tilt, then rises and fades."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/heart_burst.dart",
       "installPath": "lib/components/nihi_ui/free/heart_burst.dart",
       "dependencies": [
@@ -1305,6 +1357,7 @@
         "Fills at a steady speed and springs back when released early."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/hold_button.dart",
       "installPath": "lib/components/nihi_ui/free/hold_button.dart",
       "dependencies": [
@@ -1343,6 +1396,7 @@
         "The handle springs to a tap and swings gently once to show that it moves."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/image_compare.dart",
       "installPath": "lib/components/nihi_ui/free/image_compare.dart",
       "dependencies": [
@@ -1383,6 +1437,7 @@
         "Pushes the content below it down with a spring, and gives the space back."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/inline_banner.dart",
       "installPath": "lib/components/nihi_ui/free/inline_banner.dart",
       "dependencies": [
@@ -1426,6 +1481,7 @@
         "The field's background fades in while the buttons spring in."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/inline_edit.dart",
       "installPath": "lib/components/nihi_ui/free/inline_edit.dart",
       "dependencies": [
@@ -1466,6 +1522,7 @@
         "The heart overshoots while eight dots fly out. Reduced motion only changes the fill."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/like_button.dart",
       "installPath": "lib/components/nihi_ui/free/like_button.dart",
       "dependencies": [
@@ -1501,6 +1558,7 @@
         "Each dot hops a little after the one before it. Reduced motion shows still dots."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/loading_dots.dart",
       "installPath": "lib/components/nihi_ui/free/loading_dots.dart",
       "dependencies": [
@@ -1535,6 +1593,7 @@
         "Runs at a constant speed and takes over the speed of a throw."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/marquee.dart",
       "installPath": "lib/components/nihi_ui/free/marquee.dart",
       "dependencies": []
@@ -1575,6 +1634,7 @@
         "The send button springs in and the box grows line by line."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/message_composer.dart",
       "installPath": "lib/components/nihi_ui/free/message_composer.dart",
       "dependencies": [
@@ -1621,6 +1681,7 @@
         "New digits rise into place, and the text shrinks to fit long amounts."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/money_input.dart",
       "installPath": "lib/components/nihi_ui/free/money_input.dart",
       "dependencies": [
@@ -1665,6 +1726,7 @@
         "The picked face grows while its neighbors make room."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/mood_picker.dart",
       "installPath": "lib/components/nihi_ui/free/mood_picker.dart",
       "dependencies": [
@@ -1705,6 +1767,7 @@
         "One spring drives the size, corners and content, and can be reversed halfway."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/morph_dialog.dart",
       "installPath": "lib/components/nihi_ui/free/morph_dialog.dart",
       "dependencies": [
@@ -1752,6 +1815,7 @@
         "The field itself grows into the list and keeps the chosen option in place."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/morph_select.dart",
       "installPath": "lib/components/nihi_ui/free/morph_select.dart",
       "dependencies": [
@@ -1793,6 +1857,7 @@
         "Each key sinks and a soft circle flashes under it."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/number_pad.dart",
       "installPath": "lib/components/nihi_ui/free/number_pad.dart",
       "dependencies": [
@@ -1834,6 +1899,7 @@
         "Artwork moves faster than the text while swiping, which adds depth."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/onboarding_pager.dart",
       "installPath": "lib/components/nihi_ui/free/onboarding_pager.dart",
       "dependencies": [
@@ -1869,6 +1935,7 @@
         "The pill's width flows from one dot to the next as the page moves."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/page_dots.dart",
       "installPath": "lib/components/nihi_ui/free/page_dots.dart",
       "dependencies": [
@@ -1908,6 +1975,7 @@
         "The meter's bars fill one by one with a spring."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/password_field.dart",
       "installPath": "lib/components/nihi_ui/free/password_field.dart",
       "dependencies": [
@@ -1954,6 +2022,7 @@
         "Digits pop in, and a wrong code shakes the row."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/pin_input.dart",
       "installPath": "lib/components/nihi_ui/free/pin_input.dart",
       "dependencies": [
@@ -2002,6 +2071,7 @@
         "Grows out of the corner next to the button."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/popover_menu.dart",
       "installPath": "lib/components/nihi_ui/free/popover_menu.dart",
       "dependencies": [
@@ -2046,6 +2116,7 @@
         "Shrinks to 96% while pressed and springs back. Reduced motion removes the shrink."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/pressable.dart",
       "installPath": "lib/components/nihi_ui/free/pressable.dart",
       "dependencies": [
@@ -2080,6 +2151,7 @@
         "Catches up smoothly even when the value arrives in jumps."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/progress_bar.dart",
       "installPath": "lib/components/nihi_ui/free/progress_bar.dart",
       "dependencies": [
@@ -2116,6 +2188,7 @@
         "Fills from the top when it first appears and springs to later values."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/progress_ring.dart",
       "installPath": "lib/components/nihi_ui/free/progress_ring.dart",
       "dependencies": [
@@ -2151,6 +2224,7 @@
         "The ring follows the pull, snaps when it is far enough and springs away when loading ends."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/pull_to_refresh.dart",
       "installPath": "lib/components/nihi_ui/free/pull_to_refresh.dart",
       "dependencies": [
@@ -2185,6 +2259,7 @@
         "Two rings grow and fade every two seconds. Reduced motion shows one still ring."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/pulse_dot.dart",
       "installPath": "lib/components/nihi_ui/free/pulse_dot.dart",
       "dependencies": [
@@ -2229,6 +2304,7 @@
         "The number rolls in the direction it changes."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/quantity_stepper.dart",
       "installPath": "lib/components/nihi_ui/free/quantity_stepper.dart",
       "dependencies": [
@@ -2271,6 +2347,7 @@
         "The outline and check mark spring in on the picked card and out on the old one."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/radio_cards.dart",
       "installPath": "lib/components/nihi_ui/free/radio_cards.dart",
       "dependencies": [
@@ -2317,6 +2394,7 @@
         "The highlight stretches after the finger and flows between weeks."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/range_calendar.dart",
       "installPath": "lib/components/nihi_ui/free/range_calendar.dart",
       "dependencies": [
@@ -2359,6 +2437,7 @@
         "A touched handle grows, and the bars inside the range fill with color."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/range_slider_field.dart",
       "installPath": "lib/components/nihi_ui/free/range_slider_field.dart",
       "dependencies": [
@@ -2394,6 +2473,7 @@
         "Digits roll up when the number grows and down when it shrinks."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/rolling_number.dart",
       "installPath": "lib/components/nihi_ui/free/rolling_number.dart",
       "dependencies": [
@@ -2438,6 +2518,7 @@
         "Keeps rolling after a flick, then settles on the nearest mark with a haptic tick for each one passed."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/ruler_slider.dart",
       "installPath": "lib/components/nihi_ui/free/ruler_slider.dart",
       "dependencies": [
@@ -2476,6 +2557,7 @@
         "The width springs between the icon and the full label."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/scroll_fab.dart",
       "installPath": "lib/components/nihi_ui/free/scroll_fab.dart",
       "dependencies": [
@@ -2518,6 +2600,7 @@
         "The leading edge of the underline arrives before the trailing edge."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/scroll_tab_bar.dart",
       "installPath": "lib/components/nihi_ui/free/scroll_tab_bar.dart",
       "dependencies": [
@@ -2561,6 +2644,7 @@
         "Cancel slides in while the pill gets shorter."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/search_field.dart",
       "installPath": "lib/components/nihi_ui/free/search_field.dart",
       "dependencies": [
@@ -2606,6 +2690,7 @@
         "Rows sink slightly while pressed. Switches use Tactile Switch."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/settings_group.dart",
       "installPath": "lib/components/nihi_ui/free/settings_group.dart",
       "dependencies": [
@@ -2641,6 +2726,7 @@
         "The light crosses every two seconds. Reduced motion shows plain text."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/shimmer_text.dart",
       "installPath": "lib/components/nihi_ui/free/shimmer_text.dart",
       "dependencies": [
@@ -2675,6 +2761,7 @@
         "Ink width follows the speed of the finger."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/signature_pad.dart",
       "installPath": "lib/components/nihi_ui/free/signature_pad.dart",
       "dependencies": [
@@ -2708,6 +2795,7 @@
         "The light moves across the group in 1.6 seconds. Reduced motion shows still shapes."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/skeleton.dart",
       "installPath": "lib/components/nihi_ui/free/skeleton.dart",
       "dependencies": [
@@ -2747,6 +2835,7 @@
         "The handle follows the finger, springs back when released early and becomes a check mark at the end."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/slide_to_confirm.dart",
       "installPath": "lib/components/nihi_ui/free/slide_to_confirm.dart",
       "dependencies": [
@@ -2782,6 +2871,7 @@
         "Each flake falls at its own speed and sways in the wind, in three layers of depth."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/snowfall.dart",
       "installPath": "lib/components/nihi_ui/free/snowfall.dart",
       "dependencies": []
@@ -2823,6 +2913,7 @@
         "Every row springs to its new position, so the eye can follow it."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/sortable_table.dart",
       "installPath": "lib/components/nihi_ui/free/sortable_table.dart",
       "dependencies": [
@@ -2858,6 +2949,7 @@
         "Draws from left to right once, then springs between data sets."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/sparkline.dart",
       "installPath": "lib/components/nihi_ui/free/sparkline.dart",
       "dependencies": [
@@ -2893,6 +2985,7 @@
         "Parts resize together with one spring, so the bar never shows gaps."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/split_bar.dart",
       "installPath": "lib/components/nihi_ui/free/split_bar.dart",
       "dependencies": [
@@ -2938,6 +3031,7 @@
         "The chevron turns over while the menu is open."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/split_button.dart",
       "installPath": "lib/components/nihi_ui/free/split_button.dart",
       "dependencies": [
@@ -2984,6 +3078,7 @@
         "Sections push the ones below along with one shared spring."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_accordion.dart",
       "installPath": "lib/components/nihi_ui/free/spring_accordion.dart",
       "dependencies": [
@@ -3028,6 +3123,7 @@
         "Scales up from 86% with a small overshoot and fades out quickly."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_alert.dart",
       "installPath": "lib/components/nihi_ui/free/spring_alert.dart",
       "dependencies": [
@@ -3065,6 +3161,7 @@
         "The photo fades in over the initials. The presence dot springs in."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_avatar.dart",
       "installPath": "lib/components/nihi_ui/free/spring_avatar.dart",
       "dependencies": [
@@ -3097,6 +3194,7 @@
         "Runs a real spring simulation. With reduced motion the value jumps straight to its target."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_builder.dart",
       "installPath": "lib/components/nihi_ui/free/spring_builder.dart",
       "dependencies": [
@@ -3139,6 +3237,7 @@
         "Shrinks to 96% while pressed. The label fades into the spinner without changing the width."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_button.dart",
       "installPath": "lib/components/nihi_ui/free/spring_button.dart",
       "dependencies": [
@@ -3179,6 +3278,7 @@
         "The box fills with a bounce while the mark is drawn from left to right."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_checkbox.dart",
       "installPath": "lib/components/nihi_ui/free/spring_checkbox.dart",
       "dependencies": [
@@ -3219,6 +3319,7 @@
         "Follows the finger and continues with the speed of the swipe."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_drawer.dart",
       "installPath": "lib/components/nihi_ui/free/spring_drawer.dart",
       "dependencies": [
@@ -3257,6 +3358,7 @@
         "The new icon turns and grows into place while the old one leaves."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_icon_button.dart",
       "installPath": "lib/components/nihi_ui/free/spring_icon_button.dart",
       "dependencies": [
@@ -3298,6 +3400,7 @@
         "The crosshair glides, and lines bend into new data."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_line_chart.dart",
       "installPath": "lib/components/nihi_ui/free/spring_line_chart.dart",
       "dependencies": [
@@ -3340,6 +3443,7 @@
         "The picked item widens around its label while the others give up room."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_nav_bar.dart",
       "installPath": "lib/components/nihi_ui/free/spring_nav_bar.dart",
       "dependencies": [
@@ -3383,6 +3487,7 @@
         "The dot leaves in the direction of the new choice and arrives from the old one."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_radio_group.dart",
       "installPath": "lib/components/nihi_ui/free/spring_radio_group.dart",
       "dependencies": [
@@ -3423,6 +3528,7 @@
         "The front of the indicator leaves first and its tail follows."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_tabs.dart",
       "installPath": "lib/components/nihi_ui/free/spring_tabs.dart",
       "dependencies": [
@@ -3463,6 +3569,7 @@
         "The label springs above the text. A new error shakes the field once."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_text_field.dart",
       "installPath": "lib/components/nihi_ui/free/spring_text_field.dart",
       "dependencies": [
@@ -3507,6 +3614,7 @@
         "Pops out of the arrow and leaves faster than it came."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/spring_tooltip.dart",
       "installPath": "lib/components/nihi_ui/free/spring_tooltip.dart",
       "dependencies": [
@@ -3550,6 +3658,7 @@
         "Each star pops as it fills, a little after the one before it."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/star_rating.dart",
       "installPath": "lib/components/nihi_ui/free/star_rating.dart",
       "dependencies": [
@@ -3586,6 +3695,7 @@
         "The figure counts up once while the trend line draws itself."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/stat_card.dart",
       "installPath": "lib/components/nihi_ui/free/stat_card.dart",
       "dependencies": [
@@ -3622,6 +3732,7 @@
         "The pill resizes smoothly to fit a new word."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/status_pill.dart",
       "installPath": "lib/components/nihi_ui/free/status_pill.dart",
       "dependencies": [
@@ -3665,6 +3776,7 @@
         "The line fills first, then the next circle."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/step_indicator.dart",
       "installPath": "lib/components/nihi_ui/free/step_indicator.dart",
       "dependencies": [
@@ -3701,6 +3813,7 @@
         "The circle overshoots, the mark is drawn and one ring spreads out."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/success_check.dart",
       "installPath": "lib/components/nihi_ui/free/success_check.dart",
       "dependencies": [
@@ -3736,6 +3849,7 @@
         "Buttons grow with the swipe, and the row springs back with the speed of the finger."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/swipe_action_tile.dart",
       "installPath": "lib/components/nihi_ui/free/swipe_action_tile.dart",
       "dependencies": [
@@ -3774,6 +3888,7 @@
         "The thumb stretches under the finger and keeps the speed of a flick."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/tactile_switch.dart",
       "installPath": "lib/components/nihi_ui/free/tactile_switch.dart",
       "dependencies": [
@@ -3817,6 +3932,7 @@
         "A new chip springs in at the end of the line."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/tag_input.dart",
       "installPath": "lib/components/nihi_ui/free/tag_input.dart",
       "dependencies": [
@@ -3852,6 +3968,7 @@
         "Shared letters slide to their new place with a spring."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/text_morph.dart",
       "installPath": "lib/components/nihi_ui/free/text_morph.dart",
       "dependencies": [
@@ -3886,6 +4003,7 @@
         "Each word rises out of its own line 45 milliseconds after the one before it."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/text_reveal.dart",
       "installPath": "lib/components/nihi_ui/free/text_reveal.dart",
       "dependencies": [
@@ -3923,6 +4041,7 @@
         "The rays pull in while a shadow slides over the disc."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/theme_toggle.dart",
       "installPath": "lib/components/nihi_ui/free/theme_toggle.dart",
       "dependencies": [
@@ -3961,6 +4080,7 @@
         "The stub follows the finger along the perforation, then falls away with a spin, or snaps back."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/ticket_stub.dart",
       "installPath": "lib/components/nihi_ui/free/ticket_stub.dart",
       "dependencies": [
@@ -3995,6 +4115,7 @@
         "Two springs, one per axis, bring it back to flat when released."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/tilt_card.dart",
       "installPath": "lib/components/nihi_ui/free/tilt_card.dart",
       "dependencies": [
@@ -4030,6 +4151,7 @@
         "Finished events appear one after another as the line reaches them."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/timeline.dart",
       "installPath": "lib/components/nihi_ui/free/timeline.dart",
       "dependencies": [
@@ -4070,6 +4192,7 @@
         "Messages pile up, fan out on touch and can be thrown away."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/toast_stack.dart",
       "installPath": "lib/components/nihi_ui/free/toast_stack.dart",
       "dependencies": [
@@ -4106,6 +4229,7 @@
         "The circle fills, then the line runs through every line of the text."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/todo_item.dart",
       "installPath": "lib/components/nihi_ui/free/todo_item.dart",
       "dependencies": [
@@ -4151,6 +4275,7 @@
         "Children unfold from under their folder."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/tree_view.dart",
       "installPath": "lib/components/nihi_ui/free/tree_view.dart",
       "dependencies": [
@@ -4187,6 +4312,7 @@
         "Types faster when it falls behind, so it never lags far after the source."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/typing_text.dart",
       "installPath": "lib/components/nihi_ui/free/typing_text.dart",
       "dependencies": [
@@ -4231,6 +4357,7 @@
         "Rolls with the platform's momentum and locks onto the nearest item."
       ],
       "tier": "free",
+      "framework": "flutter",
       "file": "free/wheel_picker.dart",
       "installPath": "lib/components/nihi_ui/free/wheel_picker.dart",
       "dependencies": [
@@ -4488,6 +4615,4356 @@
       "description": "A voice message with a waveform that can be scrubbed, whose bars swell around the playhead.",
       "category": "media",
       "tier": "pro"
+    },
+    {
+      "name": "nihi_theme",
+      "title": "NiHi UI Theme",
+      "description": "Context holding the colors, radii, spring physics and haptics setting shared by every NiHi UI component.",
+      "category": "foundation",
+      "tags": [
+        "theme",
+        "tokens",
+        "colors",
+        "radius",
+        "spring",
+        "dark mode"
+      ],
+      "use": [],
+      "avoid": [],
+      "keys": [],
+      "a11y": [],
+      "motion": [],
+      "tier": "theme",
+      "framework": "react-native",
+      "file": "theme/nihi_theme.tsx",
+      "installPath": "src/components/nihi-ui/theme/nihi_theme.tsx",
+      "dependencies": []
+    },
+    {
+      "name": "action_sheet",
+      "title": "Action Sheet",
+      "description": "A short list of actions that rises from the bottom, with a separate cancel button and swipe to dismiss.",
+      "category": "overlays",
+      "tags": [
+        "action sheet",
+        "bottom sheet",
+        "share",
+        "options",
+        "menu",
+        "cupertino"
+      ],
+      "use": [
+        "Choices about one thing, reachable with a thumb, such as photo options."
+      ],
+      "avoid": [
+        "The content scrolls or has several heights. Use Spring Bottom Sheet."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between actions"
+        ],
+        [
+          "Escape",
+          "Cancels"
+        ]
+      ],
+      "a11y": [
+        "Announced as a modal view, and focus stays inside until it closes."
+      ],
+      "motion": [
+        "Springs up from below and can be flicked away."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/action_sheet.tsx",
+      "installPath": "src/components/nihi-ui/free/action_sheet.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "activity_heatmap",
+      "title": "Activity Heatmap",
+      "description": "A calendar of small squares whose shade shows how much happened each day, filling in as a wave.",
+      "category": "charts",
+      "tags": [
+        "heatmap",
+        "contributions",
+        "streak",
+        "habit",
+        "calendar",
+        "github",
+        "activity"
+      ],
+      "use": [
+        "Habits, workouts or contributions over weeks and months."
+      ],
+      "avoid": [
+        "Exact numbers matter more than the pattern. Use Bar Chart."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as a summary with the total and the best day. Tapping a square shows its value as text."
+      ],
+      "motion": [
+        "Squares appear diagonally from the first week to the last."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/activity_heatmap.tsx",
+      "installPath": "src/components/nihi-ui/free/activity_heatmap.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "activity_rings",
+      "title": "Activity Rings",
+      "description": "Up to three nested rings that race to their goals and keep going past 100%.",
+      "category": "charts",
+      "tags": [
+        "rings",
+        "fitness",
+        "goals",
+        "health",
+        "watch",
+        "move",
+        "exercise",
+        "progress"
+      ],
+      "use": [
+        "Two or three daily goals side by side."
+      ],
+      "avoid": [
+        "There is one goal. Use Progress Ring."
+      ],
+      "keys": [],
+      "a11y": [
+        "The legend shows each goal's name and percentage as text."
+      ],
+      "motion": [
+        "Rings start one after another and settle with a small overshoot."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/activity_rings.tsx",
+      "installPath": "src/components/nihi-ui/free/activity_rings.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "alphabet_list",
+      "title": "Alphabet List",
+      "description": "A contact list with sticky letters and an A to Z strip that bulges under the finger.",
+      "category": "navigation",
+      "tags": [
+        "contacts",
+        "alphabet",
+        "index",
+        "section list",
+        "fast scroll",
+        "sticky header"
+      ],
+      "use": [
+        "Long alphabetical lists such as contacts, countries or artists."
+      ],
+      "avoid": [
+        "The list has fewer than about thirty rows."
+      ],
+      "keys": [],
+      "a11y": [
+        "The strip is one adjustable control that announces the letter it jumps to."
+      ],
+      "motion": [
+        "Letters near the finger swell outward in a wave."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/alphabet_list.tsx",
+      "installPath": "src/components/nihi-ui/free/alphabet_list.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "anchored_popup",
+      "title": "Anchored Popup",
+      "description": "Opens any content next to the view that was tapped, flips to stay on screen and grows out of its anchor.",
+      "category": "foundation",
+      "tags": [
+        "popover",
+        "popup",
+        "overlay",
+        "menu",
+        "dropdown",
+        "anchor",
+        "position"
+      ],
+      "use": [
+        "A small panel belongs to one control, such as a filter, a color picker or a quick form."
+      ],
+      "avoid": [
+        "The content needs the whole screen or several steps. Use Spring Bottom Sheet."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Closes the popup"
+        ],
+        [
+          "Tab",
+          "Stays inside the popup"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "Springs out of the edge that touches its anchor."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/anchored_popup.tsx",
+      "installPath": "src/components/nihi-ui/free/anchored_popup.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "async_button",
+      "title": "Async Button",
+      "description": "Runs a task and shows it in place, shrinking to a spinner and then a check mark, or a shake when it fails.",
+      "category": "buttons",
+      "tags": [
+        "button",
+        "loading",
+        "success",
+        "error",
+        "progress",
+        "submit",
+        "async",
+        "payment"
+      ],
+      "use": [
+        "Sending a form or payment, where people wait for the result."
+      ],
+      "avoid": [
+        "The task takes more than a few seconds. Show a Progress Bar."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Starts the task"
+        ]
+      ],
+      "a11y": [
+        "Each state is announced."
+      ],
+      "motion": [
+        "The capsule springs into a circle while it works and back when it is done. A failure shakes it."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/async_button.tsx",
+      "installPath": "src/components/nihi-ui/free/async_button.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "aurora_background",
+      "title": "Aurora Background",
+      "description": "Large soft lights that drift slowly behind content and take their colors from your theme.",
+      "category": "effects",
+      "tags": [
+        "background",
+        "gradient",
+        "aurora",
+        "mesh",
+        "ambient",
+        "animated",
+        "hero"
+      ],
+      "use": [
+        "Behind a welcome screen, a player or a paywall."
+      ],
+      "avoid": [
+        "Behind long text or dense controls."
+      ],
+      "keys": [],
+      "a11y": [
+        "Hidden from screen readers. Check the contrast of text placed on top."
+      ],
+      "motion": [
+        "Drifts in a loop of about half a minute. Reduced motion shows one still picture."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/aurora_background.tsx",
+      "installPath": "src/components/nihi-ui/free/aurora_background.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "autocomplete_field",
+      "title": "Autocomplete Field",
+      "description": "A text field with suggestions that unfold underneath and mark the letters that match.",
+      "category": "inputs",
+      "tags": [
+        "autocomplete",
+        "typeahead",
+        "suggestions",
+        "combobox",
+        "address",
+        "city",
+        "search"
+      ],
+      "use": [
+        "Long lists people know by name, such as cities, airports or contacts."
+      ],
+      "avoid": [
+        "The list is short enough to read. Use Morph Select."
+      ],
+      "keys": [
+        [
+          "Arrow Down or Up",
+          "Moves through the suggestions"
+        ],
+        [
+          "Enter",
+          "Picks the marked one"
+        ],
+        [
+          "Escape",
+          "Hides the list"
+        ]
+      ],
+      "a11y": [
+        "The number of suggestions is announced as it changes."
+      ],
+      "motion": [
+        "The list unfolds with a spring and pushes the content under it down."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/autocomplete_field.tsx",
+      "installPath": "src/components/nihi-ui/free/autocomplete_field.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder",
+        "spring_text_field"
+      ]
+    },
+    {
+      "name": "avatar_stack",
+      "title": "Avatar Stack",
+      "description": "Overlapping avatars that fan out when tapped, with a counter for everyone who doesn't fit.",
+      "category": "display",
+      "tags": [
+        "avatars",
+        "group",
+        "members",
+        "team",
+        "attendees",
+        "facepile",
+        "participants"
+      ],
+      "use": [
+        "Showing who shares a trip, document or chat."
+      ],
+      "avoid": [
+        "People need to find one name. Show a list."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Spreads or gathers the avatars"
+        ]
+      ],
+      "a11y": [
+        "Read as one sentence with the names."
+      ],
+      "motion": [
+        "Avatars slide apart with a spring and gather again on the next tap."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/avatar_stack.tsx",
+      "installPath": "src/components/nihi-ui/free/avatar_stack.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_avatar",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "bar_chart",
+      "title": "Bar Chart",
+      "description": "Bars that grow one after another and show their exact value when touched.",
+      "category": "charts",
+      "tags": [
+        "bar chart",
+        "column chart",
+        "compare",
+        "statistics",
+        "weekly",
+        "analytics"
+      ],
+      "use": [
+        "Comparing up to about twelve amounts, such as days of a week."
+      ],
+      "avoid": [
+        "The values are a trend over many points. Use Spring Line Chart."
+      ],
+      "keys": [
+        [
+          "Arrow Left or Right",
+          "Moves between bars"
+        ]
+      ],
+      "a11y": [
+        "One adjustable control that reads each bar's name and value."
+      ],
+      "motion": [
+        "Bars rise in a wave and spring to new values. The touched bar keeps its color while the others fade."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/bar_chart.tsx",
+      "installPath": "src/components/nihi-ui/free/bar_chart.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "button_group",
+      "title": "Button Group",
+      "description": "Related actions in one capsule, where the pressed segment widens and its neighbors make room.",
+      "category": "buttons",
+      "tags": [
+        "button group",
+        "toolbar",
+        "segmented",
+        "actions",
+        "formatting",
+        "connected"
+      ],
+      "use": [
+        "Two to five actions that belong together, such as undo and redo or text alignment."
+      ],
+      "avoid": [
+        "The buttons switch between views. Use Spring Tabs."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between the segments"
+        ],
+        [
+          "Enter or Space",
+          "Presses the focused one"
+        ]
+      ],
+      "a11y": [
+        "Every action needs a label, which is read even when only its icon is visible."
+      ],
+      "motion": [
+        "The pressed segment takes 30% more room with a spring."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/button_group.tsx",
+      "installPath": "src/components/nihi-ui/free/button_group.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "chat_thread",
+      "title": "Chat Thread",
+      "description": "Message bubbles that join into groups, spring in from the sender's side and show when someone is typing.",
+      "category": "lists",
+      "tags": [
+        "chat",
+        "messages",
+        "bubbles",
+        "conversation",
+        "typing indicator",
+        "messenger",
+        "support"
+      ],
+      "use": [
+        "Conversations between people or with an assistant."
+      ],
+      "avoid": [
+        "The texts are long comments with titles. Use cards."
+      ],
+      "keys": [],
+      "a11y": [
+        "Each bubble is read with its sender. New messages are announced."
+      ],
+      "motion": [
+        "New bubbles spring up from the bottom corner. Typing dots wave."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/chat_thread.tsx",
+      "installPath": "src/components/nihi-ui/free/chat_thread.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "loading_dots",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "choice_chips",
+      "title": "Choice Chips",
+      "description": "Filter chips for one or several choices, whose check mark pushes the text aside with a spring.",
+      "category": "selection",
+      "tags": [
+        "chips",
+        "filter",
+        "tags",
+        "multi select",
+        "toggle",
+        "categories",
+        "interests"
+      ],
+      "use": [
+        "Short filters or interests that should all be visible."
+      ],
+      "avoid": [
+        "The options switch between screens. Use Spring Tabs."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between chips"
+        ],
+        [
+          "Space or Enter",
+          "Picks or clears the chip"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "A picked chip widens to fit its check mark."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/choice_chips.tsx",
+      "installPath": "src/components/nihi-ui/free/choice_chips.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "collapsing_header",
+      "title": "Collapsing Header",
+      "description": "A large title that shrinks into the app bar while scrolling, over a picture that stretches when pulled.",
+      "category": "navigation",
+      "tags": [
+        "app bar",
+        "large title",
+        "header",
+        "parallax",
+        "profile",
+        "stretch",
+        "scroll view"
+      ],
+      "use": [
+        "Profile, album and article screens with a picture or a large title."
+      ],
+      "avoid": [
+        "The screen is a form or does not scroll."
+      ],
+      "keys": [],
+      "a11y": [
+        "The title is one heading that stays readable at every scroll position."
+      ],
+      "motion": [
+        "Driven by the scroll position, so it never moves on its own."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/collapsing_header.tsx",
+      "installPath": "src/components/nihi-ui/free/collapsing_header.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "color_swatches",
+      "title": "Color Swatches",
+      "description": "Round color choices with a ring that springs around the picked one.",
+      "category": "selection",
+      "tags": [
+        "color",
+        "swatch",
+        "picker",
+        "palette",
+        "variant",
+        "product",
+        "theme"
+      ],
+      "use": [
+        "A fixed set of colors, such as product variants or label colors."
+      ],
+      "avoid": [
+        "People need any color they can imagine."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between colors"
+        ],
+        [
+          "Space or Enter",
+          "Picks the focused color"
+        ]
+      ],
+      "a11y": [
+        "Every color has a name, so the choice does not depend on seeing it."
+      ],
+      "motion": [
+        "The ring grows around the new color while the old ring closes."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/color_swatches.tsx",
+      "installPath": "src/components/nihi-ui/free/color_swatches.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "command_palette",
+      "title": "Command Palette",
+      "description": "Type a few letters to run anything. The highlight glides between results, the panel resizes to fit, and commands can open further lists.",
+      "category": "navigation",
+      "tags": [
+        "command palette",
+        "search",
+        "cmd k",
+        "spotlight",
+        "launcher",
+        "keyboard",
+        "menu",
+        "fuzzy"
+      ],
+      "use": [
+        "Apps with many actions, on tablets, desktop or the web."
+      ],
+      "avoid": [
+        "A phone app with fewer than ten actions. Use Spring Nav Bar and Search Field."
+      ],
+      "keys": [
+        [
+          "Arrow Up or Down",
+          "Moves the highlight"
+        ],
+        [
+          "Enter",
+          "Runs the command"
+        ],
+        [
+          "Escape",
+          "Goes back or closes"
+        ]
+      ],
+      "a11y": [
+        "The highlighted result is announced while the text field keeps the focus."
+      ],
+      "motion": [
+        "The highlight glides, and the panel springs to the height of its results."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/command_palette.tsx",
+      "installPath": "src/components/nihi-ui/free/command_palette.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "confetti",
+      "title": "Confetti",
+      "description": "A burst of paper that tumbles, slows down in the air and falls out of view.",
+      "category": "effects",
+      "tags": [
+        "confetti",
+        "celebrate",
+        "party",
+        "success",
+        "particles",
+        "win",
+        "goal"
+      ],
+      "use": [
+        "A rare moment worth celebrating, such as a finished goal."
+      ],
+      "avoid": [
+        "The moment happens every day."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. It is hidden from screen readers and skipped with reduced motion."
+      ],
+      "motion": [
+        "90 pieces with their own speed, spin and drag, computed on the UI thread and drawn as one path per color."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/confetti.tsx",
+      "installPath": "src/components/nihi-ui/free/confetti.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "copy_button",
+      "title": "Copy Button",
+      "description": "Copies text to the clipboard and turns into a check mark to confirm it.",
+      "category": "buttons",
+      "tags": [
+        "copy",
+        "clipboard",
+        "code",
+        "share",
+        "link",
+        "confirm"
+      ],
+      "use": [
+        "People take a code, link or address somewhere else."
+      ],
+      "avoid": [
+        "The text is short and easy to select, and copying is rare."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Copies the text"
+        ]
+      ],
+      "a11y": [
+        "\"Copied\" is announced, so the result doesn't depend on seeing the icon."
+      ],
+      "motion": [
+        "The icon flips into a check mark and flips back after two seconds."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/copy_button.tsx",
+      "installPath": "src/components/nihi-ui/free/copy_button.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "count_badge",
+      "title": "Count Badge",
+      "description": "A small counter on the corner of an icon that pops whenever its number grows.",
+      "category": "display",
+      "tags": [
+        "badge",
+        "notification",
+        "count",
+        "unread",
+        "dot",
+        "cart"
+      ],
+      "use": [
+        "Unread messages, items in a cart or other things to look at."
+      ],
+      "avoid": [
+        "The number is always there and nobody needs to act on it."
+      ],
+      "keys": [],
+      "a11y": [
+        "The number is read together with the icon it belongs to."
+      ],
+      "motion": [
+        "Pops when the number goes up, and shrinks away at zero."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/count_badge.tsx",
+      "installPath": "src/components/nihi-ui/free/count_badge.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "countdown",
+      "title": "Countdown",
+      "description": "Days, hours, minutes and seconds in tiles whose digits drop in as time runs out.",
+      "category": "display",
+      "tags": [
+        "countdown",
+        "timer",
+        "launch",
+        "sale",
+        "clock",
+        "deadline",
+        "event"
+      ],
+      "use": [
+        "A real deadline, such as a sale or the start of an event."
+      ],
+      "avoid": [
+        "The deadline is made up to add pressure."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as a sentence, and not again every second."
+      ],
+      "motion": [
+        "A digit only moves when it changes."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/countdown.tsx",
+      "installPath": "src/components/nihi-ui/free/countdown.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "device_frame",
+      "title": "Device Frame",
+      "description": "A phone with a metal rim, glass glare and a dynamic island, wrapped around any screen for showcases and onboarding.",
+      "category": "display",
+      "tags": [
+        "mockup",
+        "phone",
+        "device",
+        "frame",
+        "bezel",
+        "showcase",
+        "onboarding",
+        "marketing",
+        "preview",
+        "iphone"
+      ],
+      "use": [
+        "App previews in onboarding, a landing screen or a \"what's new\" sheet."
+      ],
+      "avoid": [
+        "The screen is the app itself. A frame inside a phone looks odd."
+      ],
+      "keys": [],
+      "a11y": [
+        "The frame is decoration. Only the screen inside is read."
+      ],
+      "motion": [
+        "None. It is still, and the screen inside moves as it likes."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/device_frame.tsx",
+      "installPath": "src/components/nihi-ui/free/device_frame.tsx",
+      "dependencies": []
+    },
+    {
+      "name": "dial_knob",
+      "title": "Dial Knob",
+      "description": "A round knob that turns with the finger and lights up the marks it passes.",
+      "category": "inputs",
+      "tags": [
+        "knob",
+        "dial",
+        "volume",
+        "temperature",
+        "thermostat",
+        "rotary",
+        "audio",
+        "smart home"
+      ],
+      "use": [
+        "Smart home and audio controls, where a round control matches the real device."
+      ],
+      "avoid": [
+        "Precision matters, or space is tight. Use Elastic Slider."
+      ],
+      "keys": [
+        [
+          "Arrow Right or Up",
+          "One step more"
+        ],
+        [
+          "Arrow Left or Down",
+          "One step less"
+        ]
+      ],
+      "a11y": [
+        "One adjustable control, usable without a circular gesture."
+      ],
+      "motion": [
+        "The pointer follows the finger's angle and springs onto the nearest step."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/dial_knob.tsx",
+      "installPath": "src/components/nihi-ui/free/dial_knob.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "donut_chart",
+      "title": "Donut Chart",
+      "description": "A ring of shares that opens clockwise, with a legend that highlights its part when tapped.",
+      "category": "charts",
+      "tags": [
+        "donut",
+        "pie",
+        "share",
+        "budget",
+        "storage",
+        "percentage",
+        "breakdown"
+      ],
+      "use": [
+        "Two to six parts of one whole, such as a budget."
+      ],
+      "avoid": [
+        "The parts are close in size and must be compared. Use Bar Chart."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves through the legend"
+        ],
+        [
+          "Enter or Space",
+          "Highlights that part"
+        ]
+      ],
+      "a11y": [
+        "The legend holds every name, value and share as text."
+      ],
+      "motion": [
+        "The ring opens once. A picked part grows outward."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/donut_chart.tsx",
+      "installPath": "src/components/nihi-ui/free/donut_chart.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "elastic_slider",
+      "title": "Elastic Slider",
+      "description": "A slider that thickens under the finger and stretches like rubber when dragged past either end.",
+      "category": "inputs",
+      "tags": [
+        "slider",
+        "range",
+        "volume",
+        "brightness",
+        "spring",
+        "rubber band",
+        "haptics"
+      ],
+      "use": [
+        "Volume, brightness and other values where the feeling matters more than the number."
+      ],
+      "avoid": [
+        "People need an exact number. Use Quantity Stepper or Ruler Slider."
+      ],
+      "keys": [
+        [
+          "Arrow keys",
+          "Change the value"
+        ]
+      ],
+      "a11y": [
+        "Announced as a slider with its label and value."
+      ],
+      "motion": [
+        "The track thickens on touch and stretches past either end."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/elastic_slider.tsx",
+      "installPath": "src/components/nihi-ui/free/elastic_slider.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "empty_state",
+      "title": "Empty State",
+      "description": "A friendly placeholder for empty screens, with a gently floating icon and one clear action.",
+      "category": "display",
+      "tags": [
+        "empty",
+        "placeholder",
+        "no results",
+        "zero state",
+        "onboarding",
+        "blank"
+      ],
+      "use": [
+        "A list has nothing in it yet, or a search found nothing."
+      ],
+      "avoid": [
+        "Content is still loading. Use Skeleton."
+      ],
+      "keys": [],
+      "a11y": [
+        "The title is a heading, and the picture is ignored by screen readers."
+      ],
+      "motion": [
+        "The icon springs in and then stays still."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/empty_state.tsx",
+      "installPath": "src/components/nihi-ui/free/empty_state.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder",
+        "spring_button"
+      ]
+    },
+    {
+      "name": "expandable_card",
+      "title": "Expandable Card",
+      "description": "A card that opens in place to show its details and turns its chevron over.",
+      "category": "cards",
+      "tags": [
+        "expand",
+        "card",
+        "details",
+        "collapse",
+        "show more",
+        "order",
+        "disclosure"
+      ],
+      "use": [
+        "One item with extra detail that most people don't need."
+      ],
+      "avoid": [
+        "There are many of them in a list of questions. Use Spring Accordion."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Opens or closes the card"
+        ]
+      ],
+      "a11y": [
+        "Announces whether it is expanded. Closed details can't be reached by accident."
+      ],
+      "motion": [
+        "The height springs open while the details fade in."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/expandable_card.tsx",
+      "installPath": "src/components/nihi-ui/free/expandable_card.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "expandable_text",
+      "title": "Expandable Text",
+      "description": "Long text that is cut after a few lines and unrolls smoothly with \"Read more\".",
+      "category": "display",
+      "tags": [
+        "read more",
+        "text",
+        "truncate",
+        "description",
+        "collapse",
+        "bio",
+        "review"
+      ],
+      "use": [
+        "Descriptions, bios and reviews above other content."
+      ],
+      "avoid": [
+        "The text is the main content of the screen. Show all of it."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Unrolls or rolls up the text"
+        ]
+      ],
+      "a11y": [
+        "Screen readers get the full text right away."
+      ],
+      "motion": [
+        "The height springs open while the fade at the last line disappears."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/expandable_text.tsx",
+      "installPath": "src/components/nihi-ui/free/expandable_text.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "fireworks",
+      "title": "Fireworks",
+      "description": "Rockets that climb, burst into sparks and fall away under gravity, fired on demand or on their own.",
+      "category": "effects",
+      "tags": [
+        "fireworks",
+        "new year",
+        "tet",
+        "celebrate",
+        "countdown",
+        "party",
+        "particles",
+        "holiday"
+      ],
+      "use": [
+        "A New Year countdown, a Tết greeting or a big win."
+      ],
+      "avoid": [
+        "The moment happens every day."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. It is hidden from screen readers and skipped with reduced motion."
+      ],
+      "motion": [
+        "Sparks slow down in the air, fall, twinkle and fade, all computed on the UI thread."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/fireworks.tsx",
+      "installPath": "src/components/nihi-ui/free/fireworks.tsx",
+      "dependencies": []
+    },
+    {
+      "name": "flip_card",
+      "title": "Flip Card",
+      "description": "A card with two sides that turns over with real depth and follows a sideways drag.",
+      "category": "cards",
+      "tags": [
+        "flip",
+        "card",
+        "flashcard",
+        "3d",
+        "two sides",
+        "learn",
+        "reveal"
+      ],
+      "use": [
+        "Flashcards, or a card with details on its back."
+      ],
+      "avoid": [
+        "People need both sides at the same time."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Turns the card"
+        ]
+      ],
+      "a11y": [
+        "Only the visible side is read, and turning it is announced as an action."
+      ],
+      "motion": [
+        "Turns with a bouncy spring that keeps the speed of a flick."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/flip_card.tsx",
+      "installPath": "src/components/nihi-ui/free/flip_card.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "gauge",
+      "title": "Gauge",
+      "description": "A half circle with a needle that swings to its value and overshoots a little, over colored zones.",
+      "category": "charts",
+      "tags": [
+        "gauge",
+        "meter",
+        "speed",
+        "score",
+        "credit score",
+        "needle",
+        "dashboard"
+      ],
+      "use": [
+        "One value with a good and a bad range, such as a credit score."
+      ],
+      "avoid": [
+        "The value has no ranges. Use Progress Ring."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as the label, the value and the name of its zone."
+      ],
+      "motion": [
+        "The needle swings with a light, bouncy spring."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/gauge.tsx",
+      "installPath": "src/components/nihi-ui/free/gauge.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "glow_border",
+      "title": "Glow Border",
+      "description": "A rainbow border that flows around its child while an AI is thinking, and calms to a thin line when it is done.",
+      "category": "effects",
+      "tags": [
+        "ai",
+        "glow",
+        "border",
+        "gradient",
+        "thinking",
+        "loading",
+        "prompt",
+        "gemini",
+        "siri",
+        "chat"
+      ],
+      "use": [
+        "A prompt field, answer card or screen edge while an AI works."
+      ],
+      "avoid": [
+        "Nothing is happening. A moving border that never stops tires the eye."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. Announce the work in text, such as \"Thinking\". It holds still with reduced motion."
+      ],
+      "motion": [
+        "Colors circle the edge, with a soft glow that breathes in and out."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/glow_border.tsx",
+      "installPath": "src/components/nihi-ui/free/glow_border.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "heart_burst",
+      "title": "Heart Burst",
+      "description": "Double-tap anywhere on a post to like it, and a heart pops up under your finger, tilts and floats away.",
+      "category": "effects",
+      "tags": [
+        "like",
+        "double tap",
+        "heart",
+        "social",
+        "video",
+        "feed",
+        "reaction",
+        "tiktok",
+        "instagram"
+      ],
+      "use": [
+        "Photo and video feeds where liking should not need aiming at a button."
+      ],
+      "avoid": [
+        "Double-tapping already means something on the content, such as zooming a photo."
+      ],
+      "keys": [],
+      "a11y": [
+        "Pair it with a visible like button. Screen readers use that button, since double-tap is theirs."
+      ],
+      "motion": [
+        "Each heart springs up past full size, settles with a tilt, then rises and fades."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/heart_burst.tsx",
+      "installPath": "src/components/nihi-ui/free/heart_burst.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "hold_button",
+      "title": "Hold Button",
+      "description": "A button for risky actions that fills while you hold it and springs back if you let go early.",
+      "category": "buttons",
+      "tags": [
+        "button",
+        "hold",
+        "long press",
+        "confirm",
+        "delete",
+        "destructive",
+        "haptics"
+      ],
+      "use": [
+        "Actions that can't be undone, such as deleting an account."
+      ],
+      "avoid": [
+        "The action is harmless or can be undone. Use Spring Button with an undo message."
+      ],
+      "keys": [
+        [
+          "Hold Enter or Space",
+          "Fills the button"
+        ]
+      ],
+      "a11y": [
+        "Screen readers get a normal button, because holding is hard with them."
+      ],
+      "motion": [
+        "Fills at a steady speed and springs back when released early."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/hold_button.tsx",
+      "installPath": "src/components/nihi-ui/free/hold_button.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "image_compare",
+      "title": "Image Compare",
+      "description": "Two pictures on top of each other with a handle that wipes between before and after.",
+      "category": "media",
+      "tags": [
+        "before after",
+        "compare",
+        "slider",
+        "image",
+        "photo editor",
+        "wipe"
+      ],
+      "use": [
+        "Showing the effect of a filter, repair or renovation."
+      ],
+      "avoid": [
+        "The pictures don't show the same thing from the same place."
+      ],
+      "keys": [
+        [
+          "Arrow Left or Right",
+          "Moves the handle"
+        ]
+      ],
+      "a11y": [
+        "One adjustable control that reads how much of the second picture is visible."
+      ],
+      "motion": [
+        "The handle springs to a tap and swings gently once to show that it moves."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/image_compare.tsx",
+      "installPath": "src/components/nihi-ui/free/image_compare.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "inline_banner",
+      "title": "Inline Banner",
+      "description": "An information, success, warning or error message that unfolds in the page and can be dismissed.",
+      "category": "feedback",
+      "tags": [
+        "banner",
+        "alert",
+        "info",
+        "warning",
+        "error",
+        "success",
+        "notice",
+        "message"
+      ],
+      "use": [
+        "A message that belongs to a part of the page and stays until it is handled."
+      ],
+      "avoid": [
+        "The message can disappear on its own. Use Toast Stack."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves to the action and the close button"
+        ]
+      ],
+      "a11y": [
+        "Announced when it appears. The icon has a word, so the kind of message doesn't depend on color."
+      ],
+      "motion": [
+        "Pushes the content below it down with a spring, and gives the space back."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/inline_banner.tsx",
+      "installPath": "src/components/nihi-ui/free/inline_banner.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "inline_edit",
+      "title": "Inline Edit",
+      "description": "Text that becomes a field where it stands, with save and cancel sliding in beside it.",
+      "category": "inputs",
+      "tags": [
+        "inline edit",
+        "rename",
+        "title",
+        "editable",
+        "text"
+      ],
+      "use": [
+        "Renaming something in place, such as a list, file or profile name."
+      ],
+      "avoid": [
+        "Several values change together. Use a form."
+      ],
+      "keys": [
+        [
+          "Enter",
+          "Saves"
+        ],
+        [
+          "Escape",
+          "Restores the old text"
+        ]
+      ],
+      "a11y": [
+        "The text is a button that says it can be edited."
+      ],
+      "motion": [
+        "The field's background fades in while the buttons spring in."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/inline_edit.tsx",
+      "installPath": "src/components/nihi-ui/free/inline_edit.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder",
+        "spring_icon_button"
+      ]
+    },
+    {
+      "name": "like_button",
+      "title": "Like Button",
+      "description": "A heart that fills with a bounce and a burst of dots, next to a count that rolls.",
+      "category": "buttons",
+      "tags": [
+        "like",
+        "heart",
+        "favorite",
+        "reaction",
+        "social",
+        "burst",
+        "count"
+      ],
+      "use": [
+        "A light reaction on a post, photo or product."
+      ],
+      "avoid": [
+        "Liking has consequences, such as sending a message to someone."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Likes or unlikes"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The heart overshoots while eight dots fly out. Reduced motion only changes the fill."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/like_button.tsx",
+      "installPath": "src/components/nihi-ui/free/like_button.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "loading_dots",
+      "title": "Loading Dots",
+      "description": "Three dots that hop in a wave, for short waits inside buttons, bubbles and lists.",
+      "category": "display",
+      "tags": [
+        "loading",
+        "spinner",
+        "dots",
+        "typing",
+        "wait",
+        "indicator"
+      ],
+      "use": [
+        "A wait of one to three seconds in a small space."
+      ],
+      "avoid": [
+        "You know how much is left. Use Progress Bar."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as \"Loading\"."
+      ],
+      "motion": [
+        "Each dot hops a little after the one before it. Reduced motion shows still dots."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/loading_dots.tsx",
+      "installPath": "src/components/nihi-ui/free/loading_dots.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "marquee",
+      "title": "Marquee",
+      "description": "An endless row that glides sideways, can be dragged and thrown, and stops while touched.",
+      "category": "effects",
+      "tags": [
+        "marquee",
+        "ticker",
+        "logos",
+        "scroll",
+        "loop",
+        "carousel",
+        "song title"
+      ],
+      "use": [
+        "Logos, partner names or a song title that doesn't fit."
+      ],
+      "avoid": [
+        "People need to read or tap every item."
+      ],
+      "keys": [],
+      "a11y": [
+        "Items are read once. Reduced motion shows a normal scrolling row."
+      ],
+      "motion": [
+        "Runs at a constant speed on the UI thread and takes over the speed of a throw."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/marquee.tsx",
+      "installPath": "src/components/nihi-ui/free/marquee.tsx",
+      "dependencies": []
+    },
+    {
+      "name": "message_composer",
+      "title": "Message Composer",
+      "description": "A chat input that grows with its text and swaps the microphone for a send button as soon as there is something to send.",
+      "category": "inputs",
+      "tags": [
+        "chat",
+        "message",
+        "composer",
+        "textarea",
+        "send",
+        "comment",
+        "reply",
+        "ai prompt"
+      ],
+      "use": [
+        "Chats, comments and prompts for an assistant."
+      ],
+      "avoid": [
+        "The text is a form answer. Use Spring Text Field."
+      ],
+      "keys": [
+        [
+          "Enter",
+          "Sends on a hardware keyboard"
+        ],
+        [
+          "Shift Enter",
+          "Starts a new line"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The send button springs in and the box grows line by line."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/message_composer.tsx",
+      "installPath": "src/components/nihi-ui/free/message_composer.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder",
+        "spring_icon_button"
+      ]
+    },
+    {
+      "name": "money_input",
+      "title": "Money Input",
+      "description": "A large centered amount that groups its thousands and pops in each new digit.",
+      "category": "inputs",
+      "tags": [
+        "money",
+        "amount",
+        "currency",
+        "payment",
+        "transfer",
+        "price",
+        "cash"
+      ],
+      "use": [
+        "The amount is the point of the screen, as in a transfer or a tip."
+      ],
+      "avoid": [
+        "The price is one of many fields. Use Spring Text Field with a number keyboard."
+      ],
+      "keys": [
+        [
+          "0 to 9",
+          "Types digits"
+        ],
+        [
+          "Backspace",
+          "Removes the last digit"
+        ]
+      ],
+      "a11y": [
+        "Read as one amount with its currency rather than digit by digit."
+      ],
+      "motion": [
+        "New digits rise into place, and the text shrinks to fit long amounts."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/money_input.tsx",
+      "installPath": "src/components/nihi-ui/free/money_input.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "mood_picker",
+      "title": "Mood Picker",
+      "description": "Five drawn faces from awful to great, where the picked one grows and its mouth bends into place.",
+      "category": "selection",
+      "tags": [
+        "mood",
+        "emoji",
+        "feedback",
+        "survey",
+        "satisfaction",
+        "faces",
+        "nps"
+      ],
+      "use": [
+        "Asking how something felt, such as after support or a workout."
+      ],
+      "avoid": [
+        "You need an exact score. Use Star Rating."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between faces"
+        ],
+        [
+          "Space or Enter",
+          "Picks the focused face"
+        ]
+      ],
+      "a11y": [
+        "Each face has a word, and the picked word is also shown under the row."
+      ],
+      "motion": [
+        "The picked face grows while its neighbors make room."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/mood_picker.tsx",
+      "installPath": "src/components/nihi-ui/free/mood_picker.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "morph_dialog",
+      "title": "Morph Dialog",
+      "description": "A dialog that grows out of the element that opened it and collapses back into it, on one interruptible spring.",
+      "category": "overlays",
+      "tags": [
+        "dialog",
+        "modal",
+        "container transform",
+        "shared element",
+        "popup",
+        "spring"
+      ],
+      "use": [
+        "A short decision or a few details that belong to the element that was tapped."
+      ],
+      "avoid": [
+        "Nothing on screen leads to it. Use Spring Alert."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Closes the dialog"
+        ]
+      ],
+      "a11y": [
+        "The dialog is announced as a modal view with its name, and focus stays inside until it closes."
+      ],
+      "motion": [
+        "One spring drives the size, corners and content, and can be reversed halfway."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/morph_dialog.tsx",
+      "installPath": "src/components/nihi-ui/free/morph_dialog.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "morph_select",
+      "title": "Morph Select",
+      "description": "A select field that grows into its own list of options, keeping the chosen one under your finger.",
+      "category": "inputs",
+      "tags": [
+        "select",
+        "dropdown",
+        "picker",
+        "menu",
+        "combobox",
+        "form",
+        "spring"
+      ],
+      "use": [
+        "Choosing one of about three to ten options in a form."
+      ],
+      "avoid": [
+        "There are two options, use Spring Tabs, or very many, use Autocomplete Field."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Opens the list"
+        ],
+        [
+          "Arrow keys",
+          "Move between options"
+        ],
+        [
+          "Escape",
+          "Closes"
+        ]
+      ],
+      "a11y": [
+        "Announced as a button with its current value."
+      ],
+      "motion": [
+        "The field itself grows into the list and keeps the chosen option in place."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/morph_select.tsx",
+      "installPath": "src/components/nihi-ui/free/morph_select.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "number_pad",
+      "title": "Number Pad",
+      "description": "A large in-app keypad for codes and amounts, with a delete key that repeats while held.",
+      "category": "inputs",
+      "tags": [
+        "keypad",
+        "number pad",
+        "pin",
+        "passcode",
+        "amount",
+        "calculator",
+        "payment"
+      ],
+      "use": [
+        "Passcodes and payment screens, where the system keyboard would cover the content."
+      ],
+      "avoid": [
+        "The number sits in a form with other fields. Use the system number keyboard."
+      ],
+      "keys": [
+        [
+          "0 to 9",
+          "Types a digit"
+        ],
+        [
+          "Backspace",
+          "Deletes one"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "Each key sinks and a soft circle flashes under it."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/number_pad.tsx",
+      "installPath": "src/components/nihi-ui/free/number_pad.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "onboarding_pager",
+      "title": "Onboarding Pager",
+      "description": "Welcome pages with parallax artwork, page dots and a button that changes on the last page.",
+      "category": "navigation",
+      "tags": [
+        "onboarding",
+        "welcome",
+        "intro",
+        "walkthrough",
+        "pager",
+        "parallax"
+      ],
+      "use": [
+        "Up to four pages that explain an app the first time it opens."
+      ],
+      "avoid": [
+        "You want to point at things on a real screen. Use Coach Marks."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Reaches Skip and Next"
+        ],
+        [
+          "Enter or Space",
+          "Presses the focused button"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "Artwork moves faster than the text while swiping, which adds depth."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/onboarding_pager.tsx",
+      "installPath": "src/components/nihi-ui/free/onboarding_pager.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "page_dots",
+        "spring_button"
+      ]
+    },
+    {
+      "name": "page_dots",
+      "title": "Page Dots",
+      "description": "Page dots where the current one becomes a pill that follows the finger between pages.",
+      "category": "navigation",
+      "tags": [
+        "page indicator",
+        "dots",
+        "carousel",
+        "pager",
+        "onboarding",
+        "pagination"
+      ],
+      "use": [
+        "Under a pager or carousel with up to about eight pages."
+      ],
+      "avoid": [
+        "The steps have names or must be done in order. Use Step Indicator."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as \"page 2 of 4\". Swiping up or down with a screen reader changes the page."
+      ],
+      "motion": [
+        "The pill's width flows from one dot to the next as the page moves."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/page_dots.tsx",
+      "installPath": "src/components/nihi-ui/free/page_dots.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "password_field",
+      "title": "Password Field",
+      "description": "A password field with a reveal button and a strength meter that names what is still missing.",
+      "category": "inputs",
+      "tags": [
+        "password",
+        "strength",
+        "reveal",
+        "sign up",
+        "login",
+        "security",
+        "form"
+      ],
+      "use": [
+        "Creating a password. Turn the meter off for signing in."
+      ],
+      "avoid": [
+        "You can offer passkeys or a sign-in link instead."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves to the reveal button"
+        ]
+      ],
+      "a11y": [
+        "The next missing rule is written out and announced, so strength does not depend on color."
+      ],
+      "motion": [
+        "The meter's bars fill one by one with a spring."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/password_field.tsx",
+      "installPath": "src/components/nihi-ui/free/password_field.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder",
+        "spring_icon_button",
+        "spring_text_field"
+      ]
+    },
+    {
+      "name": "pin_input",
+      "title": "Pin Input",
+      "description": "Boxes for a one-time code. Digits pop in as you type or paste, and a wrong code shakes.",
+      "category": "inputs",
+      "tags": [
+        "pin",
+        "otp",
+        "verification code",
+        "one-time code",
+        "form",
+        "input",
+        "shake"
+      ],
+      "use": [
+        "One-time codes of four to eight digits."
+      ],
+      "avoid": [
+        "Passwords. Use Password Field."
+      ],
+      "keys": [
+        [
+          "Digits",
+          "Fill the boxes"
+        ],
+        [
+          "Backspace",
+          "Clears the last one"
+        ]
+      ],
+      "a11y": [
+        "One text field for screen readers, with support for codes from messages."
+      ],
+      "motion": [
+        "Digits pop in, and a wrong code shakes the row."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/pin_input.tsx",
+      "installPath": "src/components/nihi-ui/free/pin_input.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "popover_menu",
+      "title": "Popover Menu",
+      "description": "A dropdown menu of actions that springs out of its button, with icons, dividers, checks and destructive rows.",
+      "category": "overlays",
+      "tags": [
+        "menu",
+        "dropdown",
+        "popover",
+        "overflow",
+        "more",
+        "options",
+        "actions"
+      ],
+      "use": [
+        "Extra actions behind a \"more\" button."
+      ],
+      "avoid": [
+        "People pick a value for a form. Use Morph Select.",
+        "There are only one or two actions. Show them as buttons."
+      ],
+      "keys": [
+        [
+          "Tab or Shift Tab",
+          "Moves between actions"
+        ],
+        [
+          "Enter or Space",
+          "Runs the focused action"
+        ],
+        [
+          "Escape",
+          "Closes the menu"
+        ]
+      ],
+      "a11y": [
+        "The menu is announced as a modal, and focus returns to the button when it closes."
+      ],
+      "motion": [
+        "Grows out of the corner next to the button."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/popover_menu.tsx",
+      "installPath": "src/components/nihi-ui/free/popover_menu.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "anchored_popup",
+        "pressable"
+      ]
+    },
+    {
+      "name": "pressable",
+      "title": "Pressable",
+      "description": "Makes anything tappable with a spring press, a focus ring, keyboard activation, haptics and correct button semantics.",
+      "category": "foundation",
+      "tags": [
+        "button",
+        "tap",
+        "press",
+        "gesture",
+        "focus",
+        "accessibility",
+        "haptics"
+      ],
+      "use": [
+        "A card, tile or custom shape should act as a button."
+      ],
+      "avoid": [
+        "You need an ordinary button. Spring Button already has sizes, styles and a loading state."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Activates it"
+        ],
+        [
+          "Tab",
+          "Moves focus to it"
+        ]
+      ],
+      "a11y": [
+        "Announced as a button, or as the role you pass, with its label and state."
+      ],
+      "motion": [
+        "Shrinks to 96% while pressed and springs back. Reduced motion removes the shrink."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/pressable.tsx",
+      "installPath": "src/components/nihi-ui/free/pressable.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "progress_bar",
+      "title": "Progress Bar",
+      "description": "A bar that springs to every new value, or runs back and forth while the amount is unknown.",
+      "category": "display",
+      "tags": [
+        "progress",
+        "loading",
+        "upload",
+        "download",
+        "linear",
+        "percent"
+      ],
+      "use": [
+        "Uploads, downloads and goals."
+      ],
+      "avoid": [
+        "The wait is short. Use Loading Dots."
+      ],
+      "keys": [],
+      "a11y": [
+        "Announced as a progress bar with its percentage."
+      ],
+      "motion": [
+        "Catches up smoothly even when the value arrives in jumps."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/progress_bar.tsx",
+      "installPath": "src/components/nihi-ui/free/progress_bar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "progress_ring",
+      "title": "Progress Ring",
+      "description": "A ring that fills with a spring around a number, icon or avatar.",
+      "category": "display",
+      "tags": [
+        "progress",
+        "ring",
+        "circle",
+        "circular",
+        "goal",
+        "percent",
+        "fitness",
+        "storage"
+      ],
+      "use": [
+        "One goal or quota, such as steps today or storage used."
+      ],
+      "avoid": [
+        "You compare several values. Use Activity Rings or Bar Chart."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as the label with its percentage."
+      ],
+      "motion": [
+        "Fills from the top when it first appears and springs to later values."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/progress_ring.tsx",
+      "installPath": "src/components/nihi-ui/free/progress_ring.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "pull_to_refresh",
+      "title": "Pull to Refresh",
+      "description": "Pulling a list stretches a drop that lets go and spins while new content loads.",
+      "category": "lists",
+      "tags": [
+        "refresh",
+        "pull",
+        "reload",
+        "feed",
+        "list",
+        "loading",
+        "indicator"
+      ],
+      "use": [
+        "Feeds and inboxes that change while they are open."
+      ],
+      "avoid": [
+        "The content updates by itself, or the page doesn't scroll."
+      ],
+      "keys": [],
+      "a11y": [
+        "Offer a refresh button as well, because pulling is hard with a screen reader or keyboard."
+      ],
+      "motion": [
+        "The ring follows the pull, snaps when it is far enough and springs away when loading ends."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/pull_to_refresh.tsx",
+      "installPath": "src/components/nihi-ui/free/pull_to_refresh.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "pulse_dot",
+      "title": "Pulse Dot",
+      "description": "A dot that sends out rings, for things that are live right now.",
+      "category": "display",
+      "tags": [
+        "live",
+        "pulse",
+        "recording",
+        "status",
+        "realtime",
+        "beacon",
+        "location"
+      ],
+      "use": [
+        "A live stream, a recording or the current position on a map."
+      ],
+      "avoid": [
+        "Several things on the screen would pulse at once."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as its label, such as \"Live\"."
+      ],
+      "motion": [
+        "Two rings grow and fade every two seconds. Reduced motion shows one still ring."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/pulse_dot.tsx",
+      "installPath": "src/components/nihi-ui/free/pulse_dot.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "quantity_stepper",
+      "title": "Quantity Stepper",
+      "description": "Minus and plus around a number that rolls up or down, repeating faster while a button is held.",
+      "category": "selection",
+      "tags": [
+        "stepper",
+        "quantity",
+        "counter",
+        "number",
+        "plus",
+        "minus",
+        "cart",
+        "guests"
+      ],
+      "use": [
+        "Small whole numbers, such as items in a cart or guests at a table."
+      ],
+      "avoid": [
+        "The range is large. Use Elastic Slider or Number Pad."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between minus and plus"
+        ],
+        [
+          "Enter or Space",
+          "Steps once"
+        ]
+      ],
+      "a11y": [
+        "The current amount is announced after each step."
+      ],
+      "motion": [
+        "The number rolls in the direction it changes."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/quantity_stepper.tsx",
+      "installPath": "src/components/nihi-ui/free/quantity_stepper.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "radio_cards",
+      "title": "Radio Cards",
+      "description": "Plan or option cards where a thick outline moves to the picked card.",
+      "category": "selection",
+      "tags": [
+        "radio",
+        "cards",
+        "plan",
+        "pricing",
+        "shipping",
+        "option",
+        "subscription"
+      ],
+      "use": [
+        "Each option has a price or a short explanation, such as plans or delivery methods."
+      ],
+      "avoid": [
+        "The options are one word each. Use Choice Chips."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between cards"
+        ],
+        [
+          "Space or Enter",
+          "Picks the focused card"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The outline and check mark spring in on the picked card and out on the old one."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/radio_cards.tsx",
+      "installPath": "src/components/nihi-ui/free/radio_cards.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "range_calendar",
+      "title": "Range Calendar",
+      "description": "Drag across days to pick a range. The highlight stretches after your finger and flows from week to week.",
+      "category": "planning",
+      "tags": [
+        "calendar",
+        "date range",
+        "date picker",
+        "booking",
+        "travel",
+        "dates",
+        "month",
+        "form"
+      ],
+      "use": [
+        "Bookings, holidays and reports that need a first and a last day."
+      ],
+      "avoid": [
+        "People need one date far away, such as a birthday. Use Wheel Picker."
+      ],
+      "keys": [
+        [
+          "Arrow keys",
+          "Move by a day or week"
+        ],
+        [
+          "Enter",
+          "Sets the start or end"
+        ]
+      ],
+      "a11y": [
+        "Each day is read with its full date and whether it is in the range."
+      ],
+      "motion": [
+        "The highlight stretches after the finger and flows between weeks."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/range_calendar.tsx",
+      "installPath": "src/components/nihi-ui/free/range_calendar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "range_slider_field",
+      "title": "Range Slider",
+      "description": "Two handles on one track that push each other along, with an optional histogram behind them.",
+      "category": "inputs",
+      "tags": [
+        "range",
+        "slider",
+        "price filter",
+        "min max",
+        "histogram",
+        "filter"
+      ],
+      "use": [
+        "Filtering by a span, such as price or departure time."
+      ],
+      "avoid": [
+        "Only one end matters. Use Elastic Slider."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between the handles"
+        ],
+        [
+          "Arrow keys",
+          "Moves the focused handle by 1%"
+        ]
+      ],
+      "a11y": [
+        "Each handle is its own slider with its own name and value."
+      ],
+      "motion": [
+        "A touched handle grows, and the bars inside the range fill with color."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/range_slider_field.tsx",
+      "installPath": "src/components/nihi-ui/free/range_slider_field.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "rolling_number",
+      "title": "Rolling Number",
+      "description": "A number whose digits roll like an odometer, up when it grows and down when it shrinks.",
+      "category": "display",
+      "tags": [
+        "number",
+        "counter",
+        "ticker",
+        "odometer",
+        "price",
+        "balance",
+        "statistic"
+      ],
+      "use": [
+        "Prices, balances and counters that change while people watch."
+      ],
+      "avoid": [
+        "The number changes many times per second."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as one number, never digit by digit."
+      ],
+      "motion": [
+        "Digits roll up when the number grows and down when it shrinks."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/rolling_number.tsx",
+      "installPath": "src/components/nihi-ui/free/rolling_number.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "ruler_slider",
+      "title": "Ruler Slider",
+      "description": "A ruler that glides under a fixed needle with real momentum and always stops on a mark.",
+      "category": "inputs",
+      "tags": [
+        "ruler",
+        "slider",
+        "weight",
+        "height",
+        "measure",
+        "scale",
+        "momentum",
+        "fitness"
+      ],
+      "use": [
+        "Exact values from a long range, such as body weight or height."
+      ],
+      "avoid": [
+        "A rough value is enough. Use Elastic Slider."
+      ],
+      "keys": [
+        [
+          "Arrow Right or Up",
+          "One mark more"
+        ],
+        [
+          "Arrow Left or Down",
+          "One mark less"
+        ]
+      ],
+      "a11y": [
+        "One adjustable control that reads the value with its unit."
+      ],
+      "motion": [
+        "Keeps rolling after a flick, then settles on the nearest mark with a haptic tick for each one passed."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/ruler_slider.tsx",
+      "installPath": "src/components/nihi-ui/free/ruler_slider.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "scroll_fab",
+      "title": "Scroll FAB",
+      "description": "A floating action button that folds its label away while the page scrolls down and unfolds on the way up.",
+      "category": "buttons",
+      "tags": [
+        "fab",
+        "floating action button",
+        "extended",
+        "scroll",
+        "compose",
+        "collapse"
+      ],
+      "use": [
+        "One main action floats above a long list."
+      ],
+      "avoid": [
+        "The button opens several actions. Use Speed Dial."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Presses the button"
+        ]
+      ],
+      "a11y": [
+        "The label is read even while it is folded away."
+      ],
+      "motion": [
+        "The width springs between the icon and the full label."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/scroll_fab.tsx",
+      "installPath": "src/components/nihi-ui/free/scroll_fab.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "scroll_tab_bar",
+      "title": "Scroll Tab Bar",
+      "description": "Scrollable tabs whose underline stretches like elastic between labels and keeps the open tab in view.",
+      "category": "navigation",
+      "tags": [
+        "tabs",
+        "tab bar",
+        "scrollable",
+        "underline",
+        "categories",
+        "sections"
+      ],
+      "use": [
+        "More tabs than fit on the screen, such as categories."
+      ],
+      "avoid": [
+        "There are two to four short tabs. Use Spring Tabs."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between tabs"
+        ],
+        [
+          "Enter or Space",
+          "Opens the focused tab"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The leading edge of the underline arrives before the trailing edge."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/scroll_tab_bar.tsx",
+      "installPath": "src/components/nihi-ui/free/scroll_tab_bar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "search_field",
+      "title": "Search Field",
+      "description": "A search pill that shrinks to make room for a cancel button on focus and clears with one tap.",
+      "category": "inputs",
+      "tags": [
+        "search",
+        "search bar",
+        "input",
+        "filter",
+        "cancel",
+        "clear",
+        "find"
+      ],
+      "use": [
+        "Searching or filtering a list at the top of a screen."
+      ],
+      "avoid": [
+        "You want to jump to screens and commands. Use Command Palette."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Clears the text and leaves the field"
+        ],
+        [
+          "Enter",
+          "Submits the search"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "Cancel slides in while the pill gets shorter."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/search_field.tsx",
+      "installPath": "src/components/nihi-ui/free/search_field.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "settings_group",
+      "title": "Settings Group",
+      "description": "Rows in one rounded card with icons, values, switches and chevrons, for settings screens.",
+      "category": "lists",
+      "tags": [
+        "settings",
+        "list",
+        "preferences",
+        "list tile",
+        "group",
+        "menu",
+        "profile"
+      ],
+      "use": [
+        "Settings, profile and detail screens."
+      ],
+      "avoid": [
+        "The rows are messages or products with their own layout."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between rows"
+        ],
+        [
+          "Enter or Space",
+          "Opens the row or flips its switch"
+        ]
+      ],
+      "a11y": [
+        "A row and its value are read as one sentence."
+      ],
+      "motion": [
+        "Rows sink slightly while pressed. Switches use Tactile Switch."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/settings_group.tsx",
+      "installPath": "src/components/nihi-ui/free/settings_group.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "tactile_switch"
+      ]
+    },
+    {
+      "name": "shimmer_text",
+      "title": "Shimmer Text",
+      "description": "Text with a soft light passing through it, for work that is still going on.",
+      "category": "effects",
+      "tags": [
+        "shimmer",
+        "loading text",
+        "ai",
+        "thinking",
+        "shine",
+        "status"
+      ],
+      "use": [
+        "A status line such as \"Looking for flights\" while something runs."
+      ],
+      "avoid": [
+        "Nothing is happening. It reads as loading."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as normal text and announced when it changes."
+      ],
+      "motion": [
+        "The light crosses every two seconds. Reduced motion shows plain text."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/shimmer_text.tsx",
+      "installPath": "src/components/nihi-ui/free/shimmer_text.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "signature_pad",
+      "title": "Signature Pad",
+      "description": "Draws ink that gets thinner as the finger moves faster, with undo and clear.",
+      "category": "inputs",
+      "tags": [
+        "signature",
+        "draw",
+        "sign",
+        "ink",
+        "canvas",
+        "contract",
+        "delivery"
+      ],
+      "use": [
+        "Signing for a delivery, a contract or a form."
+      ],
+      "avoid": [
+        "The signature is only decoration. A checkbox is easier for everyone."
+      ],
+      "keys": [],
+      "a11y": [
+        "Drawing can't be done with a screen reader, so offer typing a name as well."
+      ],
+      "motion": [
+        "Ink width follows the speed of the finger."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/signature_pad.tsx",
+      "installPath": "src/components/nihi-ui/free/signature_pad.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_icon_button"
+      ]
+    },
+    {
+      "name": "skeleton",
+      "title": "Skeleton",
+      "description": "Placeholder shapes with one shared band of light that sweeps across all of them together.",
+      "category": "display",
+      "tags": [
+        "skeleton",
+        "shimmer",
+        "loading",
+        "placeholder",
+        "content loader"
+      ],
+      "use": [
+        "Content whose layout is known takes longer than a moment to load."
+      ],
+      "avoid": [
+        "Loading takes less than about 300 milliseconds. Show nothing instead."
+      ],
+      "keys": [],
+      "a11y": [
+        "The whole group is read once as \"Loading\"."
+      ],
+      "motion": [
+        "The light moves across the group in 1.6 seconds. Reduced motion shows still shapes."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/skeleton.tsx",
+      "installPath": "src/components/nihi-ui/free/skeleton.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "slide_to_confirm",
+      "title": "Slide to Confirm",
+      "description": "A handle that must be dragged across its track, for actions that should never happen by accident.",
+      "category": "buttons",
+      "tags": [
+        "slide",
+        "swipe",
+        "confirm",
+        "unlock",
+        "payment",
+        "order",
+        "drag"
+      ],
+      "use": [
+        "Placing an order, ending a trip or sending money."
+      ],
+      "avoid": [
+        "The action can be undone. Use Spring Button and offer an undo."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Confirms"
+        ]
+      ],
+      "a11y": [
+        "Screen readers and keyboards confirm with a normal press, so no dragging is needed."
+      ],
+      "motion": [
+        "The handle follows the finger, springs back when released early and becomes a check mark at the end."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/slide_to_confirm.tsx",
+      "installPath": "src/components/nihi-ui/free/slide_to_confirm.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "snowfall",
+      "title": "Snowfall",
+      "description": "Snow that drifts down over any screen, with near flakes larger and faster than far ones.",
+      "category": "effects",
+      "tags": [
+        "snow",
+        "christmas",
+        "noel",
+        "winter",
+        "holiday",
+        "seasonal",
+        "particles",
+        "background"
+      ],
+      "use": [
+        "A holiday theme, a winter sale or a greeting screen."
+      ],
+      "avoid": [
+        "The screen is for reading or work. Moving flakes pull the eye."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. It is hidden from screen readers and stands still with reduced motion."
+      ],
+      "motion": [
+        "Each flake falls at its own speed and sways in the wind, in layers of depth, computed on the UI thread."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/snowfall.tsx",
+      "installPath": "src/components/nihi-ui/free/snowfall.tsx",
+      "dependencies": []
+    },
+    {
+      "name": "sortable_table",
+      "title": "Sortable Table",
+      "description": "A table whose rows glide to their new places when a column header is tapped.",
+      "category": "lists",
+      "tags": [
+        "table",
+        "data table",
+        "sort",
+        "columns",
+        "grid",
+        "leaderboard",
+        "prices"
+      ],
+      "use": [
+        "Comparing a few numbers across up to about fifty rows."
+      ],
+      "avoid": [
+        "There are thousands of rows, or more than four columns on a phone."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between headers"
+        ],
+        [
+          "Enter or Space",
+          "Sorts by the focused one, then reverses it"
+        ]
+      ],
+      "a11y": [
+        "Headers announce the sort direction, and each cell is read with its column name."
+      ],
+      "motion": [
+        "Every row springs to its new position, so the eye can follow it."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/sortable_table.tsx",
+      "installPath": "src/components/nihi-ui/free/sortable_table.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "sparkline",
+      "title": "Sparkline",
+      "description": "A tiny line without axes that draws itself and marks the latest value.",
+      "category": "charts",
+      "tags": [
+        "sparkline",
+        "trend",
+        "line",
+        "mini chart",
+        "stock",
+        "inline"
+      ],
+      "use": [
+        "The direction of a value next to its number, in cards and table rows."
+      ],
+      "avoid": [
+        "People need to read values. Use Spring Line Chart."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as its first, lowest, highest and latest value."
+      ],
+      "motion": [
+        "Draws from left to right once, then springs between data sets."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/sparkline.tsx",
+      "installPath": "src/components/nihi-ui/free/sparkline.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "split_bar",
+      "title": "Split Bar",
+      "description": "One bar divided into colored parts with a legend, whose borders slide when the amounts change.",
+      "category": "charts",
+      "tags": [
+        "stacked bar",
+        "storage",
+        "usage",
+        "breakdown",
+        "budget",
+        "proportion",
+        "poll"
+      ],
+      "use": [
+        "Storage or budget in little vertical space."
+      ],
+      "avoid": [
+        "There are more than six parts."
+      ],
+      "keys": [],
+      "a11y": [
+        "The legend shows every name and amount as text."
+      ],
+      "motion": [
+        "Parts resize together with one spring, so the bar never shows gaps."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/split_bar.tsx",
+      "installPath": "src/components/nihi-ui/free/split_bar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "split_button",
+      "title": "Split Button",
+      "description": "A main action with a chevron that opens its alternatives in a menu.",
+      "category": "buttons",
+      "tags": [
+        "split button",
+        "dropdown button",
+        "menu",
+        "alternatives",
+        "publish",
+        "merge"
+      ],
+      "use": [
+        "One action is right most of the time, and the others are variations of it."
+      ],
+      "avoid": [
+        "All the actions matter equally. Use Button Group."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between the action and the chevron"
+        ],
+        [
+          "Enter or Space",
+          "Presses it"
+        ],
+        [
+          "Escape",
+          "Closes the menu"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The chevron turns over while the menu is open."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/split_button.tsx",
+      "installPath": "src/components/nihi-ui/free/split_button.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "anchored_popup",
+        "popover_menu",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_accordion",
+      "title": "Spring Accordion",
+      "description": "Sections that spring open and closed, pushing the ones below them along.",
+      "category": "lists",
+      "tags": [
+        "accordion",
+        "expansion",
+        "collapse",
+        "faq",
+        "details",
+        "disclosure",
+        "spring"
+      ],
+      "use": [
+        "Questions and answers, or details that most people skip."
+      ],
+      "avoid": [
+        "Everyone needs the content. Show it."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between headers"
+        ],
+        [
+          "Enter or Space",
+          "Opens or closes"
+        ]
+      ],
+      "a11y": [
+        "Headers announce whether they are expanded."
+      ],
+      "motion": [
+        "Sections push the ones below along with one shared spring."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_accordion.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_accordion.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "spring_alert",
+      "title": "Spring Alert",
+      "description": "A centered alert that asks one question and pops in with a bounce, with an icon and clear buttons.",
+      "category": "overlays",
+      "tags": [
+        "alert",
+        "dialog",
+        "confirm",
+        "modal",
+        "warning",
+        "delete",
+        "question"
+      ],
+      "use": [
+        "A decision that has to be made before anything else, such as deleting an account."
+      ],
+      "avoid": [
+        "You only want to report a result. Use Toast Stack.",
+        "The dialog belongs to one button. Use Morph Dialog."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between the buttons"
+        ],
+        [
+          "Escape",
+          "Cancels"
+        ]
+      ],
+      "a11y": [
+        "Announced as an alert with its title, and focus stays inside until it closes."
+      ],
+      "motion": [
+        "Scales up from 86% with a small overshoot and fades out quickly."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_alert.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_alert.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_button"
+      ]
+    },
+    {
+      "name": "spring_avatar",
+      "title": "Avatar",
+      "description": "A round photo that falls back to colored initials, with a presence dot and an optional story ring.",
+      "category": "display",
+      "tags": [
+        "avatar",
+        "profile",
+        "user",
+        "photo",
+        "initials",
+        "presence",
+        "online",
+        "story"
+      ],
+      "use": [
+        "Showing who wrote, owns or attends something."
+      ],
+      "avoid": [
+        "You show several people at once. Use Avatar Stack."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as the person's name and presence, not as an image."
+      ],
+      "motion": [
+        "The photo fades in over the initials. The presence dot springs in."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_avatar.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_avatar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_builder",
+      "title": "Spring Builder",
+      "description": "A value that springs to every new target, keeping its speed when the target changes halfway.",
+      "category": "foundation",
+      "tags": [
+        "animation",
+        "spring",
+        "implicit",
+        "tween",
+        "physics",
+        "hook",
+        "reanimated"
+      ],
+      "use": [
+        "Any property that should follow state with a spring instead of a fixed duration."
+      ],
+      "avoid": [
+        "A finger drives the value directly. Set a shared value in the gesture and spring it on release, so the release velocity carries over."
+      ],
+      "keys": [],
+      "a11y": [],
+      "motion": [
+        "Runs Reanimated's spring physics with the theme's springs. With reduced motion the value jumps straight to its target."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_builder.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_builder.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "spring_button",
+      "title": "Spring Button",
+      "description": "A button with four styles, three sizes, icons and a loading state that keeps its width.",
+      "category": "buttons",
+      "tags": [
+        "button",
+        "primary",
+        "secondary",
+        "ghost",
+        "danger",
+        "cta",
+        "submit",
+        "loading"
+      ],
+      "use": [
+        "The main action of a screen, form or dialog."
+      ],
+      "avoid": [
+        "The action destroys data and needs a pause first. Use Hold Button.",
+        "The result should be shown in the button itself. Use Async Button."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Presses the button"
+        ]
+      ],
+      "a11y": [
+        "The label stays readable to screen readers while loading, and the button is announced as busy.",
+        "Text and background keep at least 4.5:1 contrast in both themes."
+      ],
+      "motion": [
+        "Shrinks to 96% while pressed. The label fades into the spinner without changing the width."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_button.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_button.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
+      ]
+    },
+    {
+      "name": "spring_checkbox",
+      "title": "Spring Checkbox",
+      "description": "A checkbox whose mark draws itself, with a label, an optional description and a mixed state.",
+      "category": "selection",
+      "tags": [
+        "checkbox",
+        "check",
+        "form",
+        "terms",
+        "multi select",
+        "indeterminate"
+      ],
+      "use": [
+        "People can pick several options, or agree to something before continuing."
+      ],
+      "avoid": [
+        "The change applies right away. Use Tactile Switch.",
+        "Only one option can be picked. Use Spring Radio Group."
+      ],
+      "keys": [
+        [
+          "Space or Enter",
+          "Checks or unchecks"
+        ]
+      ],
+      "a11y": [
+        "The whole row is the tap target, and the label is read with the state."
+      ],
+      "motion": [
+        "The box fills with a bounce while the mark is drawn from left to right."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_checkbox.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_checkbox.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_drawer",
+      "title": "Spring Drawer",
+      "description": "A side menu that pushes the page aside, tilting and rounding it, and follows a swipe both ways.",
+      "category": "navigation",
+      "tags": [
+        "drawer",
+        "side menu",
+        "hamburger",
+        "navigation",
+        "sidebar",
+        "swipe"
+      ],
+      "use": [
+        "Account, settings and rarely used destinations."
+      ],
+      "avoid": [
+        "These are the main screens of the app. Use Spring Nav Bar."
+      ],
+      "keys": [
+        [
+          "Escape",
+          "Closes the drawer"
+        ]
+      ],
+      "a11y": [
+        "The page behind the open drawer is hidden from screen readers, except for a button that closes it."
+      ],
+      "motion": [
+        "Follows the finger and continues with the speed of the swipe."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_drawer.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_drawer.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "spring_icon_button",
+      "title": "Icon Button",
+      "description": "A round icon button that can switch between two icons with a small spring turn.",
+      "category": "buttons",
+      "tags": [
+        "icon button",
+        "toggle",
+        "bookmark",
+        "mute",
+        "favorite",
+        "toolbar"
+      ],
+      "use": [
+        "A well-known action in a toolbar or on a card, such as bookmark or mute."
+      ],
+      "avoid": [
+        "The icon alone does not explain the action. Use Spring Button with a label."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Presses the button"
+        ]
+      ],
+      "a11y": [
+        "The label is required, because an icon says nothing to a screen reader."
+      ],
+      "motion": [
+        "The new icon turns and grows into place while the old one leaves."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_icon_button.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_icon_button.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_line_chart",
+      "title": "Spring Line Chart",
+      "description": "A line chart you scrub. The crosshair glides between points, and the lines bend into their new shape when the data changes.",
+      "category": "charts",
+      "tags": [
+        "chart",
+        "line chart",
+        "graph",
+        "analytics",
+        "crosshair",
+        "tooltip",
+        "data visualization"
+      ],
+      "use": [
+        "Trends over time with up to four lines."
+      ],
+      "avoid": [
+        "Comparing a few separate amounts. Use Bar Chart."
+      ],
+      "keys": [
+        [
+          "Arrow Left or Right",
+          "Moves between points"
+        ],
+        [
+          "Escape",
+          "Hides the crosshair"
+        ]
+      ],
+      "a11y": [
+        "One adjustable control that reads every point with all its values."
+      ],
+      "motion": [
+        "The crosshair glides, and lines bend into new data."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_line_chart.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_line_chart.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "spring_nav_bar",
+      "title": "Spring Nav Bar",
+      "description": "A bottom navigation bar whose highlight stretches to the new tab and unfolds its label.",
+      "category": "navigation",
+      "tags": [
+        "bottom navigation",
+        "tab bar",
+        "nav bar",
+        "tabs",
+        "app shell",
+        "badge"
+      ],
+      "use": [
+        "Two to five top-level screens of an app."
+      ],
+      "avoid": [
+        "The tabs filter one screen. Use Spring Tabs or Scroll Tab Bar."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between destinations"
+        ],
+        [
+          "Enter or Space",
+          "Opens the focused one"
+        ]
+      ],
+      "a11y": [
+        "Every destination is announced as a tab with its selected state and badge."
+      ],
+      "motion": [
+        "The picked item widens around its label while the others give up room."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_nav_bar.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_nav_bar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_radio_group",
+      "title": "Spring Radio Group",
+      "description": "A list of options where one can be picked and the dot slides from the old choice to the new one.",
+      "category": "selection",
+      "tags": [
+        "radio",
+        "radio button",
+        "single choice",
+        "options",
+        "form",
+        "settings"
+      ],
+      "use": [
+        "Two to six options that people should see before choosing."
+      ],
+      "avoid": [
+        "There are more than six options. Use Morph Select.",
+        "Each option needs a price or picture. Use Radio Cards."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between options"
+        ],
+        [
+          "Space or Enter",
+          "Picks the focused option"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The dot leaves in the direction of the new choice and arrives from the old one."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_radio_group.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_radio_group.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_tabs",
+      "title": "Spring Tabs",
+      "description": "A segmented tab bar whose indicator stretches toward the new tab, then snaps its tail in behind it.",
+      "category": "navigation",
+      "tags": [
+        "tabs",
+        "segmented control",
+        "indicator",
+        "navigation",
+        "filter",
+        "spring"
+      ],
+      "use": [
+        "Switching between two to five views of the same content."
+      ],
+      "avoid": [
+        "Moving between main areas of the app. Use Spring Nav Bar."
+      ],
+      "keys": [
+        [
+          "Arrow Left or Right",
+          "Moves between tabs"
+        ]
+      ],
+      "a11y": [
+        "Announced as one group of tabs with the selected one marked."
+      ],
+      "motion": [
+        "The front of the indicator leaves first and its tail follows."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_tabs.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_tabs.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "spring_text_field",
+      "title": "Spring Text Field",
+      "description": "A text field whose label floats up on focus and whose error slides in with a shake.",
+      "category": "inputs",
+      "tags": [
+        "text field",
+        "input",
+        "form",
+        "label",
+        "error",
+        "validation",
+        "email"
+      ],
+      "use": [
+        "Any single line of text in a form."
+      ],
+      "avoid": [
+        "People type a code from a message. Use Pin Input.",
+        "They search. Use Search Field."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves to the next field"
+        ]
+      ],
+      "a11y": [
+        "The label stays visible after typing, and the error is announced when it appears."
+      ],
+      "motion": [
+        "The label springs above the text. A new error shakes the field once."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_text_field.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_text_field.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "spring_tooltip",
+      "title": "Spring Tooltip",
+      "description": "A small label with an arrow that pops up on tap, hover or focus and points at its target.",
+      "category": "overlays",
+      "tags": [
+        "tooltip",
+        "hint",
+        "help",
+        "info",
+        "hover",
+        "popover"
+      ],
+      "use": [
+        "A short explanation of an icon or a term."
+      ],
+      "avoid": [
+        "The text is needed to finish the task. Show it on the screen.",
+        "It contains links or buttons. Use Anchored Popup."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Shows it when the target gets focus"
+        ],
+        [
+          "Escape",
+          "Hides it"
+        ]
+      ],
+      "a11y": [
+        "The text is attached to the target as a hint, so screen readers read it without opening anything."
+      ],
+      "motion": [
+        "Pops out of the arrow and leaves faster than it came."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/spring_tooltip.tsx",
+      "installPath": "src/components/nihi-ui/free/spring_tooltip.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "star_rating",
+      "title": "Star Rating",
+      "description": "Stars that fill one after another as a finger slides over them, with half stars for showing averages.",
+      "category": "selection",
+      "tags": [
+        "rating",
+        "stars",
+        "review",
+        "score",
+        "feedback",
+        "half star"
+      ],
+      "use": [
+        "Asking for a score after an order or trip, or showing an average."
+      ],
+      "avoid": [
+        "You want to know how people feel rather than a score. Use Mood Picker."
+      ],
+      "keys": [
+        [
+          "Arrow Right or Up",
+          "One star more"
+        ],
+        [
+          "Arrow Left or Down",
+          "One star less"
+        ]
+      ],
+      "a11y": [
+        "Works as one adjustable control, so a screen reader does not read five separate stars."
+      ],
+      "motion": [
+        "Each star pops as it fills, a little after the one before it."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/star_rating.tsx",
+      "installPath": "src/components/nihi-ui/free/star_rating.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "stat_card",
+      "title": "Stat Card",
+      "description": "One key figure that counts up, with its change against the last period and a small trend line.",
+      "category": "display",
+      "tags": [
+        "stat",
+        "metric",
+        "kpi",
+        "dashboard",
+        "card",
+        "trend",
+        "number",
+        "revenue"
+      ],
+      "use": [
+        "The two to four figures that matter most on a dashboard."
+      ],
+      "avoid": [
+        "People need to read exact values over time. Use Spring Line Chart."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as one sentence with the value and its change."
+      ],
+      "motion": [
+        "The figure counts up once while the trend line draws itself."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/stat_card.tsx",
+      "installPath": "src/components/nihi-ui/free/stat_card.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "sparkline",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "status_pill",
+      "title": "Status Pill",
+      "description": "A short status with a colored dot whose width springs when the word changes.",
+      "category": "display",
+      "tags": [
+        "status",
+        "badge",
+        "label",
+        "tag",
+        "state",
+        "order",
+        "chip"
+      ],
+      "use": [
+        "The state of an order, booking or server in a list."
+      ],
+      "avoid": [
+        "It can be tapped. Use Choice Chips."
+      ],
+      "keys": [],
+      "a11y": [
+        "The word carries the meaning, and the color only supports it."
+      ],
+      "motion": [
+        "The pill resizes smoothly to fit a new word."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/status_pill.tsx",
+      "installPath": "src/components/nihi-ui/free/status_pill.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "step_indicator",
+      "title": "Step Indicator",
+      "description": "Named steps joined by a line that fills as each one is finished and ticked off.",
+      "category": "navigation",
+      "tags": [
+        "stepper",
+        "steps",
+        "progress",
+        "checkout",
+        "wizard",
+        "onboarding",
+        "order status"
+      ],
+      "use": [
+        "A checkout or sign-up with three to five named steps."
+      ],
+      "avoid": [
+        "The amount of work left can't be counted in steps. Use Progress Bar."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between finished steps"
+        ],
+        [
+          "Enter or Space",
+          "Goes back to one"
+        ]
+      ],
+      "a11y": [
+        "Each step is read with its state, such as \"Payment, current step\"."
+      ],
+      "motion": [
+        "The line fills first, then the next circle."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/step_indicator.tsx",
+      "installPath": "src/components/nihi-ui/free/step_indicator.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "success_check",
+      "title": "Success Check",
+      "description": "A circle that bounces in and draws its check mark, for the moment something is done.",
+      "category": "feedback",
+      "tags": [
+        "success",
+        "check",
+        "done",
+        "complete",
+        "confirmation",
+        "payment",
+        "order placed"
+      ],
+      "use": [
+        "The end of a payment, booking or sign-up."
+      ],
+      "avoid": [
+        "The success is routine, such as saving a setting."
+      ],
+      "keys": [],
+      "a11y": [
+        "Announces its label when it appears."
+      ],
+      "motion": [
+        "The circle overshoots, the mark is drawn and one ring spreads out."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/success_check.tsx",
+      "installPath": "src/components/nihi-ui/free/success_check.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "swipe_action_tile",
+      "title": "Swipe Action Tile",
+      "description": "A list row that slides aside to reveal actions, or runs the first one with a long swipe.",
+      "category": "lists",
+      "tags": [
+        "swipe",
+        "list",
+        "delete",
+        "archive",
+        "dismissible",
+        "mail",
+        "slidable"
+      ],
+      "use": [
+        "Quick actions on rows, such as archiving mail."
+      ],
+      "avoid": [
+        "Swiping is the only way to reach the action. Repeat it in a menu or detail screen."
+      ],
+      "keys": [],
+      "a11y": [
+        "Every action is also offered as a custom action, so nobody has to swipe."
+      ],
+      "motion": [
+        "Buttons grow with the swipe, and the row springs back with the speed of the finger."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/swipe_action_tile.tsx",
+      "installPath": "src/components/nihi-ui/free/swipe_action_tile.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "tactile_switch",
+      "title": "Tactile Switch",
+      "description": "An on/off switch whose thumb stretches under the finger, carries fling velocity and squashes against the end of its track.",
+      "category": "selection",
+      "tags": [
+        "switch",
+        "toggle",
+        "spring",
+        "form",
+        "settings"
+      ],
+      "use": [
+        "A setting that takes effect at once."
+      ],
+      "avoid": [
+        "The change needs a Save button. Use Spring Checkbox."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Switches"
+        ]
+      ],
+      "a11y": [
+        "Announced as a switch that is on or off."
+      ],
+      "motion": [
+        "The thumb stretches under the finger and keeps the speed of a flick."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/tactile_switch.tsx",
+      "installPath": "src/components/nihi-ui/free/tactile_switch.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "tag_input",
+      "title": "Tag Input",
+      "description": "Turns typed words into chips that pop in, and removes them with a tap or backspace.",
+      "category": "inputs",
+      "tags": [
+        "tags",
+        "chips",
+        "input",
+        "labels",
+        "recipients",
+        "keywords",
+        "email"
+      ],
+      "use": [
+        "Free-form lists such as labels, skills or recipients."
+      ],
+      "avoid": [
+        "The possible values are known. Use Choice Chips."
+      ],
+      "keys": [
+        [
+          "Enter or Comma",
+          "Adds the typed tag"
+        ],
+        [
+          "Backspace",
+          "Removes the last tag when the text is empty"
+        ]
+      ],
+      "a11y": [
+        "Each chip is a button that says it removes the tag."
+      ],
+      "motion": [
+        "A new chip springs in at the end of the line."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/tag_input.tsx",
+      "installPath": "src/components/nihi-ui/free/tag_input.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "text_morph",
+      "title": "Text Morph",
+      "description": "Changes one text into another by moving the letters they share and fading the rest.",
+      "category": "effects",
+      "tags": [
+        "text animation",
+        "morph",
+        "letters",
+        "label",
+        "transition",
+        "button label"
+      ],
+      "use": [
+        "A short label that changes with state, such as \"Follow\" to \"Following\"."
+      ],
+      "avoid": [
+        "The texts are longer than a few words."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as the new text only."
+      ],
+      "motion": [
+        "Shared letters slide to their new place with a spring."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/text_morph.tsx",
+      "installPath": "src/components/nihi-ui/free/text_morph.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "text_reveal",
+      "title": "Text Reveal",
+      "description": "A headline whose words rise into place one after another.",
+      "category": "effects",
+      "tags": [
+        "text animation",
+        "headline",
+        "reveal",
+        "stagger",
+        "words",
+        "title",
+        "intro"
+      ],
+      "use": [
+        "One headline on a welcome or result screen."
+      ],
+      "avoid": [
+        "Body text, or anything people read often."
+      ],
+      "keys": [],
+      "a11y": [
+        "Read as one sentence. Reduced motion shows the text at once."
+      ],
+      "motion": [
+        "Each word rises out of its own line 45 milliseconds after the one before it."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/text_reveal.tsx",
+      "installPath": "src/components/nihi-ui/free/text_reveal.tsx",
+      "dependencies": [
+        "spring_builder",
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "theme_toggle",
+      "title": "Theme Toggle",
+      "description": "A sun that slides behind a shadow and becomes a moon, for switching between light and dark.",
+      "category": "buttons",
+      "tags": [
+        "dark mode",
+        "light mode",
+        "theme",
+        "sun",
+        "moon",
+        "switch",
+        "appearance"
+      ],
+      "use": [
+        "Settings or a toolbar where people pick light or dark."
+      ],
+      "avoid": [
+        "You also offer \"match the system\". Use Spring Radio Group with three choices."
+      ],
+      "keys": [
+        [
+          "Enter or Space",
+          "Switches the theme"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The rays pull in while a shadow slides over the disc."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/theme_toggle.tsx",
+      "installPath": "src/components/nihi-ui/free/theme_toggle.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "ticket_stub",
+      "title": "Ticket Stub",
+      "description": "A cinema ticket with punched notches and a perforated stub that tears off with a drag, like at the door.",
+      "category": "display",
+      "tags": [
+        "ticket",
+        "movie",
+        "cinema",
+        "event",
+        "boarding pass",
+        "stub",
+        "tear",
+        "booking",
+        "letterboxd"
+      ],
+      "use": [
+        "A booked movie, concert or event ticket, and checking it in."
+      ],
+      "avoid": [
+        "The ticket needs a scannable code first. Show the code plainly."
+      ],
+      "keys": [],
+      "a11y": [
+        "The stub is a button that says what tearing does. The ticket is read as one block."
+      ],
+      "motion": [
+        "The stub follows the finger along the perforation, then falls away with a spin, or snaps back."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/ticket_stub.tsx",
+      "installPath": "src/components/nihi-ui/free/ticket_stub.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "tilt_card",
+      "title": "Tilt Card",
+      "description": "A card that leans toward the finger or cursor, with a glare that moves across it.",
+      "category": "cards",
+      "tags": [
+        "tilt",
+        "3d",
+        "card",
+        "parallax",
+        "glare",
+        "hover",
+        "product"
+      ],
+      "use": [
+        "One hero card, such as a ticket, badge or product."
+      ],
+      "avoid": [
+        "The card scrolls in a long list."
+      ],
+      "keys": [],
+      "a11y": [
+        "Decoration only. Reduced motion keeps the card flat."
+      ],
+      "motion": [
+        "Two springs, one per axis, bring it back to flat when released."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/tilt_card.tsx",
+      "installPath": "src/components/nihi-ui/free/tilt_card.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "timeline",
+      "title": "Timeline",
+      "description": "Events along a line that draws itself down to the current one, which gives off a soft pulse.",
+      "category": "lists",
+      "tags": [
+        "timeline",
+        "tracking",
+        "order status",
+        "history",
+        "activity",
+        "delivery",
+        "steps"
+      ],
+      "use": [
+        "Delivery tracking, order history and activity logs."
+      ],
+      "avoid": [
+        "People move through the steps themselves. Use Step Indicator."
+      ],
+      "keys": [],
+      "a11y": [
+        "Every event is read with its time and whether it has happened yet."
+      ],
+      "motion": [
+        "Finished events appear one after another as the line reaches them."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/timeline.tsx",
+      "installPath": "src/components/nihi-ui/free/timeline.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "toast_stack",
+      "title": "Toast Stack",
+      "description": "Short messages that pile up at the bottom edge, fan out on hover or tap, and can be flung away.",
+      "category": "feedback",
+      "tags": [
+        "toast",
+        "snackbar",
+        "notification",
+        "message",
+        "undo",
+        "stack",
+        "spring"
+      ],
+      "use": [
+        "Short feedback that needs no answer, optionally with an undo action."
+      ],
+      "avoid": [
+        "People must read or decide something. Use Spring Alert."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Reaches the action of a message"
+        ]
+      ],
+      "a11y": [
+        "Messages are announced, and they stay until dismissed while a screen reader is on."
+      ],
+      "motion": [
+        "Messages pile up, fan out on touch and can be thrown away."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/toast_stack.tsx",
+      "installPath": "src/components/nihi-ui/free/toast_stack.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "todo_item",
+      "title": "Todo Item",
+      "description": "A task row whose text is struck through by a line that draws itself when the task is done.",
+      "category": "selection",
+      "tags": [
+        "todo",
+        "task",
+        "checklist",
+        "strikethrough",
+        "done",
+        "list"
+      ],
+      "use": [
+        "Tasks, shopping lists and onboarding checklists."
+      ],
+      "avoid": [
+        "The rows are settings rather than things to finish. Use Spring Checkbox."
+      ],
+      "keys": [
+        [
+          "Space or Enter",
+          "Marks the task as done or not done"
+        ]
+      ],
+      "a11y": [],
+      "motion": [
+        "The circle fills, then the line runs through every line of the text."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/todo_item.tsx",
+      "installPath": "src/components/nihi-ui/free/todo_item.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "tree_view",
+      "title": "Tree View",
+      "description": "Nested folders that open with a spring, with guide lines that show what belongs where.",
+      "category": "lists",
+      "tags": [
+        "tree",
+        "folders",
+        "files",
+        "nested",
+        "hierarchy",
+        "explorer",
+        "outline"
+      ],
+      "use": [
+        "Files, categories and other things nested more than one level."
+      ],
+      "avoid": [
+        "There is only one level. Use Spring Accordion."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between rows"
+        ],
+        [
+          "Enter or Space",
+          "Opens a folder or picks a file"
+        ]
+      ],
+      "a11y": [
+        "Folders announce whether they are expanded, and every row says its level."
+      ],
+      "motion": [
+        "Children unfold from under their folder."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/tree_view.tsx",
+      "installPath": "src/components/nihi-ui/free/tree_view.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
+      "name": "typing_text",
+      "title": "Typing Text",
+      "description": "Streams text in as if it were being typed, following live updates from an assistant.",
+      "category": "effects",
+      "tags": [
+        "typewriter",
+        "streaming",
+        "ai",
+        "chat",
+        "typing",
+        "assistant",
+        "llm"
+      ],
+      "use": [
+        "Showing an assistant's answer while it arrives."
+      ],
+      "avoid": [
+        "The text is ready and people are waiting to read it."
+      ],
+      "keys": [],
+      "a11y": [
+        "Screen readers get the full text, not one letter at a time."
+      ],
+      "motion": [
+        "Types faster when it falls behind, so it never lags far after the source."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/typing_text.tsx",
+      "installPath": "src/components/nihi-ui/free/typing_text.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
+      "name": "wheel_picker",
+      "title": "Wheel Picker",
+      "description": "One or more rolling columns that click from item to item, for times, dates and units.",
+      "category": "inputs",
+      "tags": [
+        "wheel",
+        "picker",
+        "time",
+        "date",
+        "cupertino",
+        "scroll",
+        "alarm",
+        "duration"
+      ],
+      "use": [
+        "Times, durations and other short lists that people know in order."
+      ],
+      "avoid": [
+        "The options have no natural order. Use Morph Select."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between columns"
+        ],
+        [
+          "Arrow Up or Down",
+          "Moves one item"
+        ]
+      ],
+      "a11y": [
+        "Each column is one adjustable control with its own name."
+      ],
+      "motion": [
+        "Rolls with momentum and locks onto the nearest item."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/wheel_picker.tsx",
+      "installPath": "src/components/nihi-ui/free/wheel_picker.tsx",
+      "dependencies": [
+        "nihi_theme"
+      ]
     }
   ]
 }

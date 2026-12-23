@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.webp">
       <source media="(prefers-color-scheme: light)" srcset="./.github/assets/banner-light.webp">
-      <img alt="NiHi UI: Flutter widgets that move like physical things. Free and open source, installed by your coding agent." src="./.github/assets/banner-light.webp" width="100%">
+      <img alt="NiHi UI: mobile components that move like physical things, for Flutter and React Native. Free and open source, installed by your coding agent." src="./.github/assets/banner-light.webp" width="100%">
     </picture>
   </a>
 </p>
@@ -39,9 +39,8 @@ in, for **Flutter** and **React Native**, with more frameworks to come. Ask your
 coding agent for one and it writes the source into your project: you own the
 file, and there is no NiHi UI package to add.
 
-This repository holds the free **Flutter** source. Every component also exists
-for **React Native**: your agent gets it from the MCP server with
-`framework: "react-native"`, and each page on
+This repository holds the free source for both frameworks:
+`registry/flutter/` (Dart) and `registry/react-native/` (TypeScript). Each page on
 [ui.nihicode.com](https://ui.nihicode.com/flutter/components/) has a Flutter / React Native switch
 with its code.
 
@@ -171,10 +170,14 @@ For React Native, say so in the request, e.g. *"Add the NiHi UI slide_to_confirm
 this React Native app."* New to coding? Follow a beginner guide for
 [React Native](https://ui.nihicode.com/docs/first-app) or [Flutter](https://ui.nihicode.com/docs/first-app-flutter).
 
-**2. Or copy the files by hand.** Put `registry/theme/nihi_theme.dart` and the
-widget from `registry/free/` under `lib/components/nihi_ui/`, keeping the folders.
+**2. Or copy the files by hand.**
 
-**3. Add the theme** to your `MaterialApp`:
+- Flutter: put `registry/flutter/theme/nihi_theme.dart` and the widget from
+  `registry/flutter/free/` under `lib/components/nihi_ui/`, keeping the folders.
+- React Native: put `registry/react-native/theme/nihi_theme.tsx` and the component
+  from `registry/react-native/free/` under `src/components/nihi-ui/`, keeping the folders.
+
+**3. Add the theme.** Flutter, in your `MaterialApp`:
 
 ```dart
 MaterialApp(
@@ -182,6 +185,8 @@ MaterialApp(
   darkTheme: ThemeData(brightness: Brightness.dark, extensions: [NiHiTheme.dark]),
 )
 ```
+
+React Native: wrap your app in `<NiHiThemeProvider theme={nihiLight}>` from `nihi_theme.tsx` (`nihiDark` for dark mode).
 
 Change the accent, radius or springs in one place with `NiHiTheme.light.copyWith(...)`.
 See [Theming](https://ui.nihicode.com/docs/theming).
