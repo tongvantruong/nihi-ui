@@ -4,7 +4,7 @@
       "label": "Flutter",
       "installRoot": "lib/components/nihi_ui",
       "peerDependencies": [],
-      "count": 157
+      "count": 163
     },
     "react-native": {
       "label": "React Native",
@@ -17,7 +17,7 @@
         "expo-haptics",
         "expo-blur"
       ],
-      "count": 157
+      "count": 163
     }
   },
   "components": [
@@ -1531,6 +1531,55 @@
       ]
     },
     {
+      "name": "icon_picker",
+      "title": "Icon Picker",
+      "description": "A grid of icons to choose one from, such as a category for an expense. The chosen icon fills with its color and pops.",
+      "category": "selection",
+      "tags": [
+        "icon",
+        "picker",
+        "category",
+        "grid",
+        "emoji",
+        "symbol",
+        "choose",
+        "select",
+        "expense",
+        "label"
+      ],
+      "use": [
+        "Picking an icon for a category, an account, a list or a habit."
+      ],
+      "avoid": [
+        "The icons mean nothing without words and there are only a few choices. Use Choice Chips with labels."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between icons"
+        ],
+        [
+          "Enter or Space",
+          "Chooses the focused icon"
+        ]
+      ],
+      "a11y": [
+        "Each icon is a selectable button read by its label, and the chosen one is selected."
+      ],
+      "motion": [
+        "The chosen icon pops on a bouncy spring while its circle fills in."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/icon_picker.dart",
+      "installPath": "lib/components/nihi_ui/free/icon_picker.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
       "name": "image_compare",
       "title": "Image Compare",
       "description": "Two pictures on top of each other with a handle that wipes between before and after.",
@@ -1655,6 +1704,51 @@
         "pressable",
         "spring_builder",
         "spring_icon_button"
+      ]
+    },
+    {
+      "name": "keyboard_toolbar",
+      "title": "Keyboard Toolbar",
+      "description": "A bar that rides on top of the keyboard with shortcuts for the field being typed in, previous and next buttons, and Done. It slides up with the keyboard.",
+      "category": "inputs",
+      "tags": [
+        "keyboard",
+        "accessory",
+        "toolbar",
+        "input",
+        "shortcuts",
+        "done",
+        "next",
+        "previous",
+        "form",
+        "amount"
+      ],
+      "use": [
+        "Forms and amount fields where a shortcut such as \"000\", \"Today\" or a common value saves typing."
+      ],
+      "avoid": [
+        "The keyboard already has the key, or the shortcuts change what was typed in ways people won't expect."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between the buttons"
+        ]
+      ],
+      "a11y": [
+        "Every shortcut and the arrows are buttons with labels. Done closes the keyboard and says so."
+      ],
+      "motion": [
+        "Slides up and fades in on a smooth spring when the keyboard opens, and away when it closes."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/keyboard_toolbar.dart",
+      "installPath": "lib/components/nihi_ui/free/keyboard_toolbar.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
       ]
     },
     {
@@ -2433,6 +2527,42 @@
       ]
     },
     {
+      "name": "qr_code",
+      "title": "QR Code",
+      "description": "A QR code drawn from any text, with rounded modules that sweep in from the corner. Encodes on the device with no package.",
+      "category": "display",
+      "tags": [
+        "qr",
+        "qr code",
+        "scan",
+        "share",
+        "link",
+        "invite",
+        "recovery",
+        "barcode"
+      ],
+      "use": [
+        "Sharing a link, an invite or a recovery code with another phone's camera."
+      ],
+      "avoid": [
+        "The text is longer than a few hundred characters. Big codes are hard to scan, so share a link instead."
+      ],
+      "keys": [],
+      "a11y": [
+        "Announced as an image with your label. Show the same text next to it for people who can't scan."
+      ],
+      "motion": [
+        "Modules grow in a diagonal sweep when the code appears or changes. Reduced motion shows it at once."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/qr_code.dart",
+      "installPath": "lib/components/nihi_ui/free/qr_code.dart",
+      "dependencies": [
+        "nihi_theme"
+      ]
+    },
+    {
       "name": "quantity_stepper",
       "title": "Quantity Stepper",
       "description": "Minus and plus around a number that rolls up or down, repeating faster while a button is held.",
@@ -2476,6 +2606,55 @@
       "dependencies": [
         "nihi_theme",
         "pressable"
+      ]
+    },
+    {
+      "name": "question_grid",
+      "title": "Question Grid",
+      "description": "A grid of numbered cells for jumping between questions, showing which are answered, flagged and current. The current cell springs up as you move.",
+      "category": "navigation",
+      "tags": [
+        "quiz",
+        "exam",
+        "test",
+        "question",
+        "navigator",
+        "jump",
+        "grid",
+        "answered",
+        "flag",
+        "progress"
+      ],
+      "use": [
+        "Tests, quizzes and long forms where people jump back to a question they skipped or flagged."
+      ],
+      "avoid": [
+        "Fewer than about 5 steps. Use Step Indicator or Page Dots instead."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between cells"
+        ],
+        [
+          "Enter or Space",
+          "Opens that question"
+        ]
+      ],
+      "a11y": [
+        "Each cell reads its number and state, like \"Question 3, answered, flagged\", and the current one is selected."
+      ],
+      "motion": [
+        "The current cell grows a little on a bouncy spring, and the previous one settles back."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/question_grid.dart",
+      "installPath": "lib/components/nihi_ui/free/question_grid.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
       ]
     },
     {
@@ -3248,6 +3427,48 @@
         "popover_menu",
         "pressable",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "split_pane",
+      "title": "Split Pane",
+      "description": "Two panes with a handle between them that you drag to share the space. Let go and it springs to the nearest stop, keeping the speed of your flick.",
+      "category": "navigation",
+      "tags": [
+        "split",
+        "pane",
+        "divider",
+        "resize",
+        "reading",
+        "passage",
+        "questions",
+        "master detail",
+        "drag handle"
+      ],
+      "use": [
+        "A reading passage above its questions, a map above a list, or a document beside its notes."
+      ],
+      "avoid": [
+        "One pane is only sometimes needed. Use a bottom sheet instead."
+      ],
+      "keys": [
+        [
+          "Arrow keys",
+          "Move the handle to the previous or next stop"
+        ]
+      ],
+      "a11y": [
+        "The handle is a slider with the share of the first pane as its value, and screen readers can move it up and down."
+      ],
+      "motion": [
+        "The handle follows the finger, then springs to the nearest stop, or the next one in the direction of a flick."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/split_pane.dart",
+      "installPath": "lib/components/nihi_ui/free/split_pane.dart",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {
@@ -4065,6 +4286,52 @@
       "dependencies": [
         "nihi_theme",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "surface_card",
+      "title": "Surface Card",
+      "description": "A plain card for grouping content, with an optional title row. Tappable cards press down on a spring and keep correct button semantics.",
+      "category": "cards",
+      "tags": [
+        "card",
+        "surface",
+        "container",
+        "panel",
+        "section",
+        "tile",
+        "group",
+        "box"
+      ],
+      "use": [
+        "Grouping related content on a screen: a summary, a lesson, an account, a settings block."
+      ],
+      "avoid": [
+        "A list of similar rows. Use Settings Group, or rows divided by lines."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves to a tappable card"
+        ],
+        [
+          "Enter or Space",
+          "Opens it"
+        ]
+      ],
+      "a11y": [
+        "A tappable card is one button read by its title and subtitle. A plain card is not focusable, so its content reads as usual."
+      ],
+      "motion": [
+        "A tappable card shrinks slightly while pressed and springs back."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/surface_card.dart",
+      "installPath": "lib/components/nihi_ui/free/surface_card.dart",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
       ]
     },
     {
@@ -6457,6 +6724,55 @@
       ]
     },
     {
+      "name": "icon_picker",
+      "title": "Icon Picker",
+      "description": "A grid of icons to choose one from, such as a category for an expense. The chosen icon fills with its color and pops.",
+      "category": "selection",
+      "tags": [
+        "icon",
+        "picker",
+        "category",
+        "grid",
+        "emoji",
+        "symbol",
+        "choose",
+        "select",
+        "expense",
+        "label"
+      ],
+      "use": [
+        "Picking an icon for a category, an account, a list or a habit."
+      ],
+      "avoid": [
+        "The icons mean nothing without words and there are only a few choices. Use Choice Chips with labels."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between icons"
+        ],
+        [
+          "Enter or Space",
+          "Chooses the focused icon"
+        ]
+      ],
+      "a11y": [
+        "Each icon is a selectable button read by its label, and the chosen one is selected."
+      ],
+      "motion": [
+        "The chosen icon pops on a bouncy spring while its circle fills in."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/icon_picker.tsx",
+      "installPath": "src/components/nihi-ui/free/icon_picker.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
+      ]
+    },
+    {
       "name": "image_compare",
       "title": "Image Compare",
       "description": "Two pictures on top of each other with a handle that wipes between before and after.",
@@ -6581,6 +6897,51 @@
         "pressable",
         "spring_builder",
         "spring_icon_button"
+      ]
+    },
+    {
+      "name": "keyboard_toolbar",
+      "title": "Keyboard Toolbar",
+      "description": "A bar that rides on top of the keyboard with shortcuts for the field being typed in, previous and next buttons, and Done. It slides up with the keyboard.",
+      "category": "inputs",
+      "tags": [
+        "keyboard",
+        "accessory",
+        "toolbar",
+        "input",
+        "shortcuts",
+        "done",
+        "next",
+        "previous",
+        "form",
+        "amount"
+      ],
+      "use": [
+        "Forms and amount fields where a shortcut such as \"000\", \"Today\" or a common value saves typing."
+      ],
+      "avoid": [
+        "The keyboard already has the key, or the shortcuts change what was typed in ways people won't expect."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between the buttons"
+        ]
+      ],
+      "a11y": [
+        "Every shortcut and the arrows are buttons with labels. Done closes the keyboard and says so."
+      ],
+      "motion": [
+        "Slides up and fades in on a smooth spring when the keyboard opens, and away when it closes."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/keyboard_toolbar.tsx",
+      "installPath": "src/components/nihi-ui/free/keyboard_toolbar.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
       ]
     },
     {
@@ -7360,6 +7721,43 @@
       ]
     },
     {
+      "name": "qr_code",
+      "title": "QR Code",
+      "description": "A QR code drawn from any text, with rounded modules that sweep in from the corner. Encodes on the device with no package.",
+      "category": "display",
+      "tags": [
+        "qr",
+        "qr code",
+        "scan",
+        "share",
+        "link",
+        "invite",
+        "recovery",
+        "barcode"
+      ],
+      "use": [
+        "Sharing a link, an invite or a recovery code with another phone's camera."
+      ],
+      "avoid": [
+        "The text is longer than a few hundred characters. Big codes are hard to scan, so share a link instead."
+      ],
+      "keys": [],
+      "a11y": [
+        "Announced as an image with your label. Show the same text next to it for people who can't scan."
+      ],
+      "motion": [
+        "Modules grow in a diagonal sweep when the code appears or changes. Reduced motion shows it at once."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/qr_code.tsx",
+      "installPath": "src/components/nihi-ui/free/qr_code.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "spring_builder"
+      ]
+    },
+    {
       "name": "quantity_stepper",
       "title": "Quantity Stepper",
       "description": "Minus and plus around a number that rolls up or down, repeating faster while a button is held.",
@@ -7403,6 +7801,55 @@
       "dependencies": [
         "nihi_theme",
         "pressable"
+      ]
+    },
+    {
+      "name": "question_grid",
+      "title": "Question Grid",
+      "description": "A grid of numbered cells for jumping between questions, showing which are answered, flagged and current. The current cell springs up as you move.",
+      "category": "navigation",
+      "tags": [
+        "quiz",
+        "exam",
+        "test",
+        "question",
+        "navigator",
+        "jump",
+        "grid",
+        "answered",
+        "flag",
+        "progress"
+      ],
+      "use": [
+        "Tests, quizzes and long forms where people jump back to a question they skipped or flagged."
+      ],
+      "avoid": [
+        "Fewer than about 5 steps. Use Step Indicator or Page Dots instead."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves between cells"
+        ],
+        [
+          "Enter or Space",
+          "Opens that question"
+        ]
+      ],
+      "a11y": [
+        "Each cell reads its number and state, like \"Question 3, answered, flagged\", and the current one is selected."
+      ],
+      "motion": [
+        "The current cell grows a little on a bouncy spring, and the previous one settles back."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/question_grid.tsx",
+      "installPath": "src/components/nihi-ui/free/question_grid.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable",
+        "spring_builder"
       ]
     },
     {
@@ -8177,6 +8624,48 @@
         "popover_menu",
         "pressable",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "split_pane",
+      "title": "Split Pane",
+      "description": "Two panes with a handle between them that you drag to share the space. Let go and it springs to the nearest stop, keeping the speed of your flick.",
+      "category": "navigation",
+      "tags": [
+        "split",
+        "pane",
+        "divider",
+        "resize",
+        "reading",
+        "passage",
+        "questions",
+        "master detail",
+        "drag handle"
+      ],
+      "use": [
+        "A reading passage above its questions, a map above a list, or a document beside its notes."
+      ],
+      "avoid": [
+        "One pane is only sometimes needed. Use a bottom sheet instead."
+      ],
+      "keys": [
+        [
+          "Arrow keys",
+          "Move the handle to the previous or next stop"
+        ]
+      ],
+      "a11y": [
+        "The handle is a slider with the share of the first pane as its value, and screen readers can move it up and down."
+      ],
+      "motion": [
+        "The handle follows the finger, then springs to the nearest stop, or the next one in the direction of a flick."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/split_pane.tsx",
+      "installPath": "src/components/nihi-ui/free/split_pane.tsx",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {
@@ -8999,6 +9488,52 @@
       "dependencies": [
         "nihi_theme",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "surface_card",
+      "title": "Surface Card",
+      "description": "A plain card for grouping content, with an optional title row. Tappable cards press down on a spring and keep correct button semantics.",
+      "category": "cards",
+      "tags": [
+        "card",
+        "surface",
+        "container",
+        "panel",
+        "section",
+        "tile",
+        "group",
+        "box"
+      ],
+      "use": [
+        "Grouping related content on a screen: a summary, a lesson, an account, a settings block."
+      ],
+      "avoid": [
+        "A list of similar rows. Use Settings Group, or rows divided by lines."
+      ],
+      "keys": [
+        [
+          "Tab",
+          "Moves to a tappable card"
+        ],
+        [
+          "Enter or Space",
+          "Opens it"
+        ]
+      ],
+      "a11y": [
+        "A tappable card is one button read by its title and subtitle. A plain card is not focusable, so its content reads as usual."
+      ],
+      "motion": [
+        "A tappable card shrinks slightly while pressed and springs back."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/surface_card.tsx",
+      "installPath": "src/components/nihi-ui/free/surface_card.tsx",
+      "dependencies": [
+        "nihi_theme",
+        "pressable"
       ]
     },
     {

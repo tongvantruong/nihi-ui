@@ -11,7 +11,7 @@
 <p align="center">
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16181d?style=flat-square"></a>
   <a href="https://ui.nihicode.com/docs/installation"><img alt="MCP server" src="https://img.shields.io/badge/MCP-ui.nihicode.com%2Fmcp-16181d?style=flat-square"></a>
-  <img alt="114 free widgets" src="https://img.shields.io/badge/free%20widgets-114-e8593b?style=flat-square">
+  <img alt="120 free widgets" src="https://img.shields.io/badge/free%20widgets-120-e8593b?style=flat-square">
   <img alt="42 Pro widgets" src="https://img.shields.io/badge/Pro%20widgets-42-c2371a?style=flat-square">
   <img alt="Flutter 3" src="https://img.shields.io/badge/Flutter-3-02569b?style=flat-square">
   <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-087ea4?style=flat-square">
@@ -31,7 +31,7 @@
 </p>
 
 <p align="center">
-  Last updated December 24, 2026 · 114 free widgets · 42 more in Pro
+  Last updated December 24, 2026 · 120 free widgets · 42 more in Pro
 </p>
 
 NiHi UI is a library of UI components for mobile apps with spring motion built
@@ -44,7 +44,7 @@ This repository holds the free source for both frameworks:
 [ui.nihicode.com](https://ui.nihicode.com/flutter/components/) has a Flutter / React Native switch
 with its code.
 
-- **114 free widgets**, from buttons and form fields to charts, sheets and media
+- **120 free widgets**, from buttons and form fields to charts, sheets and media
 - **One theme.** Every widget reads the same `NiHiTheme` for color, radius, springs and haptics, in light and dark
 - **Motion with a reason.** Springs you can interrupt mid-flight, and a reduced motion path for every animation
 - **Accessible.** Semantics, keyboard support and text scaling throughout
@@ -236,7 +236,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 </details>
 
 <details>
-<summary><b>Navigation</b> · 10</summary>
+<summary><b>Navigation</b> · 12</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -245,7 +245,9 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 | [Command Palette](https://ui.nihicode.com/flutter/components/command_palette) | Type a few letters to run anything. The highlight glides between results, the panel resizes to fit, and commands can open further lists. |
 | [Onboarding Pager](https://ui.nihicode.com/flutter/components/onboarding_pager) | Welcome pages with parallax artwork, page dots and a button that changes on the last page. |
 | [Page Dots](https://ui.nihicode.com/flutter/components/page_dots) | Page dots where the current one becomes a pill that follows the finger between pages. |
+| [Question Grid](https://ui.nihicode.com/flutter/components/question_grid) | A grid of numbered cells for jumping between questions, showing which are answered, flagged and current. The current cell springs up as you move. |
 | [Scroll Tab Bar](https://ui.nihicode.com/flutter/components/scroll_tab_bar) | Scrollable tabs whose underline stretches like elastic between labels and keeps the open tab in view. |
+| [Split Pane](https://ui.nihicode.com/flutter/components/split_pane) | Two panes with a handle between them that you drag to share the space. Let go and it springs to the nearest stop, keeping the speed of your flick. |
 | [Spring Drawer](https://ui.nihicode.com/flutter/components/spring_drawer) | A side menu that pushes the page aside, tilting and rounding it, and follows a swipe both ways. |
 | [Spring Nav Bar](https://ui.nihicode.com/flutter/components/spring_nav_bar) | A bottom navigation bar whose highlight stretches to the new tab and unfolds its label. |
 | [Spring Tabs](https://ui.nihicode.com/flutter/components/spring_tabs) | A segmented tab bar whose indicator stretches toward the new tab, then snaps its tail in behind it. |
@@ -303,7 +305,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 </details>
 
 <details>
-<summary><b>Inputs</b> · 18</summary>
+<summary><b>Inputs</b> · 19</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -312,6 +314,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 | [Elastic Slider](https://ui.nihicode.com/flutter/components/elastic_slider) | A slider that thickens under the finger and stretches like rubber when dragged past either end. |
 | [Expanding Search](https://ui.nihicode.com/flutter/components/expanding_search) | A search icon that springs open into a full search field with focus and keyboard, then folds back when you are done. |
 | [Inline Edit](https://ui.nihicode.com/flutter/components/inline_edit) | Text that becomes a field where it stands, with save and cancel sliding in beside it. |
+| [Keyboard Toolbar](https://ui.nihicode.com/flutter/components/keyboard_toolbar) | A bar that rides on top of the keyboard with shortcuts for the field being typed in, previous and next buttons, and Done. It slides up with the keyboard. |
 | [Message Composer](https://ui.nihicode.com/flutter/components/message_composer) | A chat input that grows with its text and swaps the microphone for a send button as soon as there is something to send. |
 | [Money Input](https://ui.nihicode.com/flutter/components/money_input) | A large centered amount that groups its thousands and pops in each new digit. |
 | [Morph Select](https://ui.nihicode.com/flutter/components/morph_select) | A select field that grows into its own list of options, keeping the chosen one under your finger. |
@@ -329,7 +332,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 </details>
 
 <details>
-<summary><b>Display</b> · 17</summary>
+<summary><b>Display</b> · 18</summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -343,6 +346,7 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 | [Progress Bar](https://ui.nihicode.com/flutter/components/progress_bar) | A bar that springs to every new value, or runs back and forth while the amount is unknown. |
 | [Progress Ring](https://ui.nihicode.com/flutter/components/progress_ring) | A ring that fills with a spring around a number, icon or avatar. |
 | [Pulse Dot](https://ui.nihicode.com/flutter/components/pulse_dot) | A dot that sends out rings, for things that are live right now. |
+| [QR Code](https://ui.nihicode.com/flutter/components/qr_code) | A QR code drawn from any text, with rounded modules that sweep in from the corner. Encodes on the device with no package. |
 | [Rolling Number](https://ui.nihicode.com/flutter/components/rolling_number) | A number whose digits roll like an odometer, up when it grows and down when it shrinks. |
 | [Skeleton](https://ui.nihicode.com/flutter/components/skeleton) | Placeholder shapes with one shared band of light that sweeps across all of them together. |
 | [Avatar](https://ui.nihicode.com/flutter/components/spring_avatar) | A round photo that falls back to colored initials, with a presence dot and an optional story ring. |
@@ -370,12 +374,13 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 </details>
 
 <details>
-<summary><b>Selection</b> · 11</summary>
+<summary><b>Selection</b> · 12</summary>
 
 | Widget | What it does |
 | --- | --- |
 | [Choice Chips](https://ui.nihicode.com/flutter/components/choice_chips) | Filter chips for one or several choices, whose check mark pushes the text aside with a spring. |
 | [Color Swatches](https://ui.nihicode.com/flutter/components/color_swatches) | Round color choices with a ring that springs around the picked one. |
+| [Icon Picker](https://ui.nihicode.com/flutter/components/icon_picker) | A grid of icons to choose one from, such as a category for an expense. The chosen icon fills with its color and pops. |
 | [Mood Picker](https://ui.nihicode.com/flutter/components/mood_picker) | Five drawn faces from awful to great, where the picked one grows and its mouth bends into place. |
 | [Quantity Stepper](https://ui.nihicode.com/flutter/components/quantity_stepper) | Minus and plus around a number that rolls up or down, repeating faster while a button is held. |
 | [Radio Cards](https://ui.nihicode.com/flutter/components/radio_cards) | Plan or option cards where a thick outline moves to the picked card. |
@@ -389,12 +394,13 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 </details>
 
 <details>
-<summary><b>Cards</b> · 3</summary>
+<summary><b>Cards</b> · 4</summary>
 
 | Widget | What it does |
 | --- | --- |
 | [Expandable Card](https://ui.nihicode.com/flutter/components/expandable_card) | A card that opens in place to show its details and turns its chevron over. |
 | [Flip Card](https://ui.nihicode.com/flutter/components/flip_card) | A card with two sides that turns over with real depth and follows a sideways drag. |
+| [Surface Card](https://ui.nihicode.com/flutter/components/surface_card) | A plain card for grouping content, with an optional title row. Tappable cards press down on a spring and keep correct button semantics. |
 | [Tilt Card](https://ui.nihicode.com/flutter/components/tilt_card) | A card that leans toward the finger or cursor, with a glare that moves across it. |
 
 </details>
