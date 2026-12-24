@@ -12,7 +12,7 @@
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16181d?style=flat-square"></a>
   <a href="https://ui.nihicode.com/docs/installation"><img alt="MCP server" src="https://img.shields.io/badge/MCP-ui.nihicode.com%2Fmcp-16181d?style=flat-square"></a>
   <img alt="120 free widgets" src="https://img.shields.io/badge/free%20widgets-120-e8593b?style=flat-square">
-  <img alt="42 Pro widgets" src="https://img.shields.io/badge/Pro%20widgets-42-c2371a?style=flat-square">
+  <img alt="42 more on the site" src="https://img.shields.io/badge/more%20on%20the%20site-42-c2371a?style=flat-square">
   <img alt="Flutter 3" src="https://img.shields.io/badge/Flutter-3-02569b?style=flat-square">
   <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-087ea4?style=flat-square">
   <img alt="No dependencies" src="https://img.shields.io/badge/dependencies-Flutter%20SDK%20only-2e7d32?style=flat-square">
@@ -26,12 +26,10 @@
   <a href="#install"><b>Install</b></a>
   &nbsp;·&nbsp;
   <a href="https://ui.nihicode.com/docs/ai"><b>AI and MCP</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://ui.nihicode.com/pricing"><b>Pro</b></a>
 </p>
 
 <p align="center">
-  Last updated December 24, 2026 · 120 free widgets · 42 more in Pro
+  Last updated December 24, 2026 · 120 free widgets · 42 more free on the site
 </p>
 
 NiHi UI is a library of UI components for mobile apps with spring motion built
@@ -55,13 +53,13 @@ Every widget has a live demo at [ui.nihicode.com](https://ui.nihicode.com/flutte
 
 ## Showcase
 
-Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are part of
-[NiHi UI Pro](#nihi-ui-pro) and are not in this repository.
+Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
+[on the site only](#more-on-the-site) and are not in this repository.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/credit_card_form"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/credit_card_form-dark.webp">
 <img alt="Credit Card Form: A drawn card that fills in as people type and turns over for the security code, with real number checks." src="./.github/assets/showcase/credit_card_form-light.webp" width="100%">
 </picture></a>
@@ -69,7 +67,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <sub>A drawn card that fills in as people type and turns over for the security code, with real number checks.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/voice_recorder_button"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/voice_recorder_button-dark.webp">
 <img alt="Voice Recorder Button: Hold the mic to record a voice note, slide left to throw it away, or slide up to lock and keep talking hands-free." src="./.github/assets/showcase/voice_recorder_button-light.webp" width="100%">
 </picture></a>
@@ -79,7 +77,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/coach_marks"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/coach_marks-dark.webp">
 <img alt="Coach Marks: A guided tour that darkens the screen and moves a spotlight from one real element to the next." src="./.github/assets/showcase/coach_marks-light.webp" width="100%">
 </picture></a>
@@ -87,7 +85,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <sub>A guided tour that darkens the screen and moves a spotlight from one real element to the next.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/paywall"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/paywall-dark.webp">
 <img alt="Paywall: A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for." src="./.github/assets/showcase/paywall-light.webp" width="100%">
 </picture></a>
@@ -97,7 +95,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/notification_stack"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/notification_stack-dark.webp">
 <img alt="Notification Stack: Lock screen style grouped notifications. They rest as a stack with cards peeking behind, fan open into a list on tap, and swipe away one by one." src="./.github/assets/showcase/notification_stack-light.webp" width="100%">
 </picture></a>
@@ -105,7 +103,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <sub>Lock screen style grouped notifications. They rest as a stack with cards peeking behind, fan open into a list on tap, and swipe away one by one.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/spring_reorder_list"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_reorder_list-dark.webp">
 <img alt="Spring Reorder List: A short list whose rows lift, tilt with your speed and spring out of the way as you drag one past them." src="./.github/assets/showcase/spring_reorder_list-light.webp" width="100%">
 </picture></a>
@@ -115,7 +113,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/spring_carousel"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_carousel-dark.webp">
 <img alt="Spring Carousel: Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them." src="./.github/assets/showcase/spring_carousel-light.webp" width="100%">
 </picture></a>
@@ -123,7 +121,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <sub>Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/delivery_tracker"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/delivery_tracker-dark.webp">
 <img alt="Delivery Tracker: Order or trip progress with a drawn route, a courier dot that springs along it, a live ETA and steps that check off." src="./.github/assets/showcase/delivery_tracker-light.webp" width="100%">
 </picture></a>
@@ -133,7 +131,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/spin_wheel"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spin_wheel-dark.webp">
 <img alt="Spin Wheel: A wheel that is thrown with the finger, clicks past its pointer and lands where you decided." src="./.github/assets/showcase/spin_wheel-light.webp" width="100%">
 </picture></a>
@@ -141,7 +139,7 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <sub>A wheel that is thrown with the finger, clicks past its pointer and lands where you decided.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/pricing"><picture>
+<a href="https://ui.nihicode.com/flutter/components/day_schedule"><picture>
 <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/day_schedule-dark.webp">
 <img alt="Day Schedule: A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour." src="./.github/assets/showcase/day_schedule-light.webp" width="100%">
 </picture></a>
@@ -426,18 +424,14 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 
 </details>
 
-## NiHi UI Pro
+## More on the site
 
-[NiHi UI Pro](https://ui.nihicode.com/pricing) adds **42 more complex widgets**: boards,
-calendars, players, wallets, maps and charts. They follow the same rules and install
-the same way, through the MCP server with your license key.
-
-- The source of every Pro widget, written into your project by your agent
-- Every new Pro release while your plan runs, or for good with the one-time plan
-- Monthly, yearly or once. See [pricing](https://ui.nihicode.com/pricing)
+**42 more complex widgets** are free for now on [ui.nihicode.com](https://ui.nihicode.com/flutter/components/):
+boards, calendars, players, wallets, maps and charts. Your agent fetches them over the
+MCP server like any other, with no key needed.
 
 <details>
-<summary><b>All 42 Pro widgets</b></summary>
+<summary><b>All 42 of them</b></summary>
 
 | Widget | What it does |
 | --- | --- |
@@ -486,7 +480,7 @@ the same way, through the MCP server with your license key.
 
 </details>
 
-Pro source is not in this repository. Everything here stays free and MIT licensed.
+Their source is not in this repository, and is not MIT licensed. Everything here stays free and MIT licensed.
 
 ## Contributing
 
