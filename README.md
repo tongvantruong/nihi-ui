@@ -62,55 +62,73 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <tr>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/dot_globe-dark.webp">
-<img alt="Dot Globe: A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it." src="./.github/assets/showcase/dot_globe-light.webp" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/credit_card_form-dark.webp">
+<img alt="Credit Card Form: A drawn card that fills in as people type and turns over for the security code, with real number checks." src="./.github/assets/showcase/credit_card_form-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/dot_globe"><b>Dot Globe</b></a><br>
-<sub>A dotted world you can spin and throw. Arcs travel between places, and picking one turns the globe to face it.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/credit_card_form"><b>Credit Card Form</b></a><br>
+<sub>A drawn card that fills in as people type and turns over for the security code, with real number checks.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/voice_orb-dark.webp">
-<img alt="Voice Orb: A liquid orb in your accent color that breathes while idle and swells and ripples with the voice level." src="./.github/assets/showcase/voice_orb-light.webp" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/voice_recorder_button-dark.webp">
+<img alt="Voice Recorder Button: Hold the mic to record a voice note, slide left to throw it away, or slide up to lock and keep talking hands-free." src="./.github/assets/showcase/voice_recorder_button-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/voice_orb"><b>Voice Orb</b></a><br>
-<sub>A liquid orb in your accent color that breathes while idle and swells and ripples with the voice level.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/voice_recorder_button"><b>Voice Recorder Button</b></a><br>
+<sub>Hold the mic to record a voice note, slide left to throw it away, or slide up to lock and keep talking hands-free.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/wallet_stack-dark.webp">
-<img alt="Wallet Stack: Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away." src="./.github/assets/showcase/wallet_stack-light.webp" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/coach_marks-dark.webp">
+<img alt="Coach Marks: A guided tour that darkens the screen and moves a spotlight from one real element to the next." src="./.github/assets/showcase/coach_marks-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/wallet_stack"><b>Wallet Stack</b></a><br>
-<sub>Cards tucked into each other like a wallet. A tapped card slides out on top while the others drop away.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/coach_marks"><b>Coach Marks</b></a><br>
+<sub>A guided tour that darkens the screen and moves a spotlight from one real element to the next.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/swipe_deck-dark.webp">
-<img alt="Swipe Deck: A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo." src="./.github/assets/showcase/swipe_deck-light.webp" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/paywall-dark.webp">
+<img alt="Paywall: A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for." src="./.github/assets/showcase/paywall-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/swipe_deck"><b>Swipe Deck</b></a><br>
-<sub>A stack of cards you throw left or right. They tilt from where you grab them, keep their speed, and come back on undo.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/paywall"><b>Paywall</b></a><br>
+<sub>A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/activity_rings"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/activity_rings-dark.webp">
-<img alt="Activity Rings: Up to three nested rings that race to their goals and keep going past 100%." src="./.github/assets/showcase/activity_rings-light.webp" width="100%">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/notification_stack-dark.webp">
+<img alt="Notification Stack: Lock screen style grouped notifications. They rest as a stack with cards peeking behind, fan open into a list on tap, and swipe away one by one." src="./.github/assets/showcase/notification_stack-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/activity_rings"><b>Activity Rings</b></a><br>
-<sub>Up to three nested rings that race to their goals and keep going past 100%.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/notification_stack"><b>Notification Stack</b></a><br>
+<sub>Lock screen style grouped notifications. They rest as a stack with cards peeking behind, fan open into a list on tap, and swipe away one by one.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/fireworks"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/fireworks-dark.webp">
-<img alt="Fireworks: Rockets that climb, burst into sparks and fall away under gravity, fired on demand or on their own." src="./.github/assets/showcase/fireworks-light.webp" width="100%">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_reorder_list-dark.webp">
+<img alt="Spring Reorder List: A short list whose rows lift, tilt with your speed and spring out of the way as you drag one past them." src="./.github/assets/showcase/spring_reorder_list-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/fireworks"><b>Fireworks</b></a><br>
-<sub>Rockets that climb, burst into sparks and fall away under gravity, fired on demand or on their own.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/spring_reorder_list"><b>Spring Reorder List</b></a><br>
+<sub>A short list whose rows lift, tilt with your speed and spring out of the way as you drag one past them.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/spring_carousel-dark.webp">
+<img alt="Spring Carousel: Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them." src="./.github/assets/showcase/spring_carousel-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/spring_carousel"><b>Spring Carousel</b></a><br>
+<sub>Cards that turn toward you as they reach the middle. Throw them and they land on a card at the speed you gave them.</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://ui.nihicode.com/pricing"><picture>
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/delivery_tracker-dark.webp">
+<img alt="Delivery Tracker: Order or trip progress with a drawn route, a courier dot that springs along it, a live ETA and steps that check off." src="./.github/assets/showcase/delivery_tracker-light.webp" width="100%">
+</picture></a>
+<br><a href="https://ui.nihicode.com/flutter/components/delivery_tracker"><b>Delivery Tracker</b></a><br>
+<sub>Order or trip progress with a drawn route, a courier dot that springs along it, a live ETA and steps that check off.</sub>
 </td>
 </tr>
 <tr>
@@ -123,30 +141,12 @@ Recorded live from [ui.nihicode.com](https://ui.nihicode.com). Some of these are
 <sub>A wheel that is thrown with the finger, clicks past its pointer and lands where you decided.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/flip_card"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/flip_card-dark.webp">
-<img alt="Flip Card: A card with two sides that turns over with real depth and follows a sideways drag." src="./.github/assets/showcase/flip_card-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/flip_card"><b>Flip Card</b></a><br>
-<sub>A card with two sides that turns over with real depth and follows a sideways drag.</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://ui.nihicode.com/flutter/components/glow_border"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/glow_border-dark.webp">
-<img alt="Glow Border: A rainbow border that flows around its child while an AI is thinking, and calms to a thin line when it is done." src="./.github/assets/showcase/glow_border-light.webp" width="100%">
-</picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/glow_border"><b>Glow Border</b></a><br>
-<sub>A rainbow border that flows around its child while an AI is thinking, and calms to a thin line when it is done.</sub>
-</td>
-<td width="50%" valign="top">
 <a href="https://ui.nihicode.com/pricing"><picture>
-<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/paywall-dark.webp">
-<img alt="Paywall: A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for." src="./.github/assets/showcase/paywall-light.webp" width="100%">
+<source media="(prefers-color-scheme: dark)" srcset="./.github/assets/showcase/day_schedule-dark.webp">
+<img alt="Day Schedule: A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour." src="./.github/assets/showcase/day_schedule-light.webp" width="100%">
 </picture></a>
-<br><a href="https://ui.nihicode.com/flutter/components/paywall"><b>Paywall</b></a><br>
-<sub>A subscription screen with a living aurora header, features that spring in, plans to pick and the renewal terms stores ask for.</sub>
+<br><a href="https://ui.nihicode.com/flutter/components/day_schedule"><b>Day Schedule</b></a><br>
+<sub>A calendar day where events can be dragged to a new time and stretched, snapping to a quarter of an hour.</sub>
 </td>
 </tr>
 </table>
