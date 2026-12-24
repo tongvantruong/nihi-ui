@@ -4,7 +4,7 @@
       "label": "Flutter",
       "installRoot": "lib/components/nihi_ui",
       "peerDependencies": [],
-      "count": 156
+      "count": 157
     },
     "react-native": {
       "label": "React Native",
@@ -14,9 +14,10 @@
         "react-native-gesture-handler",
         "react-native-svg",
         "expo-clipboard",
-        "expo-haptics"
+        "expo-haptics",
+        "expo-blur"
       ],
-      "count": 156
+      "count": 157
     }
   },
   "components": [
@@ -1264,6 +1265,7 @@
       "installPath": "lib/components/nihi_ui/free/fab_toolbar.dart",
       "dependencies": [
         "nihi_theme",
+        "glass",
         "pressable"
       ]
     },
@@ -1375,6 +1377,42 @@
       "dependencies": [
         "nihi_theme",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "glass",
+      "title": "Glass",
+      "description": "Frosted glass behind any floating surface: blurs what is behind it, tints it and lights its edge. Follows the theme's glass switch, so one setting restyles every component that uses it.",
+      "category": "foundation",
+      "tags": [
+        "glass",
+        "liquid glass",
+        "frosted",
+        "blur",
+        "translucent",
+        "backdrop",
+        "material",
+        "surface"
+      ],
+      "use": [
+        "A toolbar, notification, search bar or sheet that floats over content."
+      ],
+      "avoid": [
+        "Cards and lists inside the page. Glass is for controls that float above content, and many blurs in a scrolling list are slow."
+      ],
+      "keys": [],
+      "a11y": [
+        "Text on glass changes with what is behind it, so keep the tint strong enough. With \"reduce transparency\" (high contrast) on, it shows the solid tint."
+      ],
+      "motion": [
+        "None of its own."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/glass.dart",
+      "installPath": "lib/components/nihi_ui/free/glass.dart",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {
@@ -6153,6 +6191,7 @@
       "installPath": "src/components/nihi-ui/free/fab_toolbar.tsx",
       "dependencies": [
         "nihi_theme",
+        "glass",
         "pressable"
       ]
     },
@@ -6264,6 +6303,42 @@
       "dependencies": [
         "nihi_theme",
         "spring_builder"
+      ]
+    },
+    {
+      "name": "glass",
+      "title": "Glass",
+      "description": "Frosted glass behind any floating surface: blurs what is behind it, tints it and lights its edge. Follows the theme's glass switch, so one setting restyles every component that uses it.",
+      "category": "foundation",
+      "tags": [
+        "glass",
+        "liquid glass",
+        "frosted",
+        "blur",
+        "translucent",
+        "backdrop",
+        "material",
+        "surface"
+      ],
+      "use": [
+        "A toolbar, notification, search bar or sheet that floats over content."
+      ],
+      "avoid": [
+        "Cards and lists inside the page. Glass is for controls that float above content, and many blurs in a scrolling list are slow."
+      ],
+      "keys": [],
+      "a11y": [
+        "Text on glass changes with what is behind it, so keep the tint strong enough. With \"Reduce Transparency\" on, it shows the solid tint."
+      ],
+      "motion": [
+        "None of its own."
+      ],
+      "tier": "free",
+      "framework": "react-native",
+      "file": "free/glass.tsx",
+      "installPath": "src/components/nihi-ui/free/glass.tsx",
+      "dependencies": [
+        "nihi_theme"
       ]
     },
     {

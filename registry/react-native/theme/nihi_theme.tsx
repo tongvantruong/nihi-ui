@@ -86,6 +86,16 @@ export interface NiHiTheme {
   bouncy: Spring;
   /** Whether components give haptic feedback. Turn it off for kiosks or tests. */
   haptics: boolean;
+  /**
+   * Whether floating surfaces (toolbars, notifications, search bars) are
+   * frosted glass that blurs the content behind them, instead of solid
+   * surface. Off by default. Components that support it use NiHiGlass.
+   */
+  glass: boolean;
+  /** Tint of a glass surface: surface, partly see-through. */
+  glassTint: string;
+  /** Bright hairline around a glass surface, like light catching its edge. */
+  glassEdge: string;
 }
 
 const SPRINGS = {
@@ -96,6 +106,7 @@ const SPRINGS = {
   smooth: { mass: 1, stiffness: 260, damping: 30 },
   bouncy: { mass: 1, stiffness: 380, damping: 20 },
   haptics: true,
+  glass: false,
 };
 
 /** Default tokens for light mode. */
@@ -115,6 +126,8 @@ export const nihiLight: NiHiTheme = {
   series: ['#257DE0', '#F47230', '#00B894', '#F2A600', '#EE7FAC', '#008A17'],
   fill: 'rgba(20, 23, 26, 0.07)',
   line: 'rgba(20, 23, 26, 0.12)',
+  glassTint: 'rgba(255, 255, 255, 0.62)',
+  glassEdge: 'rgba(255, 255, 255, 0.6)',
   ...SPRINGS,
 };
 
@@ -135,6 +148,8 @@ export const nihiDark: NiHiTheme = {
   series: ['#338CED', '#E76624', '#00A888', '#D28E05', '#E24D8B', '#0AAC23'],
   fill: 'rgba(242, 244, 245, 0.07)',
   line: 'rgba(242, 244, 245, 0.12)',
+  glassTint: 'rgba(28, 32, 36, 0.62)',
+  glassEdge: 'rgba(255, 255, 255, 0.2)',
   ...SPRINGS,
 };
 

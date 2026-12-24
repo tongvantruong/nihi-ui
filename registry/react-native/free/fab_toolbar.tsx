@@ -23,6 +23,7 @@ import Animated, {
 import Svg, { Path } from 'react-native-svg';
 
 import { contentOn, useNiHiTheme, type NiHiIcon } from '../theme/nihi_theme';
+import { NiHiGlass } from './glass';
 import { Pressable } from './pressable';
 
 const AddIcon: NiHiIcon = ({ color, size }) => (
@@ -123,10 +124,23 @@ export function FabToolbar({
       <Animated.View
         style={[
           styles.shell,
-          { height: size, borderRadius: size / 2, backgroundColor: fill, shadowColor: theme.shadow },
+          {
+            height: size,
+            borderRadius: size / 2,
+            backgroundColor: theme.glass ? 'transparent' : fill,
+            shadowColor: theme.shadow,
+            // A shadow shows through glass, so it is lighter there.
+            shadowOpacity: theme.glass ? 0.4 : 1,
+          },
           shell,
         ]}
       >
+        {theme.glass && (
+          <NiHiGlass
+            style={[StyleSheet.absoluteFill, { borderRadius: size / 2 }]}
+            tint={/^#[0-9a-f]{6}$/i.test(fill) ? `${fill}B8` : fill}
+          />
+        )}
         <View style={[styles.row, { width: full, height: size }]}>
           <View style={styles.gap} />
           {actions.map((action, i) => (

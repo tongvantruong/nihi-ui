@@ -16,6 +16,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../theme/nihi_theme.dart';
+import 'glass.dart';
 import 'pressable.dart';
 
 /// One action in a [FabToolbar].
@@ -168,60 +169,69 @@ class _FabToolbarState extends State<FabToolbar>
                   height: size,
                   clipBehavior: Clip.antiAlias,
                   decoration: BoxDecoration(
-                    color: fill,
+                    color: theme.glass ? null : fill,
                     borderRadius: BorderRadius.circular(size / 2),
                     boxShadow: [
                       BoxShadow(
-                        color: theme.shadow,
+                        // A shadow shows through glass, so it is lighter there.
+                        color: theme.glass
+                            ? theme.shadow.withValues(
+                                alpha: theme.shadow.a * 0.4,
+                              )
+                            : theme.shadow,
                         blurRadius: 16,
                         offset: const Offset(0, 6),
                       ),
                     ],
                   ),
-                  child: OverflowBox(
-                    alignment: AlignmentDirectional.centerEnd,
-                    minWidth: full,
-                    maxWidth: full,
-                    child: Row(
-                      children: [
-                        const SizedBox(width: 8),
-                        for (var i = 0; i < count; i++)
-                          Expanded(
-                            child: _ActionCell(
-                              action: widget.actions[i],
-                              // Each action starts a little after the one
-                              // before it, from the button outwards.
-                              t: ((t - (count - 1 - i) * 0.08) / 0.7).clamp(
-                                0.0,
-                                1.0,
-                              ),
-                              open: _open,
-                              color: on,
-                              onTap: () {
-                                _set(false);
-                                widget.actions[i].onPressed();
-                              },
-                            ),
-                          ),
-                        SizedBox.square(
-                          dimension: size,
-                          child: Pressable(
-                            onTap: () => _set(!_open),
-                            semanticLabel: _open
-                                ? widget.closeLabel
-                                : widget.openLabel,
-                            expanded: _open,
-                            radius: size / 2,
-                            scale: 0.9,
-                            child: Center(
-                              child: Transform.rotate(
-                                angle: 0.785398 * t,
-                                child: Icon(widget.icon, size: 26, color: on),
+                  child: NiHiGlass(
+                    borderRadius: BorderRadius.circular(size / 2),
+                    tint: fill.withValues(alpha: 0.72),
+                    child: OverflowBox(
+                      alignment: AlignmentDirectional.centerEnd,
+                      minWidth: full,
+                      maxWidth: full,
+                      child: Row(
+                        children: [
+                          const SizedBox(width: 8),
+                          for (var i = 0; i < count; i++)
+                            Expanded(
+                              child: _ActionCell(
+                                action: widget.actions[i],
+                                // Each action starts a little after the one
+                                // before it, from the button outwards.
+                                t: ((t - (count - 1 - i) * 0.08) / 0.7).clamp(
+                                  0.0,
+                                  1.0,
+                                ),
+                                open: _open,
+                                color: on,
+                                onTap: () {
+                                  _set(false);
+                                  widget.actions[i].onPressed();
+                                },
                               ),
                             ),
+                          SizedBox.square(
+                            dimension: size,
+                            child: Pressable(
+                              onTap: () => _set(!_open),
+                              semanticLabel: _open
+                                  ? widget.closeLabel
+                                  : widget.openLabel,
+                              expanded: _open,
+                              radius: size / 2,
+                              scale: 0.9,
+                              child: Center(
+                                child: Transform.rotate(
+                                  angle: 0.785398 * t,
+                                  child: Icon(widget.icon, size: 26, color: on),
+                                ),
+                              ),
+                            ),
                           ),
-                        ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                 );

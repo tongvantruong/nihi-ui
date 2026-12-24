@@ -51,6 +51,7 @@ class NiHiTheme extends ThemeExtension<NiHiTheme> {
     this.smooth = const SpringDescription(mass: 1, stiffness: 260, damping: 30),
     this.bouncy = const SpringDescription(mass: 1, stiffness: 380, damping: 20),
     this.haptics = true,
+    this.glass = false,
   });
 
   /// Active fills: switch tracks, slider fills, primary emphasis.
@@ -134,6 +135,19 @@ class NiHiTheme extends ThemeExtension<NiHiTheme> {
   /// Whether components trigger [HapticFeedback].
   final bool haptics;
 
+  /// Whether floating surfaces (toolbars, notifications, search bars) are
+  /// frosted glass that blurs the content behind them, instead of solid
+  /// [surface]. Off by default. Components that support it use [NiHiGlass].
+  final bool glass;
+
+  /// Tint of a glass surface: [surface], partly see-through.
+  Color get glassTint => surface.withValues(alpha: 0.62);
+
+  /// Bright hairline around a glass surface, like light catching its edge.
+  Color get glassEdge => surface.computeLuminance() > 0.5
+      ? const Color(0x99FFFFFF)
+      : const Color(0x33FFFFFF);
+
   /// Default tokens for light mode.
   static const NiHiTheme light = NiHiTheme(
     accent: Color(0xFF16181D),
@@ -211,6 +225,7 @@ class NiHiTheme extends ThemeExtension<NiHiTheme> {
     SpringDescription? smooth,
     SpringDescription? bouncy,
     bool? haptics,
+    bool? glass,
   }) {
     return NiHiTheme(
       accent: accent ?? this.accent,
@@ -234,6 +249,7 @@ class NiHiTheme extends ThemeExtension<NiHiTheme> {
       smooth: smooth ?? this.smooth,
       bouncy: bouncy ?? this.bouncy,
       haptics: haptics ?? this.haptics,
+      glass: glass ?? this.glass,
     );
   }
 
@@ -264,6 +280,7 @@ class NiHiTheme extends ThemeExtension<NiHiTheme> {
       smooth: nearest.smooth,
       bouncy: nearest.bouncy,
       haptics: nearest.haptics,
+      glass: nearest.glass,
     );
   }
 }
