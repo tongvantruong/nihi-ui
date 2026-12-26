@@ -5,7 +5,7 @@
 // tags: select, dropdown, picker, menu, combobox, form, spring
 // use: Choosing one of about three to ten options in a form.
 // avoid: There are two options, use Spring Tabs, or very many, use Autocomplete Field.
-// keys: Enter or Space = Opens the list | Arrow keys = Move between options | Escape = Closes
+// keys: Enter or Space = Opens the list | Arrow Up or Down = Move between options | Home or End = First or last option | Letters = Jump to an option by its name | Escape = Closes
 // a11y: Announced as a button with its current value.
 // motion: The field itself grows into the list and keeps the chosen option in place.
 // ---

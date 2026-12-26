@@ -5,7 +5,7 @@
 // tags: tabs, tab bar, scrollable, underline, categories, sections
 // use: More tabs than fit on the screen, such as categories.
 // avoid: There are two to four short tabs. Use Spring Tabs.
-// keys: Tab = Moves between tabs | Enter or Space = Opens the focused tab
+// keys: Arrow Left or Right = Picks the next or previous tab | Home or End = First or last tab | Tab = Moves into and out of the bar | Enter or Space = Picks the focused tab
 // motion: The leading edge of the underline arrives before the trailing edge.
 // ---
 
@@ -17,6 +17,7 @@ import 'package:flutter/rendering.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// A row of tabs that scrolls sideways.
 ///
@@ -89,35 +90,39 @@ class _ScrollTabBarState extends State<ScrollTabBar> {
             child: row,
           ),
         ),
-        child: Row(
-          children: [
-            for (final (i, tab) in widget.tabs.indexed)
-              Pressable(
-                key: _keys[i],
-                onTap: () => widget.onChanged(i),
-                semanticLabel: tab,
-                selected: i == widget.index,
-                radius: 10,
-                child: Container(
-                  constraints: const BoxConstraints(minHeight: 48),
-                  padding: const EdgeInsets.symmetric(horizontal: 14),
-                  alignment: Alignment.center,
-                  child: AnimatedDefaultTextStyle(
-                    duration: const Duration(milliseconds: 160),
-                    style: DefaultTextStyle.of(context).style.merge(
-                      TextStyle(
-                        color: i == widget.index
-                            ? theme.onSurface
-                            : theme.muted,
-                        fontSize: 16,
-                        fontWeight: FontWeight.w500,
+        child: ArrowKeyGroup(
+          axis: Axis.horizontal,
+          selectOnMove: true,
+          child: Row(
+            children: [
+              for (final (i, tab) in widget.tabs.indexed)
+                Pressable(
+                  key: _keys[i],
+                  onTap: () => widget.onChanged(i),
+                  semanticLabel: tab,
+                  selected: i == widget.index,
+                  radius: 10,
+                  child: Container(
+                    constraints: const BoxConstraints(minHeight: 48),
+                    padding: const EdgeInsets.symmetric(horizontal: 14),
+                    alignment: Alignment.center,
+                    child: AnimatedDefaultTextStyle(
+                      duration: const Duration(milliseconds: 160),
+                      style: DefaultTextStyle.of(context).style.merge(
+                        TextStyle(
+                          color: i == widget.index
+                              ? theme.onSurface
+                              : theme.muted,
+                          fontSize: 16,
+                          fontWeight: FontWeight.w500,
+                        ),
                       ),
+                      child: Text(tab),
                     ),
-                    child: Text(tab),
                   ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       ),
     );

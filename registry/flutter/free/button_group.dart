@@ -5,7 +5,7 @@
 // tags: button group, toolbar, segmented, actions, formatting, connected
 // use: Two to five actions that belong together, such as undo and redo or text alignment.
 // avoid: The buttons switch between views. Use Spring Tabs.
-// keys: Tab = Moves between the segments | Enter or Space = Presses the focused one
+// keys: Arrow Left or Right = Moves between the segments | Tab = Moves into and out of the group | Enter or Space = Presses the focused one
 // a11y: Every action needs a label, which is read even when only its icon is visible.
 // motion: The pressed segment takes 30% more room with a spring.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One segment of a [ButtonGroup].
 @immutable
@@ -67,25 +68,28 @@ class _ButtonGroupState extends State<ButtonGroup> {
   @override
   Widget build(BuildContext context) {
     final theme = NiHiTheme.of(context);
-    return Row(
-      spacing: 3,
-      children: [
-        for (final (i, item) in widget.items.indexed)
-          SpringBuilder(
-            value: _pressed == i ? 1.3 : 1,
-            spring: theme.bouncy,
-            builder: (context, flex, child) => Expanded(
-              flex: (flex.clamp(0.5, 2.0) * 1000).round(),
-              child: child!,
+    return ArrowKeyGroup(
+      axis: Axis.horizontal,
+      child: Row(
+        spacing: 3,
+        children: [
+          for (final (i, item) in widget.items.indexed)
+            SpringBuilder(
+              value: _pressed == i ? 1.3 : 1,
+              spring: theme.bouncy,
+              builder: (context, flex, child) => Expanded(
+                flex: (flex.clamp(0.5, 2.0) * 1000).round(),
+                child: child!,
+              ),
+              child: Listener(
+                onPointerDown: (_) => setState(() => _pressed = i),
+                onPointerUp: (_) => setState(() => _pressed = null),
+                onPointerCancel: (_) => setState(() => _pressed = null),
+                child: _segment(theme, i, item),
+              ),
             ),
-            child: Listener(
-              onPointerDown: (_) => setState(() => _pressed = i),
-              onPointerUp: (_) => setState(() => _pressed = null),
-              onPointerCancel: (_) => setState(() => _pressed = null),
-              child: _segment(theme, i, item),
-            ),
-          ),
-      ],
+        ],
+      ),
     );
   }
 

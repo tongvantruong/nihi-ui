@@ -5,7 +5,7 @@
 // tags: stepper, quantity, counter, number, plus, minus, cart, guests
 // use: Small whole numbers, such as items in a cart or guests at a table.
 // avoid: The range is large. Use Elastic Slider or Number Pad.
-// keys: Tab = Moves between minus and plus | Enter or Space = Steps once
+// keys: Arrow Up or Right = Adds one | Arrow Down or Left = Takes one away | Tab = Moves between minus and plus | Enter or Space = Steps once
 // a11y: The current amount is announced after each step.
 // motion: The number rolls in the direction it changes.
 // ---
@@ -13,6 +13,7 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
@@ -121,62 +122,70 @@ class _QuantityStepperState extends State<QuantityStepper> {
       );
     }
 
-    return Container(
-      padding: const EdgeInsets.all(5),
-      decoration: BoxDecoration(
-        color: theme.fill,
-        borderRadius: BorderRadius.circular(32),
-      ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          button(Icons.remove_rounded, -1, 'Fewer'),
-          Semantics(
-            liveRegion: true,
-            label: '${widget.semanticLabel}: ${widget.value}',
-            excludeSemantics: true,
-            child: ConstrainedBox(
-              constraints: const BoxConstraints(minWidth: 52),
-              child: ClipRect(
-                child: AnimatedSwitcher(
-                  duration: MediaQuery.disableAnimationsOf(context)
-                      ? Duration.zero
-                      : const Duration(milliseconds: 240),
-                  switchInCurve: Curves.easeOutCubic,
-                  switchOutCurve: Curves.easeIn,
-                  transitionBuilder: (child, animation) {
-                    final entering = child.key == ValueKey(widget.value);
-                    final from = (entering ? 0.9 : -0.9) * _direction;
-                    return FadeTransition(
-                      opacity: CurvedAnimation(
-                        parent: animation,
-                        curve: const Interval(0.2, 1),
-                      ),
-                      child: SlideTransition(
-                        position: animation.drive(
-                          Tween(begin: Offset(0, from), end: Offset.zero),
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.arrowUp): () => _step(1),
+        const SingleActivator(LogicalKeyboardKey.arrowRight): () => _step(1),
+        const SingleActivator(LogicalKeyboardKey.arrowDown): () => _step(-1),
+        const SingleActivator(LogicalKeyboardKey.arrowLeft): () => _step(-1),
+      },
+      child: Container(
+        padding: const EdgeInsets.all(5),
+        decoration: BoxDecoration(
+          color: theme.fill,
+          borderRadius: BorderRadius.circular(32),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            button(Icons.remove_rounded, -1, 'Fewer'),
+            Semantics(
+              liveRegion: true,
+              label: '${widget.semanticLabel}: ${widget.value}',
+              excludeSemantics: true,
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(minWidth: 52),
+                child: ClipRect(
+                  child: AnimatedSwitcher(
+                    duration: MediaQuery.disableAnimationsOf(context)
+                        ? Duration.zero
+                        : const Duration(milliseconds: 240),
+                    switchInCurve: Curves.easeOutCubic,
+                    switchOutCurve: Curves.easeIn,
+                    transitionBuilder: (child, animation) {
+                      final entering = child.key == ValueKey(widget.value);
+                      final from = (entering ? 0.9 : -0.9) * _direction;
+                      return FadeTransition(
+                        opacity: CurvedAnimation(
+                          parent: animation,
+                          curve: const Interval(0.2, 1),
                         ),
-                        child: child,
+                        child: SlideTransition(
+                          position: animation.drive(
+                            Tween(begin: Offset(0, from), end: Offset.zero),
+                          ),
+                          child: child,
+                        ),
+                      );
+                    },
+                    child: Text(
+                      '${widget.value}',
+                      key: ValueKey(widget.value),
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        color: theme.onSurface,
+                        fontSize: 19,
+                        fontWeight: FontWeight.w600,
+                        fontFeatures: const [FontFeature.tabularFigures()],
                       ),
-                    );
-                  },
-                  child: Text(
-                    '${widget.value}',
-                    key: ValueKey(widget.value),
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: theme.onSurface,
-                      fontSize: 19,
-                      fontWeight: FontWeight.w600,
-                      fontFeatures: const [FontFeature.tabularFigures()],
                     ),
                   ),
                 ),
               ),
             ),
-          ),
-          button(Icons.add_rounded, 1, 'More'),
-        ],
+            button(Icons.add_rounded, 1, 'More'),
+          ],
+        ),
       ),
     );
   }

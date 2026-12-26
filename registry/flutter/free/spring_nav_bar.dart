@@ -5,7 +5,7 @@
 // tags: bottom navigation, tab bar, nav bar, tabs, app shell, badge
 // use: Two to five top-level screens of an app.
 // avoid: The tabs filter one screen. Use Spring Tabs or Scroll Tab Bar.
-// keys: Tab = Moves between destinations | Enter or Space = Opens the focused one
+// keys: Arrow Left or Right = Moves between destinations | Tab = Moves into and out of the bar | Enter or Space = Goes to the focused one
 // a11y: Every destination is announced as a tab with its selected state and badge.
 // motion: The picked item widens around its label while the others give up room.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One destination of a [SpringNavBar].
 @immutable
@@ -84,19 +85,22 @@ class SpringNavBar extends StatelessWidget {
         top: false,
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-          child: Row(
-            children: [
-              for (final (i, item) in items.indexed)
-                SpringBuilder(
-                  value: i == index ? 1 : 0,
-                  spring: theme.bouncy,
-                  builder: (context, t, _) => Flexible(
-                    flex: (1000 + 900 * t.clamp(0.0, 1.2)).round(),
-                    fit: FlexFit.tight,
-                    child: _destination(context, theme, i, item, t),
+          child: ArrowKeyGroup(
+            axis: Axis.horizontal,
+            child: Row(
+              children: [
+                for (final (i, item) in items.indexed)
+                  SpringBuilder(
+                    value: i == index ? 1 : 0,
+                    spring: theme.bouncy,
+                    builder: (context, t, _) => Flexible(
+                      flex: (1000 + 900 * t.clamp(0.0, 1.2)).round(),
+                      fit: FlexFit.tight,
+                      child: _destination(context, theme, i, item, t),
+                    ),
                   ),
-                ),
-            ],
+              ],
+            ),
           ),
         ),
       ),

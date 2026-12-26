@@ -5,7 +5,7 @@
 // tags: fab, floating action button, toolbar, actions, expand, morph, speed dial
 // use: Three to five related actions on a photo, map or document that should stay out of the way until needed.
 // avoid: One action is enough. Use a plain floating button.
-// keys: Enter or Space = Opens or closes | Escape = Closes
+// keys: Enter or Space = Opens or closes | Arrow Left or Right = Moves between actions | Escape = Closes
 // a11y: The button reads "Open actions" or "Close actions" with its expanded state. Every action is a button with its label.
 // motion: The width springs out with a little overshoot while the plus turns into a cross and the actions pop in one after another. Reduced motion switches at once.
 // ---
@@ -18,6 +18,7 @@ import 'package:flutter/services.dart';
 import '../theme/nihi_theme.dart';
 import 'glass.dart';
 import 'pressable.dart';
+import '../free/arrow_key_group.dart';
 
 /// One action in a [FabToolbar].
 @immutable
@@ -191,46 +192,53 @@ class _FabToolbarState extends State<FabToolbar>
                       alignment: AlignmentDirectional.centerEnd,
                       minWidth: full,
                       maxWidth: full,
-                      child: Row(
-                        children: [
-                          const SizedBox(width: 8),
-                          for (var i = 0; i < count; i++)
-                            Expanded(
-                              child: _ActionCell(
-                                action: widget.actions[i],
-                                // Each action starts a little after the one
-                                // before it, from the button outwards.
-                                t: ((t - (count - 1 - i) * 0.08) / 0.7).clamp(
-                                  0.0,
-                                  1.0,
-                                ),
-                                open: _open,
-                                color: on,
-                                onTap: () {
-                                  _set(false);
-                                  widget.actions[i].onPressed();
-                                },
-                              ),
-                            ),
-                          SizedBox.square(
-                            dimension: size,
-                            child: Pressable(
-                              onTap: () => _set(!_open),
-                              semanticLabel: _open
-                                  ? widget.closeLabel
-                                  : widget.openLabel,
-                              expanded: _open,
-                              radius: size / 2,
-                              scale: 0.9,
-                              child: Center(
-                                child: Transform.rotate(
-                                  angle: 0.785398 * t,
-                                  child: Icon(widget.icon, size: 26, color: on),
+                      child: ArrowKeyGroup(
+                        axis: Axis.horizontal,
+                        child: Row(
+                          children: [
+                            const SizedBox(width: 8),
+                            for (var i = 0; i < count; i++)
+                              Expanded(
+                                child: _ActionCell(
+                                  action: widget.actions[i],
+                                  // Each action starts a little after the one
+                                  // before it, from the button outwards.
+                                  t: ((t - (count - 1 - i) * 0.08) / 0.7).clamp(
+                                    0.0,
+                                    1.0,
+                                  ),
+                                  open: _open,
+                                  color: on,
+                                  onTap: () {
+                                    _set(false);
+                                    widget.actions[i].onPressed();
+                                  },
                                 ),
                               ),
+                            SizedBox.square(
+                              dimension: size,
+                              child: Pressable(
+                                onTap: () => _set(!_open),
+                                semanticLabel: _open
+                                    ? widget.closeLabel
+                                    : widget.openLabel,
+                                expanded: _open,
+                                radius: size / 2,
+                                scale: 0.9,
+                                child: Center(
+                                  child: Transform.rotate(
+                                    angle: 0.785398 * t,
+                                    child: Icon(
+                                      widget.icon,
+                                      size: 26,
+                                      color: on,
+                                    ),
+                                  ),
+                                ),
+                              ),
                             ),
-                          ),
-                        ],
+                          ],
+                        ),
                       ),
                     ),
                   ),

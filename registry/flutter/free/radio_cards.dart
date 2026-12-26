@@ -5,7 +5,7 @@
 // tags: radio, cards, plan, pricing, shipping, option, subscription
 // use: Each option has a price or a short explanation, such as plans or delivery methods.
 // avoid: The options are one word each. Use Choice Chips.
-// keys: Tab = Moves between cards | Space or Enter = Picks the focused card
+// keys: Arrow Up or Down = Picks the next or previous card | Tab = Moves into and out of the group | Space or Enter = Picks the focused card
 // motion: The outline and check mark spring in on the picked card and out on the old one.
 // ---
 
@@ -14,6 +14,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One card of a [RadioCards].
 @immutable
@@ -76,60 +77,64 @@ class RadioCards<T> extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = NiHiTheme.of(context);
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      spacing: 10,
-      children: [
-        for (final card in cards)
-          Pressable(
-            onTap: () => onChanged(card.value),
-            semanticLabel: [
-              card.title,
-              ?card.trailing,
-              ?card.description,
-            ].join(', '),
-            checked: card.value == value,
-            inGroup: true,
-            haptics: true,
-            scale: 0.98,
-            child: SpringBuilder(
-              value: card.value == value ? 1 : 0,
-              spring: theme.bouncy,
-              builder: (context, t, child) {
-                final on = t.clamp(0.0, 1.0);
-                return Container(
-                  constraints: const BoxConstraints(minHeight: 64),
-                  padding: const EdgeInsets.symmetric(
-                    horizontal: 18,
-                    vertical: 14,
-                  ),
-                  decoration: BoxDecoration(
-                    color: theme.surface,
-                    borderRadius: BorderRadius.circular(theme.radiusMedium),
-                    border: Border.all(
-                      color: Color.lerp(theme.line, theme.accent, on)!,
-                      width: 1.5 + on,
+    return ArrowKeyGroup(
+      axis: Axis.vertical,
+      selectOnMove: true,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        spacing: 10,
+        children: [
+          for (final card in cards)
+            Pressable(
+              onTap: () => onChanged(card.value),
+              semanticLabel: [
+                card.title,
+                ?card.trailing,
+                ?card.description,
+              ].join(', '),
+              checked: card.value == value,
+              inGroup: true,
+              haptics: true,
+              scale: 0.98,
+              child: SpringBuilder(
+                value: card.value == value ? 1 : 0,
+                spring: theme.bouncy,
+                builder: (context, t, child) {
+                  final on = t.clamp(0.0, 1.0);
+                  return Container(
+                    constraints: const BoxConstraints(minHeight: 64),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 18,
+                      vertical: 14,
                     ),
-                  ),
-                  child: Row(
-                    spacing: 14,
-                    children: [
-                      Expanded(child: child!),
-                      Transform.scale(
-                        scale: t < 0 ? 0 : t,
-                        child: Icon(
-                          Icons.check_circle_rounded,
-                          color: theme.accent,
-                        ),
+                    decoration: BoxDecoration(
+                      color: theme.surface,
+                      borderRadius: BorderRadius.circular(theme.radiusMedium),
+                      border: Border.all(
+                        color: Color.lerp(theme.line, theme.accent, on)!,
+                        width: 1.5 + on,
                       ),
-                    ],
-                  ),
-                );
-              },
-              child: _content(theme, card),
+                    ),
+                    child: Row(
+                      spacing: 14,
+                      children: [
+                        Expanded(child: child!),
+                        Transform.scale(
+                          scale: t < 0 ? 0 : t,
+                          child: Icon(
+                            Icons.check_circle_rounded,
+                            color: theme.accent,
+                          ),
+                        ),
+                      ],
+                    ),
+                  );
+                },
+                child: _content(theme, card),
+              ),
             ),
-          ),
-      ],
+        ],
+      ),
     );
   }
 

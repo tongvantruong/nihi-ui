@@ -5,7 +5,7 @@
 // tags: date, day, week, calendar, picker, schedule, strip, booking
 // use: Picking a day close to today, such as a booking, a workout or a departure.
 // avoid: The date can be months away. A full calendar gets there faster.
-// keys: Tab = Moves between days, Enter or Space = Picks the day
+// keys: Arrow Left or Right = Picks the next or previous day | Tab = Moves into and out of the week
 // a11y: Every day reads its full weekday and date, and whether it is selected or has events.
 // motion: The pill slides between days with a bouncy spring, and the strip pages by week. Reduced motion moves both at once.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// A strip of seven days that swipes a week at a time.
 ///
@@ -205,23 +206,27 @@ class _Week extends StatelessWidget {
                   ),
                 ),
               ),
-            Row(
-              children: [
-                for (final (i, day) in days.indexed)
-                  Expanded(
-                    child: _Day(
-                      day: day,
-                      label: labels[day.weekday - 1],
-                      name: names[day.weekday - 1],
-                      selected: i == index,
-                      today: _same(day, today),
-                      dot: strip.hasEvents?.call(day) ?? false,
-                      onTap: strip.onChanged == null
-                          ? null
-                          : () => strip.onChanged!(day),
+            ArrowKeyGroup(
+              axis: Axis.horizontal,
+              selectOnMove: true,
+              child: Row(
+                children: [
+                  for (final (i, day) in days.indexed)
+                    Expanded(
+                      child: _Day(
+                        day: day,
+                        label: labels[day.weekday - 1],
+                        name: names[day.weekday - 1],
+                        selected: i == index,
+                        today: _same(day, today),
+                        dot: strip.hasEvents?.call(day) ?? false,
+                        onTap: strip.onChanged == null
+                            ? null
+                            : () => strip.onChanged!(day),
+                      ),
                     ),
-                  ),
-              ],
+                ],
+              ),
             ),
           ],
         );

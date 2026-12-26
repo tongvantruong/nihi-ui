@@ -4,7 +4,7 @@
       "label": "Flutter",
       "installRoot": "lib/components/nihi_ui",
       "peerDependencies": [],
-      "count": 163
+      "count": 164
     },
     "react-native": {
       "label": "React Native",
@@ -66,6 +66,14 @@
       ],
       "keys": [
         [
+          "Arrow Up or Down",
+          "Moves between actions"
+        ],
+        [
+          "Letters",
+          "Jump to an action by its name"
+        ],
+        [
           "Tab",
           "Moves between actions"
         ],
@@ -86,7 +94,8 @@
       "installPath": "lib/components/nihi_ui/free/action_sheet.dart",
       "dependencies": [
         "nihi_theme",
-        "pressable"
+        "pressable",
+        "arrow_key_group"
       ]
     },
     {
@@ -181,7 +190,20 @@
       "avoid": [
         "The list has fewer than about thirty rows."
       ],
-      "keys": [],
+      "keys": [
+        [
+          "Letters",
+          "Jump to that letter's section"
+        ],
+        [
+          "Tab",
+          "Reaches the A to Z strip"
+        ],
+        [
+          "Arrow Up or Down",
+          "Next or previous letter on the strip"
+        ]
+      ],
       "a11y": [
         "The strip is one adjustable control that announces the letter it jumps to."
       ],
@@ -237,6 +259,53 @@
       "dependencies": [
         "nihi_theme"
       ]
+    },
+    {
+      "name": "arrow_key_group",
+      "title": "Arrow Key Group",
+      "description": "Wrap a row, list or grid of buttons so arrow keys move between them, Home and End jump to the ends, and typing a letter jumps to the item that starts with it.",
+      "category": "foundation",
+      "tags": [
+        "keyboard",
+        "focus",
+        "arrow keys",
+        "roving focus",
+        "type ahead",
+        "accessibility",
+        "menu",
+        "list"
+      ],
+      "use": [
+        "Inside menus, option groups, tab bars, lists and grids made of focusable items."
+      ],
+      "avoid": [
+        "The items are text fields. Arrow keys belong to the cursor there."
+      ],
+      "keys": [
+        [
+          "Arrow keys",
+          "Move to the next item in that direction"
+        ],
+        [
+          "Home or End",
+          "First or last item"
+        ],
+        [
+          "Letters",
+          "Jump to the next item starting with them"
+        ]
+      ],
+      "a11y": [
+        "Only one item of the group is in the Tab order, the focused one, so Tab leaves the group in one step. Right and left swap in right-to-left languages."
+      ],
+      "motion": [
+        "None. Focus moves at once, and a list scrolls to show the focused item."
+      ],
+      "tier": "free",
+      "framework": "flutter",
+      "file": "free/arrow_key_group.dart",
+      "installPath": "lib/components/nihi_ui/free/arrow_key_group.dart",
+      "dependencies": []
     },
     {
       "name": "async_button",
@@ -508,8 +577,12 @@
       ],
       "keys": [
         [
-          "Tab",
+          "Arrow Left or Right",
           "Moves between the segments"
+        ],
+        [
+          "Tab",
+          "Moves into and out of the group"
         ],
         [
           "Enter or Space",
@@ -529,7 +602,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -591,8 +665,12 @@
       ],
       "keys": [
         [
+          "Arrow Left or Right",
+          "Moves between chips, and picks it when only one can be on"
+        ],
+        [
           "Tab",
-          "Moves between chips"
+          "Moves into and out of the chips"
         ],
         [
           "Space or Enter",
@@ -610,7 +688,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -670,8 +749,16 @@
       ],
       "keys": [
         [
+          "Arrow keys",
+          "Pick the color in that direction"
+        ],
+        [
+          "Home or End",
+          "First or last color"
+        ],
+        [
           "Tab",
-          "Moves between colors"
+          "Moves into and out of the colors"
         ],
         [
           "Space or Enter",
@@ -691,7 +778,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -993,12 +1081,12 @@
       ],
       "keys": [
         [
-          "Tab",
-          "Moves through the legend"
+          "Arrow Up or Down",
+          "Moves between slices in the legend"
         ],
         [
           "Enter or Space",
-          "Highlights that part"
+          "Highlights the focused slice"
         ]
       ],
       "a11y": [
@@ -1014,7 +1102,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -1249,6 +1338,10 @@
           "Opens or closes"
         ],
         [
+          "Arrow Left or Right",
+          "Moves between actions"
+        ],
+        [
           "Escape",
           "Closes"
         ]
@@ -1266,7 +1359,8 @@
       "dependencies": [
         "nihi_theme",
         "glass",
-        "pressable"
+        "pressable",
+        "arrow_key_group"
       ]
     },
     {
@@ -1555,8 +1649,16 @@
       ],
       "keys": [
         [
+          "Arrow keys",
+          "Move between icons"
+        ],
+        [
+          "Letters",
+          "Jump to an icon by its name"
+        ],
+        [
           "Tab",
-          "Moves between icons"
+          "Moves into and out of the icons"
         ],
         [
           "Enter or Space",
@@ -1576,7 +1678,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -1971,8 +2074,12 @@
       ],
       "keys": [
         [
+          "Arrow Left or Right",
+          "Picks the next or previous face"
+        ],
+        [
           "Tab",
-          "Moves between faces"
+          "Moves into and out of the faces"
         ],
         [
           "Space or Enter",
@@ -1992,7 +2099,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -2060,8 +2168,16 @@
           "Opens the list"
         ],
         [
-          "Arrow keys",
+          "Arrow Up or Down",
           "Move between options"
+        ],
+        [
+          "Home or End",
+          "First or last option"
+        ],
+        [
+          "Letters",
+          "Jump to an option by its name"
         ],
         [
           "Escape",
@@ -2145,6 +2261,10 @@
         "You want to point at things on a real screen. Use Coach Marks."
       ],
       "keys": [
+        [
+          "Arrow Right or Left",
+          "Next or previous page"
+        ],
         [
           "Tab",
           "Reaches Skip and Next"
@@ -2312,8 +2432,16 @@
       ],
       "keys": [
         [
-          "Tab or Shift Tab",
+          "Arrow Up or Down",
           "Moves between actions"
+        ],
+        [
+          "Home or End",
+          "First or last action"
+        ],
+        [
+          "Letters",
+          "Jump to an action by its name"
         ],
         [
           "Enter or Space",
@@ -2337,7 +2465,8 @@
       "dependencies": [
         "nihi_theme",
         "anchored_popup",
-        "pressable"
+        "pressable",
+        "arrow_key_group"
       ]
     },
     {
@@ -2585,6 +2714,14 @@
       ],
       "keys": [
         [
+          "Arrow Up or Right",
+          "Adds one"
+        ],
+        [
+          "Arrow Down or Left",
+          "Takes one away"
+        ],
+        [
           "Tab",
           "Moves between minus and plus"
         ],
@@ -2633,12 +2770,20 @@
       ],
       "keys": [
         [
+          "Arrow keys",
+          "Move between questions"
+        ],
+        [
+          "Home or End",
+          "First or last question"
+        ],
+        [
           "Tab",
-          "Moves between cells"
+          "Moves into and out of the grid"
         ],
         [
           "Enter or Space",
-          "Opens that question"
+          "Opens the focused question"
         ]
       ],
       "a11y": [
@@ -2654,7 +2799,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -2679,8 +2825,12 @@
       ],
       "keys": [
         [
+          "Arrow Up or Down",
+          "Picks the next or previous card"
+        ],
+        [
           "Tab",
-          "Moves between cards"
+          "Moves into and out of the group"
         ],
         [
           "Space or Enter",
@@ -2698,7 +2848,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -2813,6 +2964,14 @@
       ],
       "keys": [
         [
+          "Arrow Left or Right",
+          "Moves between reactions"
+        ],
+        [
+          "Enter or Space",
+          "Picks the focused one"
+        ],
+        [
           "Escape",
           "Closes the bar"
         ]
@@ -2830,7 +2989,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -2975,12 +3135,20 @@
       ],
       "keys": [
         [
+          "Arrow Left or Right",
+          "Picks the next or previous tab"
+        ],
+        [
+          "Home or End",
+          "First or last tab"
+        ],
+        [
           "Tab",
-          "Moves between tabs"
+          "Moves into and out of the bar"
         ],
         [
           "Enter or Space",
-          "Opens the focused tab"
+          "Picks the focused tab"
         ]
       ],
       "a11y": [],
@@ -2994,7 +3162,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -3063,12 +3232,16 @@
       ],
       "keys": [
         [
-          "Tab",
+          "Arrow Up or Down",
           "Moves between rows"
         ],
         [
+          "Tab",
+          "Moves into and out of the group"
+        ],
+        [
           "Enter or Space",
-          "Opens the row or flips its switch"
+          "Activates the focused row"
         ]
       ],
       "a11y": [
@@ -3084,7 +3257,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "tactile_switch"
+        "tactile_switch",
+        "arrow_key_group"
       ]
     },
     {
@@ -3286,12 +3460,12 @@
       ],
       "keys": [
         [
-          "Tab",
-          "Moves between headers"
+          "Arrow Left or Right",
+          "Moves between column headers"
         ],
         [
           "Enter or Space",
-          "Sorts by the focused one, then reverses it"
+          "Sorts by the focused column"
         ]
       ],
       "a11y": [
@@ -3307,7 +3481,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -3402,7 +3577,7 @@
       ],
       "keys": [
         [
-          "Tab",
+          "Arrow Left or Right",
           "Moves between the action and the chevron"
         ],
         [
@@ -3426,7 +3601,8 @@
         "nihi_theme",
         "popover_menu",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -3493,12 +3669,16 @@
       ],
       "keys": [
         [
-          "Tab",
+          "Arrow Up or Down",
           "Moves between headers"
         ],
         [
+          "Home or End",
+          "First or last header"
+        ],
+        [
           "Enter or Space",
-          "Opens or closes"
+          "Opens or closes the focused one"
         ]
       ],
       "a11y": [
@@ -3512,7 +3692,8 @@
       "file": "free/spring_accordion.dart",
       "installPath": "lib/components/nihi_ui/free/spring_accordion.dart",
       "dependencies": [
-        "nihi_theme"
+        "nihi_theme",
+        "arrow_key_group"
       ]
     },
     {
@@ -3858,12 +4039,16 @@
       ],
       "keys": [
         [
-          "Tab",
+          "Arrow Left or Right",
           "Moves between destinations"
         ],
         [
+          "Tab",
+          "Moves into and out of the bar"
+        ],
+        [
           "Enter or Space",
-          "Opens the focused one"
+          "Goes to the focused one"
         ]
       ],
       "a11y": [
@@ -3879,7 +4064,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -3904,8 +4090,12 @@
       ],
       "keys": [
         [
+          "Arrow Up or Down",
+          "Picks the next or previous option"
+        ],
+        [
           "Tab",
-          "Moves between options"
+          "Moves into and out of the group"
         ],
         [
           "Space or Enter",
@@ -3923,7 +4113,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -4191,12 +4382,16 @@
       ],
       "keys": [
         [
+          "Arrow Left or Right",
+          "Moves between steps"
+        ],
+        [
           "Tab",
-          "Moves between finished steps"
+          "Moves into and out of the steps"
         ],
         [
           "Enter or Space",
-          "Goes back to one"
+          "Goes back to a done step"
         ]
       ],
       "a11y": [
@@ -4212,7 +4407,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {
@@ -4773,8 +4969,24 @@
       ],
       "keys": [
         [
-          "Tab",
+          "Arrow Up or Down",
           "Moves between rows"
+        ],
+        [
+          "Arrow Right",
+          "Opens a folder"
+        ],
+        [
+          "Arrow Left",
+          "Closes a folder, or goes to its parent"
+        ],
+        [
+          "Home or End",
+          "First or last row"
+        ],
+        [
+          "Letters",
+          "Jump to a row by its name"
         ],
         [
           "Enter or Space",
@@ -4793,6 +5005,7 @@
       "installPath": "lib/components/nihi_ui/free/tree_view.dart",
       "dependencies": [
         "nihi_theme",
+        "arrow_key_group",
         "pressable",
         "spring_builder"
       ]
@@ -4855,8 +5068,12 @@
       ],
       "keys": [
         [
+          "Arrow Left or Right",
+          "Picks the next or previous day"
+        ],
+        [
           "Tab",
-          "Moves between days, Enter or Space"
+          "Moves into and out of the week"
         ]
       ],
       "a11y": [
@@ -4872,7 +5089,8 @@
       "dependencies": [
         "nihi_theme",
         "pressable",
-        "spring_builder"
+        "spring_builder",
+        "arrow_key_group"
       ]
     },
     {

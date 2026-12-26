@@ -5,7 +5,7 @@
 // tags: accordion, expansion, collapse, faq, details, disclosure, spring
 // use: Questions and answers, or details that most people skip.
 // avoid: Everyone needs the content. Show it.
-// keys: Tab = Moves between headers | Enter or Space = Opens or closes
+// keys: Arrow Up or Down = Moves between headers | Home or End = First or last header | Enter or Space = Opens or closes the focused one
 // a11y: Headers announce whether they are expanded.
 // motion: Sections push the ones below along with one shared spring.
 // ---
@@ -15,6 +15,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 
 import '../theme/nihi_theme.dart';
+import '../free/arrow_key_group.dart';
 
 /// One section of a [SpringAccordion].
 @immutable
@@ -75,18 +76,22 @@ class _SpringAccordionState extends State<SpringAccordion> {
   @override
   Widget build(BuildContext context) {
     final line = NiHiTheme.of(context).track.withValues(alpha: 0.3);
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        for (final (i, item) in widget.items.indexed) ...[
-          if (i > 0) Container(height: 1, color: line),
-          _Section(
-            item: item,
-            open: _open.contains(i),
-            onToggle: () => _toggle(i),
-          ),
+    return ArrowKeyGroup(
+      axis: Axis.vertical,
+      loop: false,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final (i, item) in widget.items.indexed) ...[
+            if (i > 0) Container(height: 1, color: line),
+            _Section(
+              item: item,
+              open: _open.contains(i),
+              onToggle: () => _toggle(i),
+            ),
+          ],
         ],
-      ],
+      ),
     );
   }
 }

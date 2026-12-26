@@ -5,7 +5,7 @@
 // tags: mood, emoji, feedback, survey, satisfaction, faces, nps
 // use: Asking how something felt, such as after support or a workout.
 // avoid: You need an exact score. Use Star Rating.
-// keys: Tab = Moves between faces | Space or Enter = Picks the focused face
+// keys: Arrow Left or Right = Picks the next or previous face | Tab = Moves into and out of the faces | Space or Enter = Picks the focused face
 // a11y: Each face has a word, and the picked word is also shown under the row.
 // motion: The picked face grows while its neighbors make room.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// A row of faces to pick a mood from.
 ///
@@ -49,35 +50,39 @@ class MoodPicker extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       spacing: 14,
       children: [
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            for (final (i, label) in labels.indexed)
-              Flexible(
-                child: Pressable(
-                  onTap: () => onChanged(i),
-                  semanticLabel: label,
-                  checked: i == value,
-                  inGroup: true,
-                  radius: 32,
-                  haptics: true,
-                  child: SpringBuilder(
-                    value: i == value ? 1 : 0,
-                    spring: theme.bouncy,
-                    builder: (context, t, _) => CustomPaint(
-                      size: const Size(64, 72),
-                      painter: _FacePainter(
-                        t: t,
-                        smile: labels.length < 2
-                            ? 1
-                            : i / (labels.length - 1) * 2 - 1,
-                        theme: theme,
+        ArrowKeyGroup(
+          axis: Axis.horizontal,
+          selectOnMove: true,
+          child: Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              for (final (i, label) in labels.indexed)
+                Flexible(
+                  child: Pressable(
+                    onTap: () => onChanged(i),
+                    semanticLabel: label,
+                    checked: i == value,
+                    inGroup: true,
+                    radius: 32,
+                    haptics: true,
+                    child: SpringBuilder(
+                      value: i == value ? 1 : 0,
+                      spring: theme.bouncy,
+                      builder: (context, t, _) => CustomPaint(
+                        size: const Size(64, 72),
+                        painter: _FacePainter(
+                          t: t,
+                          smile: labels.length < 2
+                              ? 1
+                              : i / (labels.length - 1) * 2 - 1,
+                          theme: theme,
+                        ),
                       ),
                     ),
                   ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
         ExcludeSemantics(
           child: Text(

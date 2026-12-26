@@ -5,7 +5,7 @@
 // tags: menu, dropdown, popover, overflow, more, options, actions
 // use: Extra actions behind a "more" button.
 // avoid: People pick a value for a form. Use Morph Select. | There are only one or two actions. Show them as buttons.
-// keys: Tab or Shift Tab = Moves between actions | Enter or Space = Runs the focused action | Escape = Closes the menu
+// keys: Arrow Up or Down = Moves between actions | Home or End = First or last action | Letters = Jump to an action by its name | Enter or Space = Runs the focused action | Escape = Closes the menu
 // a11y: The menu is announced as a new route, and focus returns to the button when it closes.
 // motion: Grows out of the corner next to the button.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'anchored_popup.dart';
 import 'pressable.dart';
+import '../free/arrow_key_group.dart';
 
 /// One row of a [showPopoverMenu].
 @immutable
@@ -77,14 +78,18 @@ Future<void> showPopoverMenu({
     width: width,
     builder: (context) => Padding(
       padding: const EdgeInsets.all(6),
-      child: Column(
-        children: [
-          for (final action in actions) ...[
-            if (action.dividerBefore)
-              Divider(height: 13, color: NiHiTheme.of(context).line),
-            _Row(action),
+      child: ArrowKeyGroup(
+        axis: Axis.vertical,
+        autofocus: true,
+        child: Column(
+          children: [
+            for (final action in actions) ...[
+              if (action.dividerBefore)
+                Divider(height: 13, color: NiHiTheme.of(context).line),
+              _Row(action),
+            ],
           ],
-        ],
+        ),
       ),
     ),
   );

@@ -5,7 +5,7 @@
 // tags: stepper, steps, progress, checkout, wizard, onboarding, order status
 // use: A checkout or sign-up with three to five named steps.
 // avoid: The amount of work left can't be counted in steps. Use Progress Bar.
-// keys: Tab = Moves between finished steps | Enter or Space = Goes back to one
+// keys: Arrow Left or Right = Moves between steps | Tab = Moves into and out of the steps | Enter or Space = Goes back to a done step
 // a11y: Each step is read with its state, such as "Payment, current step".
 // motion: The line fills first, then the next circle.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// Shows how far along a series of steps is.
 ///
@@ -48,12 +49,15 @@ class StepIndicator extends StatelessWidget {
     final theme = NiHiTheme.of(context);
     return SpringBuilder(
       value: current.toDouble(),
-      builder: (context, at, _) => Row(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          for (final (i, step) in steps.indexed)
-            Expanded(child: _step(theme, i, step, at)),
-        ],
+      builder: (context, at, _) => ArrowKeyGroup(
+        axis: Axis.horizontal,
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (final (i, step) in steps.indexed)
+              Expanded(child: _step(theme, i, step, at)),
+          ],
+        ),
       ),
     );
   }

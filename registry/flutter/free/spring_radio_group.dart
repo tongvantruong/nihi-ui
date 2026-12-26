@@ -5,7 +5,7 @@
 // tags: radio, radio button, single choice, options, form, settings
 // use: Two to six options that people should see before choosing.
 // avoid: There are more than six options. Use Morph Select. | Each option needs a price or picture. Use Radio Cards.
-// keys: Tab = Moves between options | Space or Enter = Picks the focused option
+// keys: Arrow Up or Down = Picks the next or previous option | Tab = Moves into and out of the group | Space or Enter = Picks the focused option
 // motion: The dot leaves in the direction of the new choice and arrives from the old one.
 // ---
 
@@ -14,6 +14,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One option of a [SpringRadioGroup].
 @immutable
@@ -69,63 +70,73 @@ class SpringRadioGroup<T> extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = NiHiTheme.of(context);
     final picked = options.indexWhere((option) => option.value == value);
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        for (final (i, option) in options.indexed)
-          Pressable(
-            onTap: onChanged == null ? null : () => onChanged!(option.value),
-            semanticLabel: option.description == null
-                ? option.label
-                : '${option.label}, ${option.description}',
-            checked: i == picked,
-            inGroup: true,
-            radius: theme.radiusSmall,
-            scale: 0.98,
-            haptics: true,
-            child: Container(
-              constraints: const BoxConstraints(minHeight: 48),
-              padding: const EdgeInsets.symmetric(vertical: 11, horizontal: 4),
-              child: Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                spacing: 14,
-                children: [
-                  SpringBuilder(
-                    // -1 above the ring, 0 inside it, 1 below it.
-                    value: (picked - i).clamp(-1, 1).toDouble(),
-                    spring: theme.smooth,
-                    builder: (context, at, _) => CustomPaint(
-                      size: const Size.square(26),
-                      painter: _RingPainter(at, picked >= 0, theme),
+    return ArrowKeyGroup(
+      axis: Axis.vertical,
+      selectOnMove: onChanged != null,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final (i, option) in options.indexed)
+            Pressable(
+              onTap: onChanged == null ? null : () => onChanged!(option.value),
+              semanticLabel: option.description == null
+                  ? option.label
+                  : '${option.label}, ${option.description}',
+              checked: i == picked,
+              inGroup: true,
+              radius: theme.radiusSmall,
+              scale: 0.98,
+              haptics: true,
+              child: Container(
+                constraints: const BoxConstraints(minHeight: 48),
+                padding: const EdgeInsets.symmetric(
+                  vertical: 11,
+                  horizontal: 4,
+                ),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  spacing: 14,
+                  children: [
+                    SpringBuilder(
+                      // -1 above the ring, 0 inside it, 1 below it.
+                      value: (picked - i).clamp(-1, 1).toDouble(),
+                      spring: theme.smooth,
+                      builder: (context, at, _) => CustomPaint(
+                        size: const Size.square(26),
+                        painter: _RingPainter(at, picked >= 0, theme),
+                      ),
                     ),
-                  ),
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      spacing: 2,
-                      children: [
-                        Text(
-                          option.label,
-                          style: TextStyle(
-                            color: theme.onSurface,
-                            fontSize: 16,
-                            height: 1.5,
-                          ),
-                        ),
-                        if (option.description != null)
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        spacing: 2,
+                        children: [
                           Text(
-                            option.description!,
-                            style: TextStyle(color: theme.muted, fontSize: 14),
+                            option.label,
+                            style: TextStyle(
+                              color: theme.onSurface,
+                              fontSize: 16,
+                              height: 1.5,
+                            ),
                           ),
-                      ],
+                          if (option.description != null)
+                            Text(
+                              option.description!,
+                              style: TextStyle(
+                                color: theme.muted,
+                                fontSize: 14,
+                              ),
+                            ),
+                        ],
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
-          ),
-      ],
+        ],
+      ),
     );
   }
 }

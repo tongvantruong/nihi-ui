@@ -11,7 +11,7 @@
 <p align="center">
   <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-16181d?style=flat-square"></a>
   <a href="https://ui.nihicode.com/docs/installation"><img alt="MCP server" src="https://img.shields.io/badge/MCP-ui.nihicode.com%2Fmcp-16181d?style=flat-square"></a>
-  <img alt="120 free widgets" src="https://img.shields.io/badge/free%20widgets-120-e8593b?style=flat-square">
+  <img alt="121 free widgets" src="https://img.shields.io/badge/free%20widgets-121-e8593b?style=flat-square">
   <img alt="42 more on the site" src="https://img.shields.io/badge/more%20on%20the%20site-42-c2371a?style=flat-square">
   <img alt="Flutter 3" src="https://img.shields.io/badge/Flutter-3-02569b?style=flat-square">
   <img alt="React Native" src="https://img.shields.io/badge/React%20Native-Expo-087ea4?style=flat-square">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  Last updated December 24, 2026 · 120 free widgets · 42 more free on the site
+  Last updated December 26, 2026 · 121 free widgets · 42 more free on the site
 </p>
 
 NiHi UI is a library of UI components for mobile apps with spring motion built
@@ -42,7 +42,7 @@ This repository holds the free source for both frameworks:
 [ui.nihicode.com](https://ui.nihicode.com/flutter/components/) has a Flutter / React Native switch
 with its code.
 
-- **120 free widgets**, from buttons and form fields to charts, sheets and media
+- **121 free widgets**, from buttons and form fields to charts, sheets and media
 - **One theme.** Every widget reads the same `NiHiTheme` for color, radius, springs and haptics, in light and dark
 - **Motion with a reason.** Springs you can interrupt mid-flight, and a reduced motion path for every animation
 - **Accessible.** Semantics, keyboard support and text scaling throughout
@@ -192,12 +192,13 @@ See [Theming](https://ui.nihicode.com/docs/theming).
 ## Widgets
 
 <details>
-<summary><b>Foundation</b> · 5</summary>
+<summary><b>Foundation</b> · 6</summary>
 
 | Widget | What it does |
 | --- | --- |
 | [NiHi UI Theme](https://ui.nihicode.com/flutter/components/nihi_theme) | ThemeExtension holding the colors, radii, spring physics and haptics setting shared by every NiHi UI component. |
 | [Anchored Popup](https://ui.nihicode.com/flutter/components/anchored_popup) | Opens any content next to the element that was tapped, flips to stay on screen and grows out of its anchor. |
+| [Arrow Key Group](https://ui.nihicode.com/flutter/components/arrow_key_group) | Wrap a row, list or grid of buttons so arrow keys move between them, Home and End jump to the ends, and typing a letter jumps to the item that starts with it. |
 | [Glass](https://ui.nihicode.com/flutter/components/glass) | Frosted glass behind any floating surface: blurs what is behind it, tints it and lights its edge. Follows the theme's glass switch, so one setting restyles every component that uses it. |
 | [Pressable](https://ui.nihicode.com/flutter/components/pressable) | Makes anything tappable with a spring press, a focus ring, keyboard activation, haptics and correct button semantics. |
 | [Spring Builder](https://ui.nihicode.com/flutter/components/spring_builder) | Rebuilds its child with a value that springs to every new target, keeping its speed when the target changes halfway. |

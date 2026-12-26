@@ -5,7 +5,7 @@
 // tags: action sheet, bottom sheet, share, options, menu, cupertino
 // use: Choices about one thing, reachable with a thumb, such as photo options.
 // avoid: The content scrolls or has several heights. Use Spring Bottom Sheet.
-// keys: Tab = Moves between actions | Escape = Cancels
+// keys: Arrow Up or Down = Moves between actions | Letters = Jump to an action by its name | Tab = Moves between actions | Escape = Cancels
 // a11y: Announced as a new route, and focus stays inside until it closes.
 // motion: Springs up from below and can be flicked away.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/physics.dart';
 
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
+import '../free/arrow_key_group.dart';
 
 /// One row of a [showActionSheet].
 @immutable
@@ -198,60 +199,64 @@ class _SheetRoute<T> extends PopupRoute<T> {
                     padding: const EdgeInsets.all(10),
                     child: Material(
                       type: MaterialType.transparency,
-                      child: Column(
-                        mainAxisSize: MainAxisSize.min,
-                        spacing: 8,
-                        children: [
-                          Flexible(
-                            child: DecoratedBox(
-                              decoration: card(),
-                              child: SingleChildScrollView(
-                                child: Column(
-                                  children: [
-                                    Padding(
-                                      padding: const EdgeInsets.fromLTRB(
-                                        20,
-                                        16,
-                                        20,
-                                        12,
-                                      ),
-                                      child: Text(
-                                        [title, ?message].join('\n'),
-                                        textAlign: TextAlign.center,
-                                        style: TextStyle(
-                                          color: theme.muted,
-                                          fontSize: 14,
-                                          height: 1.45,
+                      child: ArrowKeyGroup(
+                        axis: Axis.vertical,
+                        autofocus: true,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          spacing: 8,
+                          children: [
+                            Flexible(
+                              child: DecoratedBox(
+                                decoration: card(),
+                                child: SingleChildScrollView(
+                                  child: Column(
+                                    children: [
+                                      Padding(
+                                        padding: const EdgeInsets.fromLTRB(
+                                          20,
+                                          16,
+                                          20,
+                                          12,
+                                        ),
+                                        child: Text(
+                                          [title, ?message].join('\n'),
+                                          textAlign: TextAlign.center,
+                                          style: TextStyle(
+                                            color: theme.muted,
+                                            fontSize: 14,
+                                            height: 1.45,
+                                          ),
                                         ),
                                       ),
-                                    ),
-                                    for (final action in actions) ...[
-                                      Divider(height: 1, color: theme.line),
-                                      row(
-                                        action.label,
-                                        () => Navigator.pop(
-                                          context,
-                                          action.value,
+                                      for (final action in actions) ...[
+                                        Divider(height: 1, color: theme.line),
+                                        row(
+                                          action.label,
+                                          () => Navigator.pop(
+                                            context,
+                                            action.value,
+                                          ),
+                                          icon: action.icon,
+                                          ink: action.destructive
+                                              ? theme.danger
+                                              : null,
                                         ),
-                                        icon: action.icon,
-                                        ink: action.destructive
-                                            ? theme.danger
-                                            : null,
-                                      ),
+                                      ],
                                     ],
-                                  ],
+                                  ),
                                 ),
                               ),
                             ),
-                          ),
-                          DecoratedBox(
-                            decoration: card(),
-                            child: row(
-                              cancelLabel,
-                              () => Navigator.pop(context),
+                            DecoratedBox(
+                              decoration: card(),
+                              child: row(
+                                cancelLabel,
+                                () => Navigator.pop(context),
+                              ),
                             ),
-                          ),
-                        ],
+                          ],
+                        ),
                       ),
                     ),
                   ),

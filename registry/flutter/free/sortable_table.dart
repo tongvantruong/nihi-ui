@@ -5,7 +5,7 @@
 // tags: table, data table, sort, columns, grid, leaderboard, prices
 // use: Comparing a few numbers across up to about fifty rows.
 // avoid: There are thousands of rows, or more than four columns on a phone.
-// keys: Tab = Moves between headers | Enter or Space = Sorts by the focused one, then reverses it
+// keys: Arrow Left or Right = Moves between column headers | Enter or Space = Sorts by the focused column
 // a11y: Headers announce the sort direction, and each cell is read with its column name.
 // motion: Every row springs to its new position, so the eye can follow it.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One column of a [SortableTable].
 @immutable
@@ -115,11 +116,14 @@ class _SortableTableState<T extends Object> extends State<SortableTable<T>> {
     return Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Row(
-          children: [
-            for (final (i, column) in widget.columns.indexed)
-              Expanded(flex: column.flex, child: _header(theme, i, column)),
-          ],
+        ArrowKeyGroup(
+          axis: Axis.horizontal,
+          child: Row(
+            children: [
+              for (final (i, column) in widget.columns.indexed)
+                Expanded(flex: column.flex, child: _header(theme, i, column)),
+            ],
+          ),
         ),
         Divider(height: 1, color: theme.line),
         SizedBox(

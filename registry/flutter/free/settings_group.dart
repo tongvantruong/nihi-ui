@@ -5,7 +5,7 @@
 // tags: settings, list, preferences, list tile, group, menu, profile
 // use: Settings, profile and detail screens.
 // avoid: The rows are messages or products with their own layout.
-// keys: Tab = Moves between rows | Enter or Space = Opens the row or flips its switch
+// keys: Arrow Up or Down = Moves between rows | Tab = Moves into and out of the group | Enter or Space = Activates the focused row
 // a11y: A row and its value are read as one sentence.
 // motion: Rows sink slightly while pressed. Switches use Tactile Switch.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'tactile_switch.dart';
+import '../free/arrow_key_group.dart';
 
 /// One row of a [SettingsGroup].
 @immutable
@@ -113,18 +114,22 @@ class SettingsGroup extends StatelessWidget {
             color: theme.fill,
             borderRadius: BorderRadius.circular(theme.radiusMedium),
           ),
-          child: Column(
-            children: [
-              for (final (i, row) in rows.indexed) ...[
-                if (i > 0)
-                  Divider(
-                    height: 1,
-                    indent: row.icon == null ? 16 : 54,
-                    color: theme.line,
-                  ),
-                _row(theme, row),
+          child: ArrowKeyGroup(
+            axis: Axis.vertical,
+            typeAhead: false,
+            child: Column(
+              children: [
+                for (final (i, row) in rows.indexed) ...[
+                  if (i > 0)
+                    Divider(
+                      height: 1,
+                      indent: row.icon == null ? 16 : 54,
+                      color: theme.line,
+                    ),
+                  _row(theme, row),
+                ],
               ],
-            ],
+            ),
           ),
         ),
         if (footer != null) note(footer!),

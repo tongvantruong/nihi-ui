@@ -5,11 +5,12 @@
 // tags: onboarding, welcome, intro, walkthrough, pager, parallax
 // use: Up to four pages that explain an app the first time it opens.
 // avoid: You want to point at things on a real screen. Use Coach Marks.
-// keys: Tab = Reaches Skip and Next | Enter or Space = Presses the focused button
+// keys: Arrow Right or Left = Next or previous page | Tab = Reaches Skip and Next | Enter or Space = Presses the focused button
 // motion: Artwork moves faster than the text while swiping, which adds depth.
 // ---
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../theme/nihi_theme.dart';
 import 'page_dots.dart';
@@ -103,46 +104,72 @@ class _OnboardingPagerState extends State<OnboardingPager> {
     }
   }
 
+  /// Turns the page from the keyboard, without finishing on the last one.
+  void _turn(int by) {
+    final next = (_index + by).clamp(0, widget.pages.length - 1);
+    if (next == _index) return;
+    if (MediaQuery.disableAnimationsOf(context)) {
+      _pages.jumpToPage(next);
+    } else {
+      _pages.animateToPage(
+        next,
+        duration: const Duration(milliseconds: 460),
+        curve: Curves.easeOutCubic,
+      );
+    }
+  }
+
   @override
-  Widget build(BuildContext context) => Column(
-    children: [
-      Expanded(
-        child: PageView.builder(
-          controller: _pages,
-          itemCount: widget.pages.length,
-          onPageChanged: (index) => setState(() => _index = index),
-          itemBuilder: _page,
-        ),
-      ),
-      PageDots(controller: _pages, count: widget.pages.length),
-      Padding(
-        padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
-        child: Row(
-          spacing: 8,
-          children: [
-            Expanded(
-              child: Visibility.maintain(
-                visible: !_last,
-                child: SpringButton(
-                  label: widget.skipLabel,
-                  style: SpringButtonStyle.ghost,
-                  onPressed: _last ? null : widget.onDone,
+  Widget build(BuildContext context) {
+    final rtl = Directionality.of(context) == TextDirection.rtl;
+    return CallbackShortcuts(
+      bindings: {
+        const SingleActivator(LogicalKeyboardKey.arrowRight): () =>
+            _turn(rtl ? -1 : 1),
+        const SingleActivator(LogicalKeyboardKey.arrowLeft): () =>
+            _turn(rtl ? 1 : -1),
+      },
+      child: Column(
+        children: [
+          Expanded(
+            child: PageView.builder(
+              controller: _pages,
+              itemCount: widget.pages.length,
+              onPageChanged: (index) => setState(() => _index = index),
+              itemBuilder: _page,
+            ),
+          ),
+          PageDots(controller: _pages, count: widget.pages.length),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(20, 12, 20, 16),
+            child: Row(
+              spacing: 8,
+              children: [
+                Expanded(
+                  child: Visibility.maintain(
+                    visible: !_last,
+                    child: SpringButton(
+                      label: widget.skipLabel,
+                      style: SpringButtonStyle.ghost,
+                      onPressed: _last ? null : widget.onDone,
+                    ),
+                  ),
                 ),
-              ),
+                Expanded(
+                  flex: 2,
+                  child: SpringButton(
+                    label: _last ? widget.doneLabel : widget.nextLabel,
+                    expand: true,
+                    onPressed: _next,
+                  ),
+                ),
+              ],
             ),
-            Expanded(
-              flex: 2,
-              child: SpringButton(
-                label: _last ? widget.doneLabel : widget.nextLabel,
-                expand: true,
-                onPressed: _next,
-              ),
-            ),
-          ],
-        ),
+          ),
+        ],
       ),
-    ],
-  );
+    );
+  }
 
   Widget _page(BuildContext context, int i) {
     final theme = NiHiTheme.of(context);

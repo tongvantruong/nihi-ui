@@ -5,7 +5,7 @@
 // tags: icon, picker, category, grid, emoji, symbol, choose, select, expense, label
 // use: Picking an icon for a category, an account, a list or a habit.
 // avoid: The icons mean nothing without words and there are only a few choices. Use Choice Chips with labels.
-// keys: Tab = Moves between icons | Enter or Space = Chooses the focused icon
+// keys: Arrow keys = Move between icons | Letters = Jump to an icon by its name | Tab = Moves into and out of the icons | Enter or Space = Chooses the focused icon
 // a11y: Each icon is a selectable button read by its label, and the chosen one is selected.
 // motion: The chosen icon pops on a bouncy spring while its circle fills in.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One choice in an [IconPicker].
 @immutable
@@ -93,22 +94,24 @@ class IconPicker<T> extends StatelessWidget {
           1000,
         );
         final side = (width - gap * (columns - 1)) / columns;
-        return Wrap(
-          spacing: gap,
-          runSpacing: 12,
-          children: [
-            for (final choice in choices)
-              SizedBox(
-                width: side,
-                child: _Choice(
-                  choice: choice,
-                  chosen: choice.value == value,
-                  showLabel: showLabels,
-                  theme: theme,
-                  onTap: () => onChanged(choice.value),
+        return ArrowKeyGroup(
+          child: Wrap(
+            spacing: gap,
+            runSpacing: 12,
+            children: [
+              for (final choice in choices)
+                SizedBox(
+                  width: side,
+                  child: _Choice(
+                    choice: choice,
+                    chosen: choice.value == value,
+                    showLabel: showLabels,
+                    theme: theme,
+                    onTap: () => onChanged(choice.value),
+                  ),
                 ),
-              ),
-          ],
+            ],
+          ),
         );
       },
     );

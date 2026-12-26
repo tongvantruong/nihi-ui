@@ -5,7 +5,7 @@
 // tags: donut, pie, share, budget, storage, percentage, breakdown
 // use: Two to six parts of one whole, such as a budget.
 // avoid: The parts are close in size and must be compared. Use Bar Chart.
-// keys: Tab = Moves through the legend | Enter or Space = Highlights that part
+// keys: Arrow Up or Down = Moves between slices in the legend | Enter or Space = Highlights the focused slice
 // a11y: The legend holds every name, value and share as text.
 // motion: The ring opens once. A picked part grows outward.
 // ---
@@ -17,6 +17,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// Parts of a whole.
 ///
@@ -140,55 +141,58 @@ class _DonutChartState extends State<DonutChart> {
         ),
         ConstrainedBox(
           constraints: const BoxConstraints(maxWidth: 190),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              for (final (i, entry) in entries.indexed)
-                Pressable(
-                  onTap: () =>
-                      setState(() => _picked = _picked == i ? null : i),
-                  semanticLabel:
-                      '${entry.key}, ${_text(entry.value)}, '
-                      '${total == 0 ? 0 : (entry.value / total * 100).round()}%',
-                  selected: picked == i,
-                  radius: 10,
-                  scale: 0.98,
-                  child: Container(
-                    constraints: const BoxConstraints(minHeight: 44),
-                    padding: const EdgeInsets.symmetric(horizontal: 10),
-                    decoration: BoxDecoration(
-                      color: picked == i ? theme.fill : null,
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    child: Row(
-                      spacing: 10,
-                      children: [
-                        Container(
-                          width: 12,
-                          height: 12,
-                          decoration: BoxDecoration(
-                            color: colors[i % colors.length],
-                            borderRadius: BorderRadius.circular(4),
-                          ),
-                        ),
-                        Expanded(
-                          child: Text(
-                            entry.key,
-                            style: TextStyle(
-                              color: theme.onSurface,
-                              fontSize: 15,
+          child: ArrowKeyGroup(
+            axis: Axis.vertical,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (final (i, entry) in entries.indexed)
+                  Pressable(
+                    onTap: () =>
+                        setState(() => _picked = _picked == i ? null : i),
+                    semanticLabel:
+                        '${entry.key}, ${_text(entry.value)}, '
+                        '${total == 0 ? 0 : (entry.value / total * 100).round()}%',
+                    selected: picked == i,
+                    radius: 10,
+                    scale: 0.98,
+                    child: Container(
+                      constraints: const BoxConstraints(minHeight: 44),
+                      padding: const EdgeInsets.symmetric(horizontal: 10),
+                      decoration: BoxDecoration(
+                        color: picked == i ? theme.fill : null,
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      child: Row(
+                        spacing: 10,
+                        children: [
+                          Container(
+                            width: 12,
+                            height: 12,
+                            decoration: BoxDecoration(
+                              color: colors[i % colors.length],
+                              borderRadius: BorderRadius.circular(4),
                             ),
                           ),
-                        ),
-                        Text(
-                          _text(entry.value),
-                          style: TextStyle(color: theme.muted, fontSize: 15),
-                        ),
-                      ],
+                          Expanded(
+                            child: Text(
+                              entry.key,
+                              style: TextStyle(
+                                color: theme.onSurface,
+                                fontSize: 15,
+                              ),
+                            ),
+                          ),
+                          Text(
+                            _text(entry.value),
+                            style: TextStyle(color: theme.muted, fontSize: 15),
+                          ),
+                        ],
+                      ),
                     ),
                   ),
-                ),
-            ],
+              ],
+            ),
           ),
         ),
       ],

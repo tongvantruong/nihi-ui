@@ -5,7 +5,7 @@
 // tags: quiz, exam, test, question, navigator, jump, grid, answered, flag, progress
 // use: Tests, quizzes and long forms where people jump back to a question they skipped or flagged.
 // avoid: Fewer than about 5 steps. Use Step Indicator or Page Dots instead.
-// keys: Tab = Moves between cells | Enter or Space = Opens that question
+// keys: Arrow keys = Move between questions | Home or End = First or last question | Tab = Moves into and out of the grid | Enter or Space = Opens the focused question
 // a11y: Each cell reads its number and state, like "Question 3, answered, flagged", and the current one is selected.
 // motion: The current cell grows a little on a bouncy spring, and the previous one settles back.
 // ---
@@ -15,6 +15,7 @@ import 'package:flutter/material.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// Numbered cells for [count] questions.
 ///
@@ -79,24 +80,26 @@ class QuestionGrid extends StatelessWidget {
           double.infinity,
         );
         final scale = MediaQuery.textScalerOf(context);
-        return Wrap(
-          spacing: gap,
-          runSpacing: gap,
-          children: [
-            for (var i = 0; i < count; i++)
-              _Cell(
-                key: ValueKey(i),
-                number: i + 1,
-                side: side,
-                current: i == current,
-                answered: answered.contains(i),
-                flagged: flagged.contains(i),
-                label: label,
-                theme: theme,
-                fontSize: scale.scale(15).clamp(15, side * 0.42),
-                onTap: () => onSelected(i),
-              ),
-          ],
+        return ArrowKeyGroup(
+          child: Wrap(
+            spacing: gap,
+            runSpacing: gap,
+            children: [
+              for (var i = 0; i < count; i++)
+                _Cell(
+                  key: ValueKey(i),
+                  number: i + 1,
+                  side: side,
+                  current: i == current,
+                  answered: answered.contains(i),
+                  flagged: flagged.contains(i),
+                  label: label,
+                  theme: theme,
+                  fontSize: scale.scale(15).clamp(15, side * 0.42),
+                  onTap: () => onSelected(i),
+                ),
+            ],
+          ),
         );
       },
     );

@@ -5,7 +5,7 @@
 // tags: reaction, emoji, long press, chat, message, picker, slide, badge
 // use: Quick reactions on chat messages, comments or posts.
 // avoid: The reaction changes something important. Use a clear button instead.
-// keys: Escape = Closes the bar
+// keys: Arrow Left or Right = Moves between reactions | Enter or Space = Picks the focused one | Escape = Closes the bar
 // a11y: The message has a "React" action, and tapToOpen opens the bar with a tap. Every emoji is a button with its name.
 // motion: The bar springs up from the message, the emoji under the finger grows with its name, and the chosen badge pops in. Reduced motion shows and hides them at once.
 // ---
@@ -17,6 +17,7 @@ import 'package:flutter/services.dart';
 import '../theme/nihi_theme.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// One choice in a [ReactionPicker].
 @immutable
@@ -315,68 +316,72 @@ class _Bar extends StatelessWidget {
           ),
         ],
       ),
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          for (var i = 0; i < reactions.length; i++)
-            SizedBox.square(
-              dimension: _cell,
-              child: Pressable(
-                onTap: () => onPick(i),
-                semanticLabel: reactions[i].label,
-                selected: reactions[i] == selected,
-                radius: _cell / 2,
-                scale: 0.85,
-                child: SpringBuilder(
-                  value: hover == i ? 1 : 0,
-                  spring: theme.bouncy,
-                  builder: (context, t, child) => Stack(
-                    clipBehavior: Clip.none,
-                    alignment: Alignment.center,
-                    children: [
-                      Transform.translate(
-                        offset: Offset(0, -10 * t),
-                        child: Transform.scale(
-                          scale: 1 + 0.45 * t,
-                          child: child,
+      child: ArrowKeyGroup(
+        axis: Axis.horizontal,
+        autofocus: true,
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (var i = 0; i < reactions.length; i++)
+              SizedBox.square(
+                dimension: _cell,
+                child: Pressable(
+                  onTap: () => onPick(i),
+                  semanticLabel: reactions[i].label,
+                  selected: reactions[i] == selected,
+                  radius: _cell / 2,
+                  scale: 0.85,
+                  child: SpringBuilder(
+                    value: hover == i ? 1 : 0,
+                    spring: theme.bouncy,
+                    builder: (context, t, child) => Stack(
+                      clipBehavior: Clip.none,
+                      alignment: Alignment.center,
+                      children: [
+                        Transform.translate(
+                          offset: Offset(0, -10 * t),
+                          child: Transform.scale(
+                            scale: 1 + 0.45 * t,
+                            child: child,
+                          ),
                         ),
-                      ),
-                      if (t > 0.05)
-                        Positioned(
-                          top: -34,
-                          child: Opacity(
-                            opacity: t.clamp(0.0, 1.0),
-                            child: Container(
-                              padding: const EdgeInsets.symmetric(
-                                horizontal: 8,
-                                vertical: 3,
-                              ),
-                              decoration: BoxDecoration(
-                                color: theme.onSurface,
-                                borderRadius: BorderRadius.circular(10),
-                              ),
-                              child: Text(
-                                reactions[i].label,
-                                style: TextStyle(
-                                  color: theme.surface,
-                                  fontSize: 12,
-                                  height: 1.25,
-                                  fontWeight: FontWeight.w600,
+                        if (t > 0.05)
+                          Positioned(
+                            top: -34,
+                            child: Opacity(
+                              opacity: t.clamp(0.0, 1.0),
+                              child: Container(
+                                padding: const EdgeInsets.symmetric(
+                                  horizontal: 8,
+                                  vertical: 3,
+                                ),
+                                decoration: BoxDecoration(
+                                  color: theme.onSurface,
+                                  borderRadius: BorderRadius.circular(10),
+                                ),
+                                child: Text(
+                                  reactions[i].label,
+                                  style: TextStyle(
+                                    color: theme.surface,
+                                    fontSize: 12,
+                                    height: 1.25,
+                                    fontWeight: FontWeight.w600,
+                                  ),
                                 ),
                               ),
                             ),
                           ),
-                        ),
-                    ],
-                  ),
-                  child: Text(
-                    reactions[i].emoji,
-                    style: const TextStyle(fontSize: 26, height: 1),
+                      ],
+                    ),
+                    child: Text(
+                      reactions[i].emoji,
+                      style: const TextStyle(fontSize: 26, height: 1),
+                    ),
                   ),
                 ),
               ),
-            ),
-        ],
+          ],
+        ),
       ),
     );
   }

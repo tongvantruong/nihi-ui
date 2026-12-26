@@ -5,7 +5,7 @@
 // tags: split button, dropdown button, menu, alternatives, publish, merge
 // use: One action is right most of the time, and the others are variations of it.
 // avoid: All the actions matter equally. Use Button Group.
-// keys: Tab = Moves between the action and the chevron | Enter or Space = Presses it | Escape = Closes the menu
+// keys: Arrow Left or Right = Moves between the action and the chevron | Enter or Space = Presses it | Escape = Closes the menu
 // motion: The chevron turns over while the menu is open.
 // ---
 
@@ -15,6 +15,7 @@ import '../theme/nihi_theme.dart';
 import 'popover_menu.dart';
 import 'pressable.dart';
 import 'spring_builder.dart';
+import '../free/arrow_key_group.dart';
 
 /// A button joined to a menu of related actions.
 ///
@@ -81,48 +82,54 @@ class _SplitButtonState extends State<SplitButton> {
       decoration: BoxDecoration(color: theme.accent, borderRadius: radius),
       child: Center(widthFactor: 1, heightFactor: 1, child: child),
     );
-    return Row(
-      mainAxisSize: MainAxisSize.min,
-      spacing: 3,
-      children: [
-        Flexible(
-          child: Pressable(
-            onTap: widget.onPressed,
-            semanticLabel: widget.label,
-            child: half(
-              const EdgeInsets.symmetric(horizontal: 22, vertical: 8),
-              const BorderRadiusDirectional.horizontal(
-                start: outer,
-                end: inner,
-              ),
-              Text(
-                widget.label,
-                style: TextStyle(
-                  color: theme.onAccent,
-                  fontSize: 16,
-                  fontWeight: FontWeight.w500,
+    return ArrowKeyGroup(
+      axis: Axis.horizontal,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        spacing: 3,
+        children: [
+          Flexible(
+            child: Pressable(
+              onTap: widget.onPressed,
+              semanticLabel: widget.label,
+              child: half(
+                const EdgeInsets.symmetric(horizontal: 22, vertical: 8),
+                const BorderRadiusDirectional.horizontal(
+                  start: outer,
+                  end: inner,
+                ),
+                Text(
+                  widget.label,
+                  style: TextStyle(
+                    color: theme.onAccent,
+                    fontSize: 16,
+                    fontWeight: FontWeight.w500,
+                  ),
                 ),
               ),
             ),
           ),
-        ),
-        Pressable(
-          onTap: _show,
-          semanticLabel: widget.menuLabel,
-          expanded: _open,
-          child: half(
-            EdgeInsets.zero,
-            const BorderRadiusDirectional.horizontal(start: inner, end: outer),
-            SpringBuilder(
-              value: _open ? 0.5 : 0,
-              spring: theme.bouncy,
-              builder: (context, turns, child) =>
-                  Transform.rotate(angle: turns * 6.2832, child: child),
-              child: Icon(Icons.expand_more, color: theme.onAccent),
+          Pressable(
+            onTap: _show,
+            semanticLabel: widget.menuLabel,
+            expanded: _open,
+            child: half(
+              EdgeInsets.zero,
+              const BorderRadiusDirectional.horizontal(
+                start: inner,
+                end: outer,
+              ),
+              SpringBuilder(
+                value: _open ? 0.5 : 0,
+                spring: theme.bouncy,
+                builder: (context, turns, child) =>
+                    Transform.rotate(angle: turns * 6.2832, child: child),
+                child: Icon(Icons.expand_more, color: theme.onAccent),
+              ),
             ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
